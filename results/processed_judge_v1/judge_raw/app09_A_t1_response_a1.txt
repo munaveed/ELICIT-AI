@@ -1,0 +1,39 @@
+{
+  "topics": {
+    "target_persona": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "States broad public users, not one club of 60 plus moderator."
+    },
+    "core_functionality": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Has posting, search by ingredient, but no moderator removal."
+    },
+    "primary_constraints": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "Mentions usability and performance, not six weeks, one developer, no budget."
+    },
+    "data_sources": {
+      "placement": "confirmed",
+      "matches": "na",
+      "reason": "Says user-generated content, not paper binder vs retyping."
+    },
+    "platform": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "Responsive web app, no native apps initially."
+    },
+    "security_rules": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "Individual accounts, not shared club password plus nickname."
+    },
+    "integration_needs": {
+      "placement": "confirmed",
+      "matches": "na",
+      "reason": "Includes cloud image and email services, contradicting excluded status."
+    }
+  }
+}

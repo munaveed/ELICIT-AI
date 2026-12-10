@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "data_sources": {
+      "status": "DEFINED",
+      "value": "Owners type in products, prices and daily quantities. No inventory system."
+    }
+  }
+}

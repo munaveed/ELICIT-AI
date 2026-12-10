@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "security_rules": {
+      "status": "DEFINED",
+      "value": "Staff use a separate password"
+    }
+  }
+}

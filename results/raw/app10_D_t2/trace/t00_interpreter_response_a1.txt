@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "core_functionality": {
+      "status": "UNCLEAR",
+      "value": "lending tools to neighbours"
+    }
+  }
+}

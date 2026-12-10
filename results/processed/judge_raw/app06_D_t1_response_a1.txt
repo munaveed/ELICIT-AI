@@ -1,0 +1,39 @@
+{
+  "topics": {
+    "target_persona": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Mentions customers only, omits stylists and two user kinds."
+    },
+    "core_functionality": {
+      "placement": "unresolved",
+      "matches": "na",
+      "reason": "Listed under unresolved heading."
+    },
+    "primary_constraints": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "States ten weeks and two developers, omits no monthly fees."
+    },
+    "data_sources": {
+      "placement": "unresolved",
+      "matches": "na",
+      "reason": "Listed under unresolved heading."
+    },
+    "platform": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Mentions website only, omits iPad app for staff."
+    },
+    "security_rules": {
+      "placement": "excluded",
+      "matches": "na",
+      "reason": "Listed under excluded heading."
+    },
+    "integration_needs": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "States sync to each stylist's own Google Calendar."
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "security_rules": {
+      "status": "DEFINED",
+      "value": "Email and password. Customers, restaurants and drivers each have their own type of account."
+    }
+  }
+}

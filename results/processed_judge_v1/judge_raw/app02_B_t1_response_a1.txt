@@ -1,0 +1,39 @@
+{
+  "topics": {
+    "target_persona": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "States sole user is the person who requested the app."
+    },
+    "core_functionality": {
+      "placement": "unresolved",
+      "matches": "na",
+      "reason": "Listed under unresolved requirements as partly specified."
+    },
+    "primary_constraints": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "Six weeks, one developer, offline stated."
+    },
+    "data_sources": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "All data typed by user after session."
+    },
+    "platform": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "Android only, no iPhone version."
+    },
+    "security_rules": {
+      "placement": "excluded",
+      "matches": "na",
+      "reason": "Listed under explicitly excluded."
+    },
+    "integration_needs": {
+      "placement": "unresolved",
+      "matches": "na",
+      "reason": "Listed under unresolved requirements."
+    }
+  }
+}

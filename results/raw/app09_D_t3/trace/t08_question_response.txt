@@ -1,0 +1,1 @@
+What account types or permissions should the website have, for example public visitors, club members, or admins?

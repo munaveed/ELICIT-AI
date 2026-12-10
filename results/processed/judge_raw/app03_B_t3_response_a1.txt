@@ -1,0 +1,39 @@
+{
+  "topics": {
+    "target_persona": {
+      "placement": "unresolved",
+      "matches": "na",
+      "reason": "Listed under unresolved heading, only students mentioned."
+    },
+    "core_functionality": {
+      "placement": "unresolved",
+      "matches": "na",
+      "reason": "Listed under unresolved heading, only booking mentioned."
+    },
+    "primary_constraints": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "States three months, three developers, university server."
+    },
+    "data_sources": {
+      "placement": "unresolved",
+      "matches": "na",
+      "reason": "Listed under unresolved heading, undecided between spreadsheet and manual entry."
+    },
+    "platform": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "States website and touch-screen kiosk."
+    },
+    "security_rules": {
+      "placement": "unresolved",
+      "matches": "na",
+      "reason": "Listed under unresolved heading, only university login mentioned."
+    },
+    "integration_needs": {
+      "placement": "excluded",
+      "matches": "na",
+      "reason": "Listed under excluded heading, no calendar sync, payments, maps."
+    }
+  }
+}

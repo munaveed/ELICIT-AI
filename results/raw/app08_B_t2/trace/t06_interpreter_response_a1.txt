@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "security_rules": {
+      "status": "DEFINED",
+      "value": "No accounts or passwords in version 1. People just enter a first name and a phone number each time."
+    }
+  }
+}

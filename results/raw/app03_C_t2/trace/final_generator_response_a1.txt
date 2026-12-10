@@ -1,0 +1,14 @@
+## Target Users
+Students use the app to book study rooms.
+
+## Core Functionality
+The app reserves a room in time slots of up to two hours.
+
+## Primary Constraints
+The app must be delivered in three months by three developers and must run on the university's own server.
+
+## Platform
+The app runs as a website and as a touch-screen kiosk at the library entrance.
+
+## Security Rules
+Students sign in with their university login.

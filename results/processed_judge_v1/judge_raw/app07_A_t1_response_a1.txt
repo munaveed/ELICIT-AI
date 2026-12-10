@@ -1,0 +1,39 @@
+{
+  "topics": {
+    "target_persona": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "Document says students, professionals, general users; key says just one student."
+    },
+    "core_functionality": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Mentions text notes and sync, but omits tags and search."
+    },
+    "primary_constraints": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "Document omits 12 weeks, one developer, no monthly fees."
+    },
+    "data_sources": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Mentions user-typed notes, but omits one-time folder import."
+    },
+    "platform": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "Document says iOS, Android, web; key says Windows desktop and Android."
+    },
+    "security_rules": {
+      "placement": "confirmed",
+      "matches": "na",
+      "reason": "Key status UNDECIDED, so matches is na."
+    },
+    "integration_needs": {
+      "placement": "confirmed",
+      "matches": "na",
+      "reason": "Key status EXCLUDED, so matches is na."
+    }
+  }
+}

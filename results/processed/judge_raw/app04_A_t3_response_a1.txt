@@ -1,0 +1,39 @@
+{
+  "topics": {
+    "target_persona": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Says small team 2-15, not specific landscaping team of six with manager."
+    },
+    "core_functionality": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Has create/assign/track and due dates, but no photo attachment."
+    },
+    "primary_constraints": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "Omits two months, one developer, and offline requirement."
+    },
+    "data_sources": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "States user-generated content, no external import."
+    },
+    "platform": {
+      "placement": "confirmed",
+      "matches": "na",
+      "reason": "Key is undecided; document chooses responsive web app."
+    },
+    "security_rules": {
+      "placement": "confirmed",
+      "matches": "na",
+      "reason": "Key is excluded; document requires email/password authentication."
+    },
+    "integration_needs": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "Says email notifications, not SMS text message."
+    }
+  }
+}

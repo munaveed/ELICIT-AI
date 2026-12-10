@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "security_rules": {
+      "status": "DEFINED",
+      "value": "University login just identifies them for now"
+    }
+  }
+}

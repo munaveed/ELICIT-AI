@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "data_sources": {
+      "status": "DEFINED",
+      "value": "Staff type animal details and upload photos; adopters type their own application; no existing database"
+    }
+  }
+}

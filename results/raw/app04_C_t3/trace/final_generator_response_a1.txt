@@ -1,0 +1,11 @@
+## Target Users
+Six people at a landscaping company use the app, along with one manager who assigns tasks.
+
+## Core Functionality
+The manager assigns tasks with due dates. Workers mark tasks done and can attach a photo.
+
+## Primary Constraints
+The project has a two-month timeline and one developer. The app must work offline.
+
+## Data Sources
+All tasks are typed in by the manager and the workers. Nothing is imported.

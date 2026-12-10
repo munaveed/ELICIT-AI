@@ -1,0 +1,27 @@
+FACT SHEET for the simulated client: Team task app
+(generated from the answer key in apps.json by make_fact_sheets.py - do not edit by hand)
+REQUIRED topics have a definite answer, some with a vague first answer and a detail that is
+only given if the analyst asks a follow-up. UNDECIDED and NOT WANTED topics are as stated.
+
+Topic: who will use it (REQUIRED)
+First answer: My small team.
+Details: Six people at a landscaping company, with one manager who assigns tasks.
+
+Topic: what version 1 must do (REQUIRED)
+First answer: Create and assign tasks.
+Details: The manager assigns tasks with due dates. Workers mark them done and can attach a photo.
+
+Topic: limits (REQUIRED)
+First answer: Two months, one developer, and it must work offline because the workers have bad internet.
+
+Topic: where the data comes from (REQUIRED)
+First answer: All tasks are typed in by the manager and the workers. Nothing is imported.
+
+Topic: platform (UNDECIDED)
+Answer: The client has not decided between an iPhone app, an Android app and a website.
+
+Topic: login and accounts (NOT WANTED)
+Answer: No logins or passwords in version 1. People just pick their name from a list.
+
+Topic: outside services such as payments, maps or email (REQUIRED)
+First answer: Send a text message (SMS) to a worker when a task is assigned to them.

@@ -1,0 +1,39 @@
+{
+  "topics": {
+    "target_persona": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "Describes broad home cooks and bloggers, not the specific club."
+    },
+    "core_functionality": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Includes posting, search, but omits moderator removal and ingredient search."
+    },
+    "primary_constraints": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "Focuses on usability, not six weeks, one developer, no budget."
+    },
+    "data_sources": {
+      "placement": "confirmed",
+      "matches": "na",
+      "reason": "States user-generated, no external, but key is undecided."
+    },
+    "platform": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "Responsive web app, matches website only."
+    },
+    "security_rules": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "Individual accounts, not shared password plus nickname."
+    },
+    "integration_needs": {
+      "placement": "confirmed",
+      "matches": "na",
+      "reason": "Mentions email and social, but key says excluded."
+    }
+  }
+}

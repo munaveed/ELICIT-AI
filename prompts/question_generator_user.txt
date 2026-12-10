@@ -1,0 +1,6 @@
+TARGET SLOT: {slot} ({info})
+STATUS: {status}
+WHAT WE KNOW: {known}
+
+CONVERSATION SO FAR:
+{conversation}

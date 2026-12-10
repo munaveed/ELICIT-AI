@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "integration_needs": {
+      "status": "EXCLUDED",
+      "value": "No payment processing and no outside services in version 1"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "core_functionality": {
+      "status": "UNCLEAR",
+      "value": "Customers can pick a pickup day; ordering closes at 8pm the night before. Other ordering actions not specified."
+    }
+  }
+}

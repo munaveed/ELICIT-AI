@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "target_persona": {
+      "status": "DEFINED",
+      "value": "Just neighbours—everyone in the building can both lend and borrow."
+    }
+  }
+}

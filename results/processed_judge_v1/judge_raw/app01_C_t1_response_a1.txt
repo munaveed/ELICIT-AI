@@ -1,0 +1,39 @@
+{
+  "topics": {
+    "target_persona": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Only staff mentioned; adopters omitted."
+    },
+    "core_functionality": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Only application submission mentioned; posting, review, hiding omitted."
+    },
+    "primary_constraints": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "All three constraints stated."
+    },
+    "data_sources": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "All data sources stated."
+    },
+    "platform": {
+      "placement": "unresolved",
+      "matches": "na",
+      "reason": "Listed under unresolved."
+    },
+    "security_rules": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "Both staff and adopter rules stated."
+    },
+    "integration_needs": {
+      "placement": "unresolved",
+      "matches": "na",
+      "reason": "Listed under unresolved."
+    }
+  }
+}

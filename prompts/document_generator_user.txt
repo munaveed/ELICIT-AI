@@ -1,0 +1,6 @@
+INITIAL REQUEST: {idea}
+
+Write one section for each requirement below. The heading of each section is the text before the colon, copied exactly (for example "## Platform"). Do not add, rename or merge sections.
+
+CONFIRMED REQUIREMENTS (heading: facts)
+{facts}

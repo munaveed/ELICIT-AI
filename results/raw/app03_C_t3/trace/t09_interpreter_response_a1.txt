@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "security_rules": {
+      "status": "UNCLEAR",
+      "value": "Students use their student number plus a PIN, and staff have a separate password."
+    }
+  }
+}

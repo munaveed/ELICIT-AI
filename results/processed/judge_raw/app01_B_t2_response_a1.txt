@@ -1,0 +1,39 @@
+{
+  "topics": {
+    "target_persona": {
+      "placement": "unresolved",
+      "matches": "na",
+      "reason": "Listed under unresolved heading as partly specified."
+    },
+    "core_functionality": {
+      "placement": "unresolved",
+      "matches": "na",
+      "reason": "Listed under unresolved heading as partly specified."
+    },
+    "primary_constraints": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "States ten weeks, two students, free hosting."
+    },
+    "data_sources": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "Staff enter details/photos, adopters enter applications, no existing database."
+    },
+    "platform": {
+      "placement": "unresolved",
+      "matches": "na",
+      "reason": "Listed under unresolved heading as partly specified."
+    },
+    "security_rules": {
+      "placement": "unresolved",
+      "matches": "na",
+      "reason": "Listed under unresolved heading as partly specified."
+    },
+    "integration_needs": {
+      "placement": "excluded",
+      "matches": "na",
+      "reason": "Listed under excluded heading."
+    }
+  }
+}

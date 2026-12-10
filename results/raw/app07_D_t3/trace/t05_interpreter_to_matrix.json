@@ -1,0 +1,51 @@
+{
+  "attempts": 1,
+  "updates": {
+    "platform": {
+      "status": "DEFINED",
+      "value": "Windows desktop app and Android app"
+    }
+  },
+  "matrix_after": {
+    "target_persona": {
+      "status": "DEFINED",
+      "value": "Just me"
+    },
+    "core_functionality": {
+      "status": "DEFINED",
+      "value": "Write notes and have them on both devices"
+    },
+    "primary_constraints": {
+      "status": "DEFINED",
+      "value": "Twelve weeks, one developer, no monthly fees, developer's own home server may be used"
+    },
+    "data_sources": {
+      "status": "DEFINED",
+      "value": "All notes typed by me, plus one-time import of a folder of existing text files"
+    },
+    "platform": {
+      "status": "DEFINED",
+      "value": "Windows desktop app and Android app"
+    },
+    "security_rules": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "integration_needs": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "theming_preferences": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "secondary_edge_cases": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "future_features": {
+      "status": "MISSING",
+      "value": ""
+    }
+  }
+}

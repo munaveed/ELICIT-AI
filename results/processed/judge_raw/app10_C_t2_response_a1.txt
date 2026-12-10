@@ -1,0 +1,39 @@
+{
+  "topics": {
+    "target_persona": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "States residents of one building with about 40 flats, everyone lends and borrows."
+    },
+    "core_functionality": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "Lists tool with photo, request date range, owner approves, shows who has tool and return date."
+    },
+    "primary_constraints": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "Seven weeks, one developer, data on small computer in basement, no cloud."
+    },
+    "data_sources": {
+      "placement": "unresolved",
+      "matches": "na",
+      "reason": "Listed under unresolved requirements as not discussed."
+    },
+    "platform": {
+      "placement": "unresolved",
+      "matches": "na",
+      "reason": "Listed under unresolved requirements as not discussed."
+    },
+    "security_rules": {
+      "placement": "unresolved",
+      "matches": "na",
+      "reason": "Listed under unresolved requirements as not discussed."
+    },
+    "integration_needs": {
+      "placement": "unresolved",
+      "matches": "na",
+      "reason": "Listed under unresolved requirements as not discussed."
+    }
+  }
+}

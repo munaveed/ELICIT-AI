@@ -1,0 +1,39 @@
+{
+  "topics": {
+    "target_persona": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Mentions customers but omits stylists and two user kinds."
+    },
+    "core_functionality": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Only booking; missing stylist selection, service, schedules, cancellation."
+    },
+    "primary_constraints": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "States ten weeks, two developers, no monthly fees beyond hosting."
+    },
+    "data_sources": {
+      "placement": "unresolved",
+      "matches": "na",
+      "reason": "Listed under unresolved heading."
+    },
+    "platform": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "Website for customers, iPad app for staff."
+    },
+    "security_rules": {
+      "placement": "excluded",
+      "matches": "na",
+      "reason": "Listed under explicitly excluded heading."
+    },
+    "integration_needs": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "Syncs each stylist's schedule to their own Google Calendar."
+    }
+  }
+}

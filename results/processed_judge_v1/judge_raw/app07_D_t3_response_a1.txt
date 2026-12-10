@@ -1,0 +1,39 @@
+{
+  "topics": {
+    "target_persona": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "Says single user is developer, not student with Windows laptop and Android phone."
+    },
+    "core_functionality": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Mentions writing notes and appearing on both devices, but omits tags, search, sync within a minute, and merging."
+    },
+    "primary_constraints": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "States twelve weeks, one developer, no monthly fees, and may use own home server."
+    },
+    "data_sources": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "States all notes typed by user and one-time import of existing text files."
+    },
+    "platform": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "States Windows desktop app and Android app."
+    },
+    "security_rules": {
+      "placement": "unresolved",
+      "matches": "na",
+      "reason": "Listed under unresolved requirements as open question."
+    },
+    "integration_needs": {
+      "placement": "excluded",
+      "matches": "na",
+      "reason": "Listed under explicitly excluded with no outside services."
+    }
+  }
+}

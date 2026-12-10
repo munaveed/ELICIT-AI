@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "data_sources": {
+      "status": "UNCLEAR",
+      "value": "Undecided between library's existing spreadsheet or manual entry"
+    }
+  }
+}

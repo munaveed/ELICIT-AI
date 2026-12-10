@@ -1,0 +1,39 @@
+{
+  "topics": {
+    "target_persona": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "Says multiple devices and individual users, not one student with Windows laptop and Android phone."
+    },
+    "core_functionality": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Plain-text notes and search included, but no tag search or one-minute sync/merge."
+    },
+    "primary_constraints": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "Omits 12 weeks, one developer, no monthly fees, own server."
+    },
+    "data_sources": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "User-typed notes only, but no one-time import of existing text files."
+    },
+    "platform": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "Says iOS, Android, web; not Windows desktop and Android."
+    },
+    "security_rules": {
+      "placement": "confirmed",
+      "matches": "na",
+      "reason": "Key is undecided; document asserts email/password and encryption."
+    },
+    "integration_needs": {
+      "placement": "excluded",
+      "matches": "na",
+      "reason": "Document says no third-party integrations, matching excluded status."
+    }
+  }
+}

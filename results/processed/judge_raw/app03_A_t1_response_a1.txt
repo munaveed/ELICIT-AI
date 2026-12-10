@@ -1,0 +1,39 @@
+{
+  "topics": {
+    "target_persona": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "Adds faculty as users, conflicting with key's two user types."
+    },
+    "core_functionality": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Booking and staff management partially covered; check-in and dashboard added."
+    },
+    "primary_constraints": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "States different constraints, omits three months, three developers, own server."
+    },
+    "data_sources": {
+      "placement": "confirmed",
+      "matches": "na",
+      "reason": "Key is undecided; document asserts specific sources."
+    },
+    "platform": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "Omits kiosk, adds native mobile app."
+    },
+    "security_rules": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "Uses SSO instead of student number and PIN."
+    },
+    "integration_needs": {
+      "placement": "confirmed",
+      "matches": "na",
+      "reason": "Key excludes integrations; document includes calendar and signage."
+    }
+  }
+}

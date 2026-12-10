@@ -1,0 +1,39 @@
+{
+  "topics": {
+    "target_persona": {
+      "placement": "unresolved",
+      "matches": "na",
+      "reason": "Listed under unresolved heading as partly specified."
+    },
+    "core_functionality": {
+      "placement": "unresolved",
+      "matches": "na",
+      "reason": "Listed under unresolved heading as partly specified."
+    },
+    "primary_constraints": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "States six weeks, one developer, no budget."
+    },
+    "data_sources": {
+      "placement": "unresolved",
+      "matches": "na",
+      "reason": "Listed under unresolved heading as undecided."
+    },
+    "platform": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "States website only, no mobile or desktop apps."
+    },
+    "security_rules": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "States shared password, nickname, admin password."
+    },
+    "integration_needs": {
+      "placement": "excluded",
+      "matches": "na",
+      "reason": "Listed under explicitly excluded heading."
+    }
+  }
+}

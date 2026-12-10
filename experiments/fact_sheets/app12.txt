@@ -1,0 +1,27 @@
+FACT SHEET for the simulated client: School lost and found
+(generated from the answer key in apps.json by make_fact_sheets.py - do not edit by hand)
+REQUIRED topics have a definite answer, some with a vague first answer and a detail that is
+only given if the analyst asks a follow-up. UNDECIDED and NOT WANTED topics are as stated.
+
+Topic: who will use it (REQUIRED)
+First answer: Students.
+Details: The front-office staff use it too, to log the items that people hand in.
+
+Topic: what version 1 must do (REQUIRED)
+First answer: Students look for their lost things.
+Details: Staff log found items with a photo and the place. Students search and claim, and staff confirm at pickup. Unclaimed items are marked donated after 30 days.
+
+Topic: limits (REQUIRED)
+First answer: Five weeks, a team of two, and no budget.
+
+Topic: where the data comes from (REQUIRED)
+First answer: Staff type in the found items and upload a photo. There is no list of lost items to start with.
+
+Topic: platform (REQUIRED)
+First answer: A website that works only on the school's network, used from the office computer and student laptops.
+
+Topic: login and accounts (UNDECIDED)
+Answer: The client has not decided whether students need to sign in or can browse without an account.
+
+Topic: outside services such as payments, maps or email (NOT WANTED)
+Answer: No outside services in version 1: no email notifications, no text messages and no link to the school's student system.

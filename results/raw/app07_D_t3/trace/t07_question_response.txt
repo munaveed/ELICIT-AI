@@ -1,0 +1,1 @@
+What ways are you considering to protect syncing—a password, a key file, or something else?

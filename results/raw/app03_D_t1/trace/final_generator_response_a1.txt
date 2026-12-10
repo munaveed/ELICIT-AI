@@ -1,0 +1,13 @@
+## Target Users
+Students use the app to book study rooms in the university library.
+
+## Primary Constraints
+The project has a three-month timeline and a team of three developers.
+The app must run on the university's own server.
+
+## Platform
+The app runs as a website.
+A touch-screen kiosk at the library entrance provides access to the app.
+
+## Security Rules
+Students use their university login to access the app.

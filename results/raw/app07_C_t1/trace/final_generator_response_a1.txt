@@ -1,0 +1,7 @@
+## Target Users
+The system serves a single user.
+
+## Core Functionality
+The system stores plain text notes.  
+The system supports tags and search.  
+The system syncs notes across devices.

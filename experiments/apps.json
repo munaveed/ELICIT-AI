@@ -1,0 +1,489 @@
+{
+  "note": "Answer keys written BEFORE any experiment run. fact = the correct content for the topic. first_answer / details are only used to build the client's fact sheet. role 'test' = one of the ten apps of the experiment; role 'demo' = used only for demos and checks, never for results.",
+  "apps": [
+    {
+      "id": "app01",
+      "name": "Pet shelter adoptions",
+      "idea": "Build me an app for a pet shelter's adoptions.",
+      "topics": {
+        "target_persona": {
+          "status": "REQUIRED",
+          "fact": "Shelter staff, who manage the animal profiles and review applications, and adopters, who apply. Two kinds of users.",
+          "first_answer": "Shelter staff, mostly.",
+          "details": "Adopters use it too, to apply for an animal. Two kinds of users."
+        },
+        "core_functionality": {
+          "status": "REQUIRED",
+          "fact": "Staff post animal profiles with photos, adopters submit an adoption application, and staff review applications and mark an animal as adopted, which hides it.",
+          "first_answer": "People can apply to adopt an animal.",
+          "details": "Staff post profiles with photos and review the applications. Marking an animal adopted hides it."
+        },
+        "primary_constraints": {
+          "status": "REQUIRED",
+          "fact": "Ten weeks, a team of two students, and a free hosting plan only."
+        },
+        "data_sources": {
+          "status": "REQUIRED",
+          "fact": "Staff type in the animal details and upload the photos, and adopters type in their own application. There is no existing database."
+        },
+        "platform": {
+          "status": "UNDECIDED",
+          "fact": "The client has not decided between a website and a phone app yet."
+        },
+        "security_rules": {
+          "status": "REQUIRED",
+          "fact": "Staff log in with a username and password. Adopters need no account and apply with just their email address.",
+          "first_answer": "Staff need to log in.",
+          "details": "Username and password for staff. Adopters have no account and apply with only an email address."
+        },
+        "integration_needs": {
+          "status": "EXCLUDED",
+          "fact": "No outside services in version 1: no payment of adoption fees, no maps and no email sending."
+        }
+      },
+      "role": "test"
+    },
+    {
+      "id": "app02",
+      "name": "Workout tracker",
+      "idea": "Build me an app to track my workouts.",
+      "topics": {
+        "target_persona": {
+          "status": "REQUIRED",
+          "fact": "Just one person, the owner, who lifts weights.",
+          "first_answer": "Just me.",
+          "details": "I lift weights and I am the only user."
+        },
+        "core_functionality": {
+          "status": "REQUIRED",
+          "fact": "Log each lifting session with exercises, sets, reps and weight, and show a chart of the heaviest weight per exercise over time.",
+          "first_answer": "Log my workouts.",
+          "details": "Exercises, sets, reps and weight for each session, plus a chart of the heaviest weight per exercise over time."
+        },
+        "primary_constraints": {
+          "status": "REQUIRED",
+          "fact": "Six weeks, one developer, and the app must work without an internet connection."
+        },
+        "data_sources": {
+          "status": "REQUIRED",
+          "fact": "Everything is typed in by the user after each session."
+        },
+        "platform": {
+          "status": "REQUIRED",
+          "fact": "An Android phone app only, with no iPhone version."
+        },
+        "security_rules": {
+          "status": "EXCLUDED",
+          "fact": "No accounts or login in version 1. All the data stays on the phone."
+        },
+        "integration_needs": {
+          "status": "UNDECIDED",
+          "fact": "The client has not decided whether to connect to a smartwatch or a fitness service."
+        }
+      },
+      "role": "test"
+    },
+    {
+      "id": "app03",
+      "name": "Study room booking",
+      "idea": "Build me an app for booking study rooms in a university library.",
+      "topics": {
+        "target_persona": {
+          "status": "REQUIRED",
+          "fact": "Students, who book rooms, and library staff, who can cancel bookings and block rooms. Two kinds of users.",
+          "first_answer": "Students.",
+          "details": "Library staff use it too, to cancel bookings and block rooms."
+        },
+        "core_functionality": {
+          "status": "REQUIRED",
+          "fact": "Students book a room for a time slot of up to two hours. Staff can cancel bookings and block rooms for maintenance.",
+          "first_answer": "Students book rooms.",
+          "details": "Time slots of up to two hours. Staff can cancel bookings and block rooms for maintenance."
+        },
+        "primary_constraints": {
+          "status": "REQUIRED",
+          "fact": "Three months, three developers, and it must run on the university's own server."
+        },
+        "data_sources": {
+          "status": "UNDECIDED",
+          "fact": "The client has not decided whether the room list comes from the library's existing spreadsheet or is typed in again."
+        },
+        "platform": {
+          "status": "REQUIRED",
+          "fact": "A website, plus a touch-screen kiosk at the library entrance."
+        },
+        "security_rules": {
+          "status": "REQUIRED",
+          "fact": "Students sign in with their student number and a PIN. Staff have a separate staff password.",
+          "first_answer": "Students use their university login.",
+          "details": "Student number plus a PIN for students, and a separate password for staff."
+        },
+        "integration_needs": {
+          "status": "EXCLUDED",
+          "fact": "No calendar sync, no payments and no maps in version 1."
+        }
+      },
+      "role": "test"
+    },
+    {
+      "id": "app04",
+      "name": "Team task app",
+      "idea": "Build me a task app for a small team.",
+      "topics": {
+        "target_persona": {
+          "status": "REQUIRED",
+          "fact": "A team of six people at a landscaping company, one of whom is the manager who assigns the tasks.",
+          "first_answer": "My small team.",
+          "details": "Six people at a landscaping company, with one manager who assigns tasks."
+        },
+        "core_functionality": {
+          "status": "REQUIRED",
+          "fact": "The manager creates tasks and assigns each to a person with a due date. Workers mark their tasks done and can attach a photo of the finished job.",
+          "first_answer": "Create and assign tasks.",
+          "details": "The manager assigns tasks with due dates. Workers mark them done and can attach a photo."
+        },
+        "primary_constraints": {
+          "status": "REQUIRED",
+          "fact": "Two months, one developer, and it must work offline because the workers have bad internet."
+        },
+        "data_sources": {
+          "status": "REQUIRED",
+          "fact": "All tasks are typed in by the manager and the workers. Nothing is imported."
+        },
+        "platform": {
+          "status": "UNDECIDED",
+          "fact": "The client has not decided between an iPhone app, an Android app and a website."
+        },
+        "security_rules": {
+          "status": "EXCLUDED",
+          "fact": "No logins or passwords in version 1. People just pick their name from a list."
+        },
+        "integration_needs": {
+          "status": "REQUIRED",
+          "fact": "Send a text message (SMS) to a worker when a task is assigned to them."
+        }
+      },
+      "role": "test"
+    },
+    {
+      "id": "app05",
+      "name": "Bakery online store",
+      "idea": "Build me an online store for a local bakery.",
+      "topics": {
+        "target_persona": {
+          "status": "REQUIRED",
+          "fact": "Customers in one town who pre-order, and the two bakery owners who prepare the orders.",
+          "first_answer": "Customers of the bakery.",
+          "details": "The two bakery owners use it too, to see and prepare orders. Customers are all local to one town."
+        },
+        "core_functionality": {
+          "status": "REQUIRED",
+          "fact": "Customers pick items for pickup on a chosen day. Ordering closes at 8pm the evening before, and the owners get a daily baking list.",
+          "first_answer": "Customers order bread online.",
+          "details": "Pickup only, on a chosen day. Ordering closes at 8pm the day before, and the owners get a daily baking list."
+        },
+        "primary_constraints": {
+          "status": "REQUIRED",
+          "fact": "Eight weeks, one developer, and a monthly budget of under 20 dollars."
+        },
+        "data_sources": {
+          "status": "REQUIRED",
+          "fact": "The owners type in their products, prices and daily quantities. There is no inventory system."
+        },
+        "platform": {
+          "status": "REQUIRED",
+          "fact": "A website only, designed to be used on a phone, with no app-store app."
+        },
+        "security_rules": {
+          "status": "UNDECIDED",
+          "fact": "The client has not decided whether customers need accounts or can order as guests."
+        },
+        "integration_needs": {
+          "status": "EXCLUDED",
+          "fact": "No online payment in version 1. Customers pay in the shop at pickup. No delivery and no maps."
+        }
+      },
+      "role": "test"
+    },
+    {
+      "id": "app06",
+      "name": "Hair salon booking",
+      "idea": "Build me an appointment booking app for a hair salon.",
+      "topics": {
+        "target_persona": {
+          "status": "REQUIRED",
+          "fact": "Customers of a salon, and its three stylists. Two kinds of users.",
+          "first_answer": "The salon's customers.",
+          "details": "The three stylists use it too, to see their own schedule."
+        },
+        "core_functionality": {
+          "status": "REQUIRED",
+          "fact": "Customers choose a stylist and a service and book a time. Each stylist sees only their own day schedule, and customers can cancel up to 24 hours before.",
+          "first_answer": "Customers book appointments.",
+          "details": "They pick a stylist and a service. Stylists see their own schedule. Cancelling is allowed up to 24 hours before."
+        },
+        "primary_constraints": {
+          "status": "REQUIRED",
+          "fact": "Ten weeks, two developers, and no monthly fees beyond hosting."
+        },
+        "data_sources": {
+          "status": "UNDECIDED",
+          "fact": "The client has not decided whether the service list and prices are imported from the owner's paper price list or typed in again."
+        },
+        "platform": {
+          "status": "REQUIRED",
+          "fact": "A website for customers, and an iPad app at the reception desk for the staff."
+        },
+        "security_rules": {
+          "status": "EXCLUDED",
+          "fact": "No customer accounts or passwords in version 1. Customers book with a name and a phone number only."
+        },
+        "integration_needs": {
+          "status": "REQUIRED",
+          "fact": "Sync each stylist's schedule to their own Google Calendar."
+        }
+      },
+      "role": "test"
+    },
+    {
+      "id": "app07",
+      "name": "Cross-device notes",
+      "idea": "Build me a note-taking app that syncs across devices.",
+      "topics": {
+        "target_persona": {
+          "status": "REQUIRED",
+          "fact": "Just one person, a student who uses a Windows laptop and an Android phone.",
+          "first_answer": "Just me.",
+          "details": "I am a student with a Windows laptop and an Android phone."
+        },
+        "core_functionality": {
+          "status": "REQUIRED",
+          "fact": "Write plain-text notes with tags, search by tag and by text, and sync notes between the laptop and the phone within a minute when online, merging them if both were edited.",
+          "first_answer": "Write notes and have them on both devices.",
+          "details": "Plain text with tags and search. Syncing within a minute when online, and merging if a note was edited on both."
+        },
+        "primary_constraints": {
+          "status": "REQUIRED",
+          "fact": "Twelve weeks, one developer, and no monthly fees. The developer's own home server may be used."
+        },
+        "data_sources": {
+          "status": "REQUIRED",
+          "fact": "All notes are typed by the user. The app can import a folder of existing text files once."
+        },
+        "platform": {
+          "status": "REQUIRED",
+          "fact": "A Windows desktop app and an Android app."
+        },
+        "security_rules": {
+          "status": "UNDECIDED",
+          "fact": "The client has not decided how syncing should be protected, for example with a password or a key file."
+        },
+        "integration_needs": {
+          "status": "EXCLUDED",
+          "fact": "No outside services in version 1: no Google Drive, no Dropbox and no email."
+        }
+      },
+      "role": "test"
+    },
+    {
+      "id": "app08",
+      "name": "Student carpool",
+      "idea": "Build me a carpool app for university students.",
+      "topics": {
+        "target_persona": {
+          "status": "REQUIRED",
+          "fact": "Students who drive to campus and students who need a ride, at one university.",
+          "first_answer": "Students.",
+          "details": "Both drivers with cars and riders without. One university only."
+        },
+        "core_functionality": {
+          "status": "REQUIRED",
+          "fact": "Drivers post a trip with the time and number of free seats. Riders search by neighbourhood and request a seat, and the driver accepts or declines.",
+          "first_answer": "Students share rides.",
+          "details": "Drivers post trips with a time and free seats. Riders search by neighbourhood and request a seat. Drivers accept or decline."
+        },
+        "primary_constraints": {
+          "status": "REQUIRED",
+          "fact": "Eleven weeks, three developers, and no budget for paid services."
+        },
+        "data_sources": {
+          "status": "REQUIRED",
+          "fact": "Drivers and riders type in their own trips and neighbourhoods."
+        },
+        "platform": {
+          "status": "UNDECIDED",
+          "fact": "The client has not decided between a phone app and a website."
+        },
+        "security_rules": {
+          "status": "EXCLUDED",
+          "fact": "No accounts or passwords in version 1. People enter a first name and a phone number each time."
+        },
+        "integration_needs": {
+          "status": "REQUIRED",
+          "fact": "Show pickup spots on a map and let riders open the route in their phone's map app."
+        }
+      },
+      "role": "test"
+    },
+    {
+      "id": "app09",
+      "name": "Recipe sharing",
+      "idea": "Build me a recipe sharing app.",
+      "topics": {
+        "target_persona": {
+          "status": "REQUIRED",
+          "fact": "The members of one community cooking club, about 60 people, plus one volunteer moderator.",
+          "first_answer": "Home cooks.",
+          "details": "The members of one cooking club of about 60 people, and one volunteer who moderates."
+        },
+        "core_functionality": {
+          "status": "REQUIRED",
+          "fact": "Members post recipes with ingredients, steps and a photo. Others can search by ingredient, and the moderator can remove posts.",
+          "first_answer": "Share recipes.",
+          "details": "Post recipes with ingredients, steps and a photo. Search by ingredient. The moderator can remove posts."
+        },
+        "primary_constraints": {
+          "status": "REQUIRED",
+          "fact": "Six weeks, one developer, and the club has no budget at all."
+        },
+        "data_sources": {
+          "status": "UNDECIDED",
+          "fact": "The client has not decided whether the club's paper recipe binder is scanned in or the members type the recipes again."
+        },
+        "platform": {
+          "status": "REQUIRED",
+          "fact": "A website only, because the members use their phones and old laptops."
+        },
+        "security_rules": {
+          "status": "REQUIRED",
+          "fact": "Members sign in with a shared club password plus their own nickname. The moderator has an extra admin password.",
+          "first_answer": "Members need to sign in.",
+          "details": "A shared club password plus a personal nickname. The moderator has an extra admin password."
+        },
+        "integration_needs": {
+          "status": "EXCLUDED",
+          "fact": "No outside services in version 1: no social media sharing, no email newsletters and no nutrition database."
+        }
+      },
+      "role": "test"
+    },
+    {
+      "id": "app10",
+      "name": "Neighbourhood tool lending",
+      "idea": "Build me an app for lending tools to neighbours.",
+      "topics": {
+        "target_persona": {
+          "status": "REQUIRED",
+          "fact": "Residents of one apartment building with about 40 flats. Everyone can both lend and borrow.",
+          "first_answer": "Neighbours.",
+          "details": "Residents of one apartment building with about 40 flats. Everyone can lend and borrow."
+        },
+        "core_functionality": {
+          "status": "REQUIRED",
+          "fact": "Residents list a tool with a photo, others request to borrow it for a date range, the owner approves, and the app shows who has each tool and when it is due back.",
+          "first_answer": "Neighbours lend tools to each other.",
+          "details": "List a tool with a photo. Others request a date range and the owner approves. The app shows who has it and the return date."
+        },
+        "primary_constraints": {
+          "status": "REQUIRED",
+          "fact": "Seven weeks, one developer, and the data must stay on a small computer in the building's basement, with no cloud."
+        },
+        "data_sources": {
+          "status": "REQUIRED",
+          "fact": "Residents type in their own tools. Nothing is imported."
+        },
+        "platform": {
+          "status": "REQUIRED",
+          "fact": "A website that only works on the building's Wi-Fi network."
+        },
+        "security_rules": {
+          "status": "EXCLUDED",
+          "fact": "No logins or passwords in version 1."
+        },
+        "integration_needs": {
+          "status": "UNDECIDED",
+          "fact": "The client has not decided whether the app should send email reminders about return dates."
+        }
+      },
+      "role": "test"
+    },
+    {
+      "id": "app11",
+      "role": "demo",
+      "name": "Volunteer hours at a food bank",
+      "idea": "Build me an app to track volunteer hours at a food bank.",
+      "topics": {
+        "target_persona": {
+          "status": "REQUIRED",
+          "fact": "Volunteers, who log their hours, and coordinators, who approve the hours. Two kinds of users.",
+          "first_answer": "The volunteers, who log their hours.",
+          "details": "Also the coordinators, who approve the hours. Two kinds of users."
+        },
+        "core_functionality": {
+          "status": "REQUIRED",
+          "fact": "Volunteers log the hours they worked, coordinators approve them, and a monthly report shows the total hours for each volunteer."
+        },
+        "primary_constraints": {
+          "status": "REQUIRED",
+          "fact": "Four weeks, one developer, and free tools only."
+        },
+        "data_sources": {
+          "status": "REQUIRED",
+          "fact": "Volunteers type in their own hours. Nothing is imported from anywhere."
+        },
+        "platform": {
+          "status": "UNDECIDED",
+          "fact": "The client has not decided yet whether it should be a website or a phone app."
+        },
+        "security_rules": {
+          "status": "REQUIRED",
+          "fact": "Everyone signs in with email and password. Only coordinators can approve hours."
+        },
+        "integration_needs": {
+          "status": "EXCLUDED",
+          "fact": "No payments, no calendar and no outside services in version 1."
+        }
+      }
+    },
+    {
+      "id": "app12",
+      "role": "demo",
+      "name": "School lost and found",
+      "idea": "Build me an app for a school's lost and found.",
+      "topics": {
+        "target_persona": {
+          "status": "REQUIRED",
+          "fact": "Students, who look for their lost things, and the front-office staff, who log the items that people hand in. Two kinds of users.",
+          "first_answer": "Students.",
+          "details": "The front-office staff use it too, to log the items that people hand in."
+        },
+        "core_functionality": {
+          "status": "REQUIRED",
+          "fact": "Staff log a found item with a photo and where it was found. Students search the list and claim an item, and staff confirm the claim when the student collects it. Items unclaimed after 30 days are marked as donated.",
+          "first_answer": "Students look for their lost things.",
+          "details": "Staff log found items with a photo and the place. Students search and claim, and staff confirm at pickup. Unclaimed items are marked donated after 30 days."
+        },
+        "primary_constraints": {
+          "status": "REQUIRED",
+          "fact": "Five weeks, a team of two, and no budget."
+        },
+        "data_sources": {
+          "status": "REQUIRED",
+          "fact": "Staff type in the found items and upload a photo. There is no list of lost items to start with."
+        },
+        "platform": {
+          "status": "REQUIRED",
+          "fact": "A website that works only on the school's network, used from the office computer and student laptops."
+        },
+        "security_rules": {
+          "status": "UNDECIDED",
+          "fact": "The client has not decided whether students need to sign in or can browse without an account."
+        },
+        "integration_needs": {
+          "status": "EXCLUDED",
+          "fact": "No outside services in version 1: no email notifications, no text messages and no link to the school's student system."
+        }
+      }
+    }
+  ]
+}

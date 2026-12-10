@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "target_persona": {
+      "status": "UNCLEAR",
+      "value": "Customers and the three stylists (to see their own schedule)."
+    }
+  }
+}

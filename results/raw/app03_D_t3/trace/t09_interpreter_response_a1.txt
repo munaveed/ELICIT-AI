@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "security_rules": {
+      "status": "DEFINED",
+      "value": "Students can book rooms; library staff can cancel bookings and block rooms."
+    }
+  }
+}

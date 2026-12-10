@@ -1,0 +1,39 @@
+{
+  "topics": {
+    "target_persona": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Sole user is requester, but does not mention lifting weights."
+    },
+    "core_functionality": {
+      "placement": "unresolved",
+      "matches": "na",
+      "reason": "Listed under unresolved, only 'log my workouts' specified."
+    },
+    "primary_constraints": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "Six weeks, one developer, offline all stated."
+    },
+    "data_sources": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "All data typed by user after session, no other source."
+    },
+    "platform": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "Android only, no iPhone version."
+    },
+    "security_rules": {
+      "placement": "excluded",
+      "matches": "na",
+      "reason": "Explicitly excluded, no accounts or login."
+    },
+    "integration_needs": {
+      "placement": "unresolved",
+      "matches": "na",
+      "reason": "Listed under unresolved, smartwatch/fitness service undecided."
+    }
+  }
+}

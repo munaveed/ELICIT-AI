@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "integration_needs": {
+      "status": "EXCLUDED",
+      "value": "No online payment, no delivery, no maps. Customers pay at shop on pickup."
+    }
+  }
+}

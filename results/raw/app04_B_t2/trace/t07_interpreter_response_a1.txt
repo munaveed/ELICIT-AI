@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "integration_needs": {
+      "status": "DEFINED",
+      "value": "Send a text message (SMS) to a worker when a task is assigned to them."
+    }
+  }
+}

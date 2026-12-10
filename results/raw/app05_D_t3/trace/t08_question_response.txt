@@ -1,0 +1,1 @@
+Do you want customers to order as guests, or should they create accounts with a login?

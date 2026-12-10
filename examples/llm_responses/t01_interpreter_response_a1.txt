@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "core_functionality": {
+      "status": "DEFINED",
+      "value": "Customers browse restaurants, order food, track order live on map. Restaurants manage menu and orders. Drivers get assignments from admin who assigns by hand."
+    }
+  }
+}

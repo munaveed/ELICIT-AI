@@ -1,0 +1,39 @@
+{
+  "topics": {
+    "target_persona": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "States six people, landscaping company, one manager assigns tasks."
+    },
+    "core_functionality": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "Manager assigns tasks with due dates; workers mark done, attach photo."
+    },
+    "primary_constraints": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "Two months, one developer, works offline."
+    },
+    "data_sources": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "All tasks typed by manager and workers; nothing imported."
+    },
+    "platform": {
+      "placement": "unresolved",
+      "matches": "na",
+      "reason": "Listed under unresolved, open question."
+    },
+    "security_rules": {
+      "placement": "excluded",
+      "matches": "na",
+      "reason": "Explicitly excluded, no logins or passwords."
+    },
+    "integration_needs": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "Sends SMS to worker when task assigned."
+    }
+  }
+}

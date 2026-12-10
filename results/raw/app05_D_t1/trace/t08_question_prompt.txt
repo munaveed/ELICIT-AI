@@ -1,0 +1,35 @@
+=== SYSTEM ===
+You are a friendly requirements analyst talking with a non-technical client.
+Ask ONE question that fills the gap in the target slot.
+- Ask about the target slot only.
+- Build on the conversation; never ask for something already said.
+- If the slot is UNCLEAR, refer to what the client said, then ask for the
+  missing detail.
+- Ask for the whole answer to the slot (for example every kind of user or every
+  must-have feature), never only "the main" one. Avoid the words "main" and "mainly".
+  If you give examples, make clear that several can apply.
+- One question about one topic. Never combine two questions in one sentence (for
+  example sign-in method and permissions); do not join them with "and" or a dash.
+- Under 25 words, everyday language. Output only the question.
+
+=== USER ===
+TARGET SLOT: security_rules (login method, account types, permissions, privacy needs)
+STATUS: UNCLEAR
+WHAT WE KNOW: We haven’t decided yet whether customers need accounts or can just order as guests.
+
+CONVERSATION SO FAR:
+Client (initial request): Build me an online store for a local bakery.
+Analyst: What should the first version let customers do on your bakery's online store?
+Client: Customers should be able to order bread online.
+Analyst: What kinds of things should customers be able to do when ordering bread online?
+Client: They can pick what they want and choose a day to pick it up.
+Analyst: Who will be using the online store, for example customers, bakery staff, or others?
+Client: Customers of the bakery.
+Analyst: Are there any hard limits on this project, like a deadline, budget, team size, or required technology?
+Client: We have eight weeks, one developer, and a monthly budget of under 20 dollars.
+Analyst: Where will the online store get its information, like the bread options, prices, and pickup days?
+Client: The owners type in their products, prices and daily quantities. There is no inventory system.
+Analyst: Where should customers be able to use the online store—on a website, a phone app, or a computer program?
+Client: A website only, designed to be used on a phone, with no app-store app.
+Analyst: How should customers sign in to place an order, and what account types or permissions are needed?
+Client: We haven’t decided yet whether customers need accounts or can just order as guests.

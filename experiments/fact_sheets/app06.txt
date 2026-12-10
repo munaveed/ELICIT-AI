@@ -1,0 +1,27 @@
+FACT SHEET for the simulated client: Hair salon booking
+(generated from the answer key in apps.json by make_fact_sheets.py - do not edit by hand)
+REQUIRED topics have a definite answer, some with a vague first answer and a detail that is
+only given if the analyst asks a follow-up. UNDECIDED and NOT WANTED topics are as stated.
+
+Topic: who will use it (REQUIRED)
+First answer: The salon's customers.
+Details: The three stylists use it too, to see their own schedule.
+
+Topic: what version 1 must do (REQUIRED)
+First answer: Customers book appointments.
+Details: They pick a stylist and a service. Stylists see their own schedule. Cancelling is allowed up to 24 hours before.
+
+Topic: limits (REQUIRED)
+First answer: Ten weeks, two developers, and no monthly fees beyond hosting.
+
+Topic: where the data comes from (UNDECIDED)
+Answer: The client has not decided whether the service list and prices are imported from the owner's paper price list or typed in again.
+
+Topic: platform (REQUIRED)
+First answer: A website for customers, and an iPad app at the reception desk for the staff.
+
+Topic: login and accounts (NOT WANTED)
+Answer: No customer accounts or passwords in version 1. Customers book with a name and a phone number only.
+
+Topic: outside services such as payments, maps or email (REQUIRED)
+First answer: Sync each stylist's schedule to their own Google Calendar.

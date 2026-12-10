@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "platform": {
+      "status": "DEFINED",
+      "value": "Website only, designed to be used on a phone, no app-store app"
+    }
+  }
+}

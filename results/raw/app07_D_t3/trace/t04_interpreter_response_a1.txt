@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "data_sources": {
+      "status": "DEFINED",
+      "value": "All notes typed by me, plus one-time import of a folder of existing text files"
+    }
+  }
+}

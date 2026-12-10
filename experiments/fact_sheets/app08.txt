@@ -1,0 +1,27 @@
+FACT SHEET for the simulated client: Student carpool
+(generated from the answer key in apps.json by make_fact_sheets.py - do not edit by hand)
+REQUIRED topics have a definite answer, some with a vague first answer and a detail that is
+only given if the analyst asks a follow-up. UNDECIDED and NOT WANTED topics are as stated.
+
+Topic: who will use it (REQUIRED)
+First answer: Students.
+Details: Both drivers with cars and riders without. One university only.
+
+Topic: what version 1 must do (REQUIRED)
+First answer: Students share rides.
+Details: Drivers post trips with a time and free seats. Riders search by neighbourhood and request a seat. Drivers accept or decline.
+
+Topic: limits (REQUIRED)
+First answer: Eleven weeks, three developers, and no budget for paid services.
+
+Topic: where the data comes from (REQUIRED)
+First answer: Drivers and riders type in their own trips and neighbourhoods.
+
+Topic: platform (UNDECIDED)
+Answer: The client has not decided between a phone app and a website.
+
+Topic: login and accounts (NOT WANTED)
+Answer: No accounts or passwords in version 1. People enter a first name and a phone number each time.
+
+Topic: outside services such as payments, maps or email (REQUIRED)
+First answer: Show pickup spots on a map and let riders open the route in their phone's map app.

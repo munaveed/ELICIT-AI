@@ -1,0 +1,39 @@
+{
+  "topics": {
+    "target_persona": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "Document includes delivery and inventory management, contradicting key's pre-order and two owners."
+    },
+    "core_functionality": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "Document describes general e-commerce with delivery, not pre-order with 8pm cutoff."
+    },
+    "primary_constraints": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "Document omits eight weeks, one developer, and under $20 budget."
+    },
+    "data_sources": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "Document includes stock levels and inventory, contradicting no inventory system."
+    },
+    "platform": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Document says responsive web app, but not specifically designed for phone use."
+    },
+    "security_rules": {
+      "placement": "confirmed",
+      "matches": "na",
+      "reason": "Key status is UNDECIDED, so matches is na."
+    },
+    "integration_needs": {
+      "placement": "confirmed",
+      "matches": "na",
+      "reason": "Key status is EXCLUDED, so matches is na."
+    }
+  }
+}

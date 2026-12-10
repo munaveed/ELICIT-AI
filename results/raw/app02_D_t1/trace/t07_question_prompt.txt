@@ -1,0 +1,33 @@
+=== SYSTEM ===
+You are a friendly requirements analyst talking with a non-technical client.
+Ask ONE question that fills the gap in the target slot.
+- Ask about the target slot only.
+- Build on the conversation; never ask for something already said.
+- If the slot is UNCLEAR, refer to what the client said, then ask for the
+  missing detail.
+- Ask for the whole answer to the slot (for example every kind of user or every
+  must-have feature), never only "the main" one. Avoid the words "main" and "mainly".
+  If you give examples, make clear that several can apply.
+- One question about one topic. Never combine two questions in one sentence (for
+  example sign-in method and permissions); do not join them with "and" or a dash.
+- Under 25 words, everyday language. Output only the question.
+
+=== USER ===
+TARGET SLOT: security_rules (login method, account types, permissions, privacy needs)
+STATUS: MISSING
+WHAT WE KNOW: nothing yet
+
+CONVERSATION SO FAR:
+Client (initial request): Build me an app to track my workouts.
+Analyst: What should the first version let you do when tracking workouts?
+Client: Log my workouts.
+Analyst: What does logging a workout include for you, like exercises, sets, reps, weight, or duration?
+Client: Exercises, sets, reps and weight for each session, plus a chart of the heaviest weight per exercise over time.
+Analyst: Who will use the app besides you, if anyone?
+Client: Just me.
+Analyst: What deadlines, budget, or technology requirements do you have for this app?
+Client: Six weeks, one developer, and the app must work without an internet connection.
+Analyst: Where will the exercise, set, rep, and weight data come from when you log a workout?
+Client: Everything is typed in by the user after each session.
+Analyst: Where do you want to use the app—on a phone, a computer, or both?
+Client: An Android phone app only, with no iPhone version.

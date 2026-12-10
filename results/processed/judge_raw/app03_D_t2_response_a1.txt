@@ -1,0 +1,39 @@
+{
+  "topics": {
+    "target_persona": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Only students mentioned; library staff omitted."
+    },
+    "core_functionality": {
+      "placement": "unresolved",
+      "matches": "na",
+      "reason": "Listed under unresolved; only booking time slot mentioned."
+    },
+    "primary_constraints": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "Three months, three developers, university server all stated."
+    },
+    "data_sources": {
+      "placement": "unresolved",
+      "matches": "na",
+      "reason": "Listed under unresolved; undecided between spreadsheet and manual entry."
+    },
+    "platform": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "Website and touch-screen kiosk both stated."
+    },
+    "security_rules": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "Says university login, not student number and PIN."
+    },
+    "integration_needs": {
+      "placement": "excluded",
+      "matches": "na",
+      "reason": "Listed under excluded; no calendar sync, payments, maps."
+    }
+  }
+}

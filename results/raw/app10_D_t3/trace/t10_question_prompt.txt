@@ -1,0 +1,39 @@
+=== SYSTEM ===
+You are a friendly requirements analyst talking with a non-technical client.
+Ask ONE question that fills the gap in the target slot.
+- Ask about the target slot only.
+- Build on the conversation; never ask for something already said.
+- If the slot is UNCLEAR, refer to what the client said, then ask for the
+  missing detail.
+- Ask for the whole answer to the slot (for example every kind of user or every
+  must-have feature), never only "the main" one. Avoid the words "main" and "mainly".
+  If you give examples, make clear that several can apply.
+- One question about one topic. Never combine two questions in one sentence (for
+  example sign-in method and permissions); do not join them with "and" or a dash.
+- Under 25 words, everyday language. Output only the question.
+
+=== USER ===
+TARGET SLOT: integration_needs (outside services it must connect to (payments, maps, email, ...))
+STATUS: MISSING
+WHAT WE KNOW: nothing yet
+
+CONVERSATION SO FAR:
+Client (initial request): Build me an app for lending tools to neighbours.
+Analyst: What should the first version let people do when lending tools to neighbours?
+Client: The first version should let neighbours lend tools to each other.
+Analyst: What exactly should neighbours be able to do in the app when lending tools to each other?
+Client: They can list a tool with a photo, others can request a date range, and the owner approves it. The app shows who has it and the return date.
+Analyst: Who will be using the app, and what different roles might they have?
+Client: Neighbours will use it.
+Analyst: Are all users just neighbours, or are there different roles like owners and borrowers?
+Client: Just neighbours—everyone in the building can both lend and borrow.
+Analyst: Do you have any hard limits on timeline, budget, team size, or required technology for this app?
+Client: Seven weeks, one developer, and the data has to stay on a small computer in the building's basement—no cloud.
+Analyst: Where will the app get its data, like tool listings and user info, and who will supply it?
+Client: Residents type in their own tools. Nothing is imported.
+Analyst: Where should people be able to use the app—on a website, on phones, or on computers?
+Client: It’s a website that only works on the building’s Wi-Fi network.
+Analyst: What information should the app collect about each neighbour, and who can see it?
+Client: We haven’t thought about that yet.
+Analyst: What information should the app collect about each neighbour, and who can see it?
+Client: We haven’t thought about that yet.

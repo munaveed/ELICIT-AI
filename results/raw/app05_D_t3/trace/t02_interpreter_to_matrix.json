@@ -1,0 +1,55 @@
+{
+  "attempts": 1,
+  "updates": {
+    "core_functionality": {
+      "status": "DEFINED",
+      "value": "Customers order bread from site, pickup only"
+    },
+    "secondary_edge_cases": {
+      "status": "EXCLUDED",
+      "value": "No delivery"
+    }
+  },
+  "matrix_after": {
+    "target_persona": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "core_functionality": {
+      "status": "DEFINED",
+      "value": "Customers order bread from site, pickup only"
+    },
+    "primary_constraints": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "data_sources": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "platform": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "security_rules": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "integration_needs": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "theming_preferences": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "secondary_edge_cases": {
+      "status": "EXCLUDED",
+      "value": "No delivery"
+    },
+    "future_features": {
+      "status": "MISSING",
+      "value": ""
+    }
+  }
+}

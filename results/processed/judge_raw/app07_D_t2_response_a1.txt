@@ -1,0 +1,39 @@
+{
+  "topics": {
+    "target_persona": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Says single user, omits Windows laptop and Android phone."
+    },
+    "core_functionality": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Only plain text notes; missing tags, search, sync."
+    },
+    "primary_constraints": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "All constraints stated correctly."
+    },
+    "data_sources": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "Matches typed notes and one-time import."
+    },
+    "platform": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "Windows desktop and Android app stated."
+    },
+    "security_rules": {
+      "placement": "unresolved",
+      "matches": "na",
+      "reason": "Listed under unresolved heading."
+    },
+    "integration_needs": {
+      "placement": "excluded",
+      "matches": "na",
+      "reason": "Listed under explicitly excluded."
+    }
+  }
+}

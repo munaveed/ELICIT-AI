@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "data_sources": {
+      "status": "UNCLEAR",
+      "value": "Restaurants type in their own menus and prices by hand. Customer details and orders not covered."
+    }
+  }
+}

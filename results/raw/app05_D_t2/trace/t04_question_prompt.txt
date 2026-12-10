@@ -1,0 +1,27 @@
+=== SYSTEM ===
+You are a friendly requirements analyst talking with a non-technical client.
+Ask ONE question that fills the gap in the target slot.
+- Ask about the target slot only.
+- Build on the conversation; never ask for something already said.
+- If the slot is UNCLEAR, refer to what the client said, then ask for the
+  missing detail.
+- Ask for the whole answer to the slot (for example every kind of user or every
+  must-have feature), never only "the main" one. Avoid the words "main" and "mainly".
+  If you give examples, make clear that several can apply.
+- One question about one topic. Never combine two questions in one sentence (for
+  example sign-in method and permissions); do not join them with "and" or a dash.
+- Under 25 words, everyday language. Output only the question.
+
+=== USER ===
+TARGET SLOT: primary_constraints (hard limits: timeline, budget, team size, required technology)
+STATUS: MISSING
+WHAT WE KNOW: nothing yet
+
+CONVERSATION SO FAR:
+Client (initial request): Build me an online store for a local bakery.
+Analyst: What should the first version let customers do, like browsing items, ordering, or scheduling pickups?
+Client: Customers order bread online.
+Analyst: Who will use the online store, for example walk-in customers, regular subscribers, or bakery staff?
+Client: Customers of the bakery.
+Analyst: Could you describe the different kinds of customers who will use it, like one-time shoppers, regulars, or wholesale buyers?
+Client: All our customers are local to one town, and the two bakery owners also use it to see and prepare orders.

@@ -1,0 +1,12 @@
+{
+  "updates": {
+    "core_functionality": {
+      "status": "UNCLEAR",
+      "value": "online store for a local bakery"
+    },
+    "target_persona": {
+      "status": "UNCLEAR",
+      "value": "local bakery customers"
+    }
+  }
+}

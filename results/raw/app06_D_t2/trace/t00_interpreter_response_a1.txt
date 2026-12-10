@@ -1,0 +1,12 @@
+{
+  "updates": {
+    "core_functionality": {
+      "status": "UNCLEAR",
+      "value": "appointment booking app for a hair salon"
+    },
+    "target_persona": {
+      "status": "UNCLEAR",
+      "value": "hair salon"
+    }
+  }
+}

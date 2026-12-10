@@ -1,0 +1,51 @@
+{
+  "attempts": 1,
+  "updates": {
+    "target_persona": {
+      "status": "DEFINED",
+      "value": "Just neighbours—everyone in the building can both lend and borrow."
+    }
+  },
+  "matrix_after": {
+    "target_persona": {
+      "status": "DEFINED",
+      "value": "Just neighbours—everyone in the building can both lend and borrow."
+    },
+    "core_functionality": {
+      "status": "DEFINED",
+      "value": "List a tool with a photo, request a date range, owner approves, show who has it and return date."
+    },
+    "primary_constraints": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "data_sources": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "platform": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "security_rules": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "integration_needs": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "theming_preferences": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "secondary_edge_cases": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "future_features": {
+      "status": "MISSING",
+      "value": ""
+    }
+  }
+}

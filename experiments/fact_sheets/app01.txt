@@ -1,0 +1,28 @@
+FACT SHEET for the simulated client: Pet shelter adoptions
+(generated from the answer key in apps.json by make_fact_sheets.py - do not edit by hand)
+REQUIRED topics have a definite answer, some with a vague first answer and a detail that is
+only given if the analyst asks a follow-up. UNDECIDED and NOT WANTED topics are as stated.
+
+Topic: who will use it (REQUIRED)
+First answer: Shelter staff, mostly.
+Details: Adopters use it too, to apply for an animal. Two kinds of users.
+
+Topic: what version 1 must do (REQUIRED)
+First answer: People can apply to adopt an animal.
+Details: Staff post profiles with photos and review the applications. Marking an animal adopted hides it.
+
+Topic: limits (REQUIRED)
+First answer: Ten weeks, a team of two students, and a free hosting plan only.
+
+Topic: where the data comes from (REQUIRED)
+First answer: Staff type in the animal details and upload the photos, and adopters type in their own application. There is no existing database.
+
+Topic: platform (UNDECIDED)
+Answer: The client has not decided between a website and a phone app yet.
+
+Topic: login and accounts (REQUIRED)
+First answer: Staff need to log in.
+Details: Username and password for staff. Adopters have no account and apply with only an email address.
+
+Topic: outside services such as payments, maps or email (NOT WANTED)
+Answer: No outside services in version 1: no payment of adoption fees, no maps and no email sending.

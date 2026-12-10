@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "data_sources": {
+      "status": "UNCLEAR",
+      "value": "Undecided between importing from owner's paper price list or typing in again"
+    }
+  }
+}

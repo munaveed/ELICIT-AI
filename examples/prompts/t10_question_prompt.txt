@@ -1,0 +1,39 @@
+=== SYSTEM ===
+You are a friendly requirements analyst talking with a non-technical client.
+Ask ONE question that fills the gap in the target slot.
+- Ask about the target slot only.
+- Build on the conversation; never ask for something already said.
+- If the slot is UNCLEAR, refer to what the client said, then ask for the
+  missing detail.
+- Ask for the whole answer to the slot (for example every kind of user or every
+  must-have feature), never only "the main" one. Avoid the words "main" and "mainly".
+  If you give examples, make clear that several can apply.
+- One question about one topic. Never combine two questions in one sentence (for
+  example sign-in method and permissions); do not join them with "and" or a dash.
+- Under 25 words, everyday language. Output only the question.
+
+=== USER ===
+TARGET SLOT: integration_needs (outside services it must connect to (payments, maps, email, ...))
+STATUS: MISSING
+WHAT WE KNOW: nothing yet
+
+CONVERSATION SO FAR:
+Client (initial request): Build me an app like Uber Eats.
+Analyst: What should the first version be able to do for customers, restaurants, and couriers?
+Client: For customers, it should let them browse restaurants, order food, and track the order live on a map. Restaurants will manage their menu and orders, and delivery drivers will get their assignments from an admin who assigns them by hand.
+Analyst: Who will be using the app, and what different roles or types of users should it support?
+Client: Customers who order food.
+Analyst: Who else will use the app besides customers, like restaurant staff, drivers, or admins?
+Client: Also restaurants, who manage their menu and orders, and delivery drivers. Three kinds of users.
+Analyst: What is the deadline for the first version, and what is the budget?
+Client: Three months, two developers, and no paid services.
+Analyst: Where will the app get its data, like restaurant menus, customer details, and orders, and who will supply each of those?
+Client: Restaurants type in their own menus and prices by hand.
+Analyst: Where will customer details and orders come from, and who will supply them?
+Client: I haven't thought about that.
+Analyst: Where should the app run—on the web, on phones, on computers, or some combination?
+Client: A mobile app for both iPhone and Android.
+Analyst: How should people sign in, and what different account types or permissions should customers, restaurants, and drivers have?
+Client: I need login.
+Analyst: What kind of login do you want for customers, restaurants, and drivers—like email and password, phone number, or social accounts?
+Client: Email and password. Customers, restaurants and drivers each have their own type of account.

@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "platform": {
+      "status": "DEFINED",
+      "value": "Android phone app only, no iPhone version"
+    }
+  }
+}

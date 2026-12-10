@@ -1,0 +1,39 @@
+{
+  "topics": {
+    "target_persona": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "States all residents can lend and borrow."
+    },
+    "core_functionality": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "Lists tool with photo, request date range, owner approves, shows who has it and return date."
+    },
+    "primary_constraints": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "Seven weeks, one developer, basement computer, no cloud."
+    },
+    "data_sources": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "Residents type in tools, nothing imported."
+    },
+    "platform": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "Website only on building Wi-Fi."
+    },
+    "security_rules": {
+      "placement": "unresolved",
+      "matches": "na",
+      "reason": "Listed under unresolved as not discussed."
+    },
+    "integration_needs": {
+      "placement": "unresolved",
+      "matches": "na",
+      "reason": "Listed under unresolved, email reminders undecided."
+    }
+  }
+}

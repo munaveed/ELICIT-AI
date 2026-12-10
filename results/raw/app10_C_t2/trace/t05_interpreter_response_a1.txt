@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "primary_constraints": {
+      "status": "DEFINED",
+      "value": "Seven weeks, one developer, data must stay on a small computer in the building's basement, no cloud"
+    }
+  }
+}

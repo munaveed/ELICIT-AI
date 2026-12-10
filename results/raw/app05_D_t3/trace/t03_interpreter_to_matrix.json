@@ -1,0 +1,51 @@
+{
+  "attempts": 1,
+  "updates": {
+    "target_persona": {
+      "status": "DEFINED",
+      "value": "Customers and the two bakery owners"
+    }
+  },
+  "matrix_after": {
+    "target_persona": {
+      "status": "DEFINED",
+      "value": "Customers and the two bakery owners"
+    },
+    "core_functionality": {
+      "status": "DEFINED",
+      "value": "Customers order bread from site, pickup only"
+    },
+    "primary_constraints": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "data_sources": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "platform": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "security_rules": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "integration_needs": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "theming_preferences": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "secondary_edge_cases": {
+      "status": "EXCLUDED",
+      "value": "No delivery"
+    },
+    "future_features": {
+      "status": "MISSING",
+      "value": ""
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "topics": {
+    "target_persona": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "States students who drive and need rides at one university."
+    },
+    "core_functionality": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "Describes matching and messaging, not driver posts with seats and requests."
+    },
+    "primary_constraints": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "Mentions free/low-cost and devices, not 11 weeks, 3 developers, no budget."
+    },
+    "data_sources": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "Says profiles and maps, not drivers/riders typing trips and neighbourhoods."
+    },
+    "platform": {
+      "placement": "confirmed",
+      "matches": "na",
+      "reason": "Document chooses native app and web portal, but key is undecided."
+    },
+    "security_rules": {
+      "placement": "confirmed",
+      "matches": "na",
+      "reason": "Document requires email verification and accounts, but key excludes them."
+    },
+    "integration_needs": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Mentions map integration, but not opening route in phone's map app."
+    }
+  }
+}

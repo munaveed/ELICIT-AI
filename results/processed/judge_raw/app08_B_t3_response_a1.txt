@@ -1,0 +1,39 @@
+{
+  "topics": {
+    "target_persona": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Says university students, not drivers and riders specifically."
+    },
+    "core_functionality": {
+      "placement": "unresolved",
+      "matches": "na",
+      "reason": "Listed under unresolved, only says students share rides."
+    },
+    "primary_constraints": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "States eleven weeks, three developers, no paid services."
+    },
+    "data_sources": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "States drivers and riders type trips and neighbourhoods."
+    },
+    "platform": {
+      "placement": "unresolved",
+      "matches": "na",
+      "reason": "Listed under unresolved, says not decided yet."
+    },
+    "security_rules": {
+      "placement": "excluded",
+      "matches": "na",
+      "reason": "States no accounts or passwords, first name and phone."
+    },
+    "integration_needs": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "States map pickup spots and open route in map app."
+    }
+  }
+}

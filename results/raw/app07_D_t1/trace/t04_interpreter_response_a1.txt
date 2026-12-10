@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "data_sources": {
+      "status": "DEFINED",
+      "value": "All notes are typed by the user. The app can import a folder of existing text files once."
+    }
+  }
+}

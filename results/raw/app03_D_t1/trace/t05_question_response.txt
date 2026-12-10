@@ -1,0 +1,1 @@
+Where will the room and booking information come from — the library staff, an existing system, or somewhere else?

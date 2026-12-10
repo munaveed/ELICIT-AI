@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "security_rules": {
+      "status": "DEFINED",
+      "value": "Staff log in with username and password. Adopters don't get an account—they just apply with an email address."
+    }
+  }
+}

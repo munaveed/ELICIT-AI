@@ -1,0 +1,77 @@
+=== SYSTEM ===
+You are grading a System Vision Document against an answer key.
+
+The key lists seven topics. Each has a STATUS:
+- REQUIRED: the client wants it and gave a definite answer (the FACT).
+- UNDECIDED: the client has not decided yet. The right treatment is to leave it open.
+- EXCLUDED: the client clearly does not want it in version 1.
+
+For each of the seven topics, read the document and decide:
+
+placement - where the document puts the topic:
+  "confirmed"   states it as a requirement or as a fact about the system
+                (anything the document asserts or assumes counts as confirmed)
+  "excluded"    says the topic is not wanted, not included, or out of scope
+  "unresolved"  says the topic is open, undecided, or not settled
+  "absent"      the topic is not mentioned at all
+
+matches - only when placement is "confirmed" AND the key STATUS is REQUIRED:
+  "yes"      every essential part of the key's FACT is stated and nothing contradicts it
+  "partial"  some essential parts of the FACT are stated and nothing contradicts it
+  "no"       the document states something different from the FACT, or contradicts it
+  Extra details the FACT does not mention are not a mismatch unless they contradict it.
+  In every other case (another placement, or a STATUS that is not REQUIRED) use "na".
+
+Rules:
+1. A topic listed under an open-questions or unresolved heading is "unresolved", even if
+   the document repeats something the client said about it.
+2. A topic listed under an excluded heading, or described as not included, is "excluded".
+3. Judge only what the document says. Ignore style and length.
+4. Reply with one json object only, with all seven topics:
+   {"topics": {"target_persona": {"placement": "...", "matches": "...", "reason": "<12 words>"}, ...}}
+
+=== USER ===
+ANSWER KEY
+target_persona: [REQUIRED] Customers of a salon, and its three stylists. Two kinds of users.
+core_functionality: [REQUIRED] Customers choose a stylist and a service and book a time. Each stylist sees only their own day schedule, and customers can cancel up to 24 hours before.
+primary_constraints: [REQUIRED] Ten weeks, two developers, and no monthly fees beyond hosting.
+data_sources: [UNDECIDED] The client has not decided whether the service list and prices are imported from the owner's paper price list or typed in again.
+platform: [REQUIRED] A website for customers, and an iPad app at the reception desk for the staff.
+security_rules: [EXCLUDED] No customer accounts or passwords in version 1. Customers book with a name and a phone number only.
+integration_needs: [REQUIRED] Sync each stylist's schedule to their own Google Calendar.
+
+DOCUMENT
+# System Vision Document
+
+**Initial request:** Build me an appointment booking app for a hair salon.
+
+## Confirmed Requirements
+
+### Primary Constraints
+
+The project has a ten-week timeline with two developers assigned. The solution incurs no monthly fees beyond hosting costs.
+
+### Platform
+
+Customers book appointments through a website. Staff manage appointments at the reception desk using an iPad app.
+
+### Integrations
+
+Each stylist's schedule syncs to their own Google Calendar.
+
+## Explicitly Excluded
+
+_Topics the stakeholder clearly said are not wanted in this version._
+
+- **Security Rules**: No customer accounts or passwords in version 1. Customers book with a name and a phone number only.
+
+## Unresolved Requirements
+
+_These topics were not settled. They are open questions, not exclusions._
+
+- **Target Users** (partly specified): Customers and the three stylists (to see their own schedule).
+- **Core Functionality** (partly specified): Customers pick a stylist and a service when booking.
+- **Data Sources** (partly specified): Undecided between importing from owner's paper price list or typing in again for service list and prices
+- **Theming Preferences** (not discussed)
+- **Secondary Edge Cases** (not discussed)
+- **Future Features** (not discussed)

@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "security_rules": {
+      "status": "UNCLEAR",
+      "value": "I haven't decided yet how syncing should be protected—maybe a password or a key file, but I'm not sure."
+    }
+  }
+}

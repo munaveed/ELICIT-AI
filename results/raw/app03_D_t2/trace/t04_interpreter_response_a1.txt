@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "primary_constraints": {
+      "status": "DEFINED",
+      "value": "Three months, three developers, runs on university's own server"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "topics": {
+    "target_persona": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Students and staff included, but faculty added; staff role differs."
+    },
+    "core_functionality": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "No two-hour limit; staff can block but not cancel."
+    },
+    "primary_constraints": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "States four-hour limit, not three months/developers/server."
+    },
+    "data_sources": {
+      "placement": "confirmed",
+      "matches": "na",
+      "reason": "Assumes central database, but key is undecided."
+    },
+    "platform": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "Web and mobile app, but no kiosk."
+    },
+    "security_rules": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "SSO instead of student number/PIN and staff password."
+    },
+    "integration_needs": {
+      "placement": "confirmed",
+      "matches": "na",
+      "reason": "Includes calendar sync, but key excludes it."
+    }
+  }
+}

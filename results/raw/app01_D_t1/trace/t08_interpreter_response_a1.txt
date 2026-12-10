@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "security_rules": {
+      "status": "DEFINED",
+      "value": "Staff use username and password; adopters don't get accounts, just apply with email."
+    }
+  }
+}

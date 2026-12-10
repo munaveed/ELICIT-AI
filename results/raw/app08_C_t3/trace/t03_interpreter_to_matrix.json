@@ -1,0 +1,51 @@
+{
+  "attempts": 1,
+  "updates": {
+    "primary_constraints": {
+      "status": "DEFINED",
+      "value": "eleven weeks, three developers, no budget for paid services"
+    }
+  },
+  "matrix_after": {
+    "target_persona": {
+      "status": "DEFINED",
+      "value": "university students"
+    },
+    "core_functionality": {
+      "status": "DEFINED",
+      "value": "Drivers post trip with time and free seats; riders search by neighbourhood and request seat; drivers accept/decline requests."
+    },
+    "primary_constraints": {
+      "status": "DEFINED",
+      "value": "eleven weeks, three developers, no budget for paid services"
+    },
+    "data_sources": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "platform": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "security_rules": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "integration_needs": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "theming_preferences": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "secondary_edge_cases": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "future_features": {
+      "status": "MISSING",
+      "value": ""
+    }
+  }
+}

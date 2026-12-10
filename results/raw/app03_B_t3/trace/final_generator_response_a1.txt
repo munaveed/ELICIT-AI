@@ -1,0 +1,7 @@
+## Primary Constraints
+The project must be completed within three months by a team of three developers.
+The system must run on the university's own server.
+
+## Platform
+The system is delivered as a website.
+The system also includes a touch-screen kiosk at the library entrance.

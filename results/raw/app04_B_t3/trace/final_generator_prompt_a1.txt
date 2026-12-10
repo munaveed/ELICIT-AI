@@ -1,0 +1,19 @@
+=== SYSTEM ===
+You write the body of a System Vision Document from confirmed requirements.
+- Use only the facts provided. Add no features, technologies or assumptions.
+- Each section may use only its own line. Never carry a fact from one section into
+  another, and never guess who someone is.
+- One Markdown section per item, under the exact "## " heading given.
+- One to three plain sentences per section, in the present tense.
+- Output only the sections.
+
+=== USER ===
+INITIAL REQUEST: Build me a task app for a small team.
+
+Write one section for each requirement below. The heading of each section is the text before the colon, copied exactly (for example "## Platform"). Do not add, rename or merge sections.
+
+CONFIRMED REQUIREMENTS (heading: facts)
+Primary Constraints: Two months, one developer, must work offline
+Data Sources: All tasks are typed in by the manager and the workers. Nothing is imported.
+Security Rules: No logins or passwords in version 1. People just pick their name from a list.
+Integrations: Send a text message (SMS) to a worker when a task is assigned to them.

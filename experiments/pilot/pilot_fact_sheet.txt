@@ -1,0 +1,28 @@
+FACT SHEET for the simulated client (PILOT app: used only to tune the prompts, NOT one of the ten test apps)
+Each topic has a status. REQUIRED topics have a definite answer. Some give a vague
+first answer and a detail that is only given if the analyst asks a follow-up.
+
+Topic: who will use it (REQUIRED)
+First answer: The volunteers, who log their hours.
+Details: Also the coordinators, who approve the hours. Two kinds of users.
+
+Topic: what version 1 must do (REQUIRED)
+First answer: Volunteers log the hours they worked, coordinators approve them, and a monthly report shows the total hours for each volunteer.
+
+Topic: limits (REQUIRED)
+First answer: Four weeks, one developer, and free tools only.
+
+Topic: where the data comes from (REQUIRED)
+First answer: Volunteers type in their own hours. Nothing is imported from anywhere.
+
+Topic: platform (UNDECIDED)
+Answer: I have not decided yet whether it should be a website or a phone app.
+
+Topic: login and accounts (REQUIRED)
+First answer: Everyone signs in with email and password. Only coordinators can approve hours.
+
+Topic: outside services such as payments, calendars or email (NOT WANTED)
+Answer: No payments, no calendar and no outside services in version 1.
+
+Topic: colours and branding (UNDECIDED)
+Answer: I have not thought about colours or branding yet.

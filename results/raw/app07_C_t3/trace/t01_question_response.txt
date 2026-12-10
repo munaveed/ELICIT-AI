@@ -1,0 +1,1 @@
+What must the app let you do with a note in the first version, like create, edit, search, or share?

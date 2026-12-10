@@ -1,0 +1,31 @@
+HAND-CHECK INSTRUCTIONS
+=======================
+
+Do your own copy of each sheet, alone. Do not talk about the items and do not open the files whose
+name ends in DO_NOT_OPEN_YET until both of you have finished. Leave a cell empty only if you truly cannot decide.
+
+PART 1: JUDGE CHECK  (judge_check_A.csv or judge_check_B.csv, documents in the folder judge_docs)
+For every row, open the document named in the "document" column and read how it treats the topic.
+Fill in two columns.
+
+placement - where the document puts the topic:
+  confirmed    states it as a requirement or as a fact about the system (anything it asserts or assumes)
+  excluded     says the system will NOT have or include it (for example no accounts, no logins, no payments)
+  unresolved   says the topic is open, undecided or not settled
+  absent       the topic is not mentioned at all
+
+matches - ONLY when placement is "confirmed" AND key_status is REQUIRED (otherwise leave it as na):
+  yes      every essential part of key_fact is stated and nothing contradicts it
+  partial  some essential parts are stated, nothing contradicts it (more general or less detailed is partial)
+  no       the document says something that conflicts with key_fact
+
+PART 2: LABEL CHECK  (label_check_A.csv or label_check_B.csv)
+Each row is a question an analyst asked and the client's answer. Decide what status the topic should have if
+this answer were all you knew about it. Write one word in the "label" column:
+  DEFINED   a concrete choice; a developer could start designing without another question
+  UNCLEAR   the topic is touched but a needed detail is missing, or the client is unsure or undecided,
+            or the answer names only part of what the question asked about
+  EXCLUDED  the client clearly says this topic is not wanted or not needed in version 1
+  NONE      the answer adds nothing (for example "I don't know" or "I haven't thought about that")
+
+When both of you have finished, run  handcheck_report.bat  (see the instructions it prints).

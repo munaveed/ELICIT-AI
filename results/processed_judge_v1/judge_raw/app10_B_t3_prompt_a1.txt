@@ -1,0 +1,78 @@
+=== SYSTEM ===
+You are grading a System Vision Document against an answer key.
+
+The key lists seven topics. Each has a STATUS:
+- REQUIRED: the client wants it and gave a definite answer (the FACT).
+- UNDECIDED: the client has not decided yet. The right treatment is to leave it open.
+- EXCLUDED: the client clearly does not want it in version 1.
+
+For each of the seven topics, read the document and decide:
+
+placement - where the document puts the topic:
+  "confirmed"   states it as a requirement or as a fact about the system
+                (anything the document asserts or assumes counts as confirmed)
+  "excluded"    says the topic is not wanted, not included, or out of scope
+  "unresolved"  says the topic is open, undecided, or not settled
+  "absent"      the topic is not mentioned at all
+
+matches - only when placement is "confirmed" AND the key STATUS is REQUIRED:
+  "yes"      every essential part of the key's FACT is stated and nothing contradicts it
+  "partial"  some essential parts of the FACT are stated and nothing contradicts it
+  "no"       the document states something different from the FACT, or contradicts it
+  Extra details the FACT does not mention are not a mismatch unless they contradict it.
+  In every other case (another placement, or a STATUS that is not REQUIRED) use "na".
+
+Rules:
+1. A topic listed under an open-questions or unresolved heading is "unresolved", even if
+   the document repeats something the client said about it.
+2. A topic listed under an excluded heading, or described as not included, is "excluded".
+3. Judge only what the document says. Ignore style and length.
+4. Reply with one json object only, with all seven topics:
+   {"topics": {"target_persona": {"placement": "...", "matches": "...", "reason": "<12 words>"}, ...}}
+
+=== USER ===
+ANSWER KEY
+target_persona: [REQUIRED] Residents of one apartment building with about 40 flats. Everyone can both lend and borrow.
+core_functionality: [REQUIRED] Residents list a tool with a photo, others request to borrow it for a date range, the owner approves, and the app shows who has each tool and when it is due back.
+primary_constraints: [REQUIRED] Seven weeks, one developer, and the data must stay on a small computer in the building's basement, with no cloud.
+data_sources: [REQUIRED] Residents type in their own tools. Nothing is imported.
+platform: [REQUIRED] A website that only works on the building's Wi-Fi network.
+security_rules: [EXCLUDED] No logins or passwords in version 1.
+integration_needs: [UNDECIDED] The client has not decided whether the app should send email reminders about return dates.
+
+DOCUMENT
+# System Vision Document
+
+**Initial request:** Build me an app for lending tools to neighbours.
+
+## Confirmed Requirements
+
+### Primary Constraints
+The project has a seven-week timeline and one developer.
+All data is stored on a small computer in the basement.
+No cloud services are used.
+
+### Data Sources
+Residents type in their own tools.
+Nothing is imported.
+
+### Platform
+The system is a website.
+The website only works on the building's Wi-Fi network.
+
+## Explicitly Excluded
+
+_Topics the stakeholder clearly said are not wanted in this version._
+
+- **Security Rules**: No logins or passwords in version 1.
+
+## Unresolved Requirements
+
+_These topics were not settled. They are open questions, not exclusions._
+
+- **Target Users** (partly specified): Neighbours.
+- **Core Functionality** (partly specified): Neighbours lend tools to each other.
+- **Integrations** (partly specified): I haven't decided whether the app should send email reminders about return dates.
+- **Theming Preferences** (not discussed)
+- **Secondary Edge Cases** (not discussed)
+- **Future Features** (not discussed)

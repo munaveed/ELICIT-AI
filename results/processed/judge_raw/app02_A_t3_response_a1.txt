@@ -1,0 +1,39 @@
+{
+  "topics": {
+    "target_persona": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Says single primary user but not owner who lifts weights."
+    },
+    "core_functionality": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Logs sessions with exercises, sets, reps, weight; chart missing."
+    },
+    "primary_constraints": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Offline mentioned; six weeks and one developer missing."
+    },
+    "data_sources": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "Manual user input matches typed by user."
+    },
+    "platform": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "Says iOS and Android, but key requires Android only."
+    },
+    "security_rules": {
+      "placement": "confirmed",
+      "matches": "na",
+      "reason": "Key status EXCLUDED, document confirms local storage."
+    },
+    "integration_needs": {
+      "placement": "excluded",
+      "matches": "na",
+      "reason": "Document excludes integrations, key is UNDECIDED."
+    }
+  }
+}

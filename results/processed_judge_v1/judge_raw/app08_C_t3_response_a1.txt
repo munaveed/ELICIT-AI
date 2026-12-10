@@ -1,0 +1,39 @@
+{
+  "topics": {
+    "target_persona": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Says university students, omits drivers and riders needing rides."
+    },
+    "core_functionality": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "States all required functionality."
+    },
+    "primary_constraints": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "States all constraints."
+    },
+    "data_sources": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "States drivers and riders type their own data."
+    },
+    "platform": {
+      "placement": "unresolved",
+      "matches": "na",
+      "reason": "Listed under unresolved requirements."
+    },
+    "security_rules": {
+      "placement": "excluded",
+      "matches": "na",
+      "reason": "Listed under explicitly excluded."
+    },
+    "integration_needs": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "States map display and route opening."
+    }
+  }
+}

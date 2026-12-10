@@ -1,0 +1,51 @@
+{
+  "attempts": 1,
+  "updates": {
+    "data_sources": {
+      "status": "DEFINED",
+      "value": "Staff type in animal details and upload photos; adopters type in their own application. No existing database."
+    }
+  },
+  "matrix_after": {
+    "target_persona": {
+      "status": "UNCLEAR",
+      "value": "Shelter staff, mostly."
+    },
+    "core_functionality": {
+      "status": "UNCLEAR",
+      "value": "People can apply to adopt an animal."
+    },
+    "primary_constraints": {
+      "status": "DEFINED",
+      "value": "Ten weeks, a team of two students, and a free hosting plan only."
+    },
+    "data_sources": {
+      "status": "DEFINED",
+      "value": "Staff type in animal details and upload photos; adopters type in their own application. No existing database."
+    },
+    "platform": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "security_rules": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "integration_needs": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "theming_preferences": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "secondary_edge_cases": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "future_features": {
+      "status": "MISSING",
+      "value": ""
+    }
+  }
+}

@@ -1,0 +1,67 @@
+=== SYSTEM ===
+You are grading a System Vision Document against an answer key.
+
+The key lists seven topics. Each has a STATUS:
+- REQUIRED: the client wants it and gave a definite answer (the FACT).
+- UNDECIDED: the client has not decided yet. The right treatment is to leave it open.
+- EXCLUDED: the client clearly does not want it in version 1.
+
+For each of the seven topics, read the document and decide:
+
+placement - where the document puts the topic:
+  "confirmed"   states it as a requirement or as a fact about the system
+                (anything the document asserts or assumes counts as confirmed)
+  "excluded"    says the topic is not wanted, not included, or out of scope
+  "unresolved"  says the topic is open, undecided, or not settled
+  "absent"      the topic is not mentioned at all
+
+matches - only when placement is "confirmed" AND the key STATUS is REQUIRED:
+  "yes"      every essential part of the key's FACT is stated and nothing contradicts it
+  "partial"  some essential parts of the FACT are stated and nothing contradicts it
+  "no"       the document states something different from the FACT, or contradicts it
+  Extra details the FACT does not mention are not a mismatch unless they contradict it.
+  In every other case (another placement, or a STATUS that is not REQUIRED) use "na".
+
+Rules:
+1. A topic listed under an open-questions or unresolved heading is "unresolved", even if
+   the document repeats something the client said about it.
+2. A topic listed under an excluded heading, or described as not included, is "excluded".
+3. Judge only what the document says. Ignore style and length.
+4. Reply with one json object only, with all seven topics:
+   {"topics": {"target_persona": {"placement": "...", "matches": "...", "reason": "<12 words>"}, ...}}
+
+=== USER ===
+ANSWER KEY
+target_persona: [REQUIRED] The members of one community cooking club, about 60 people, plus one volunteer moderator.
+core_functionality: [REQUIRED] Members post recipes with ingredients, steps and a photo. Others can search by ingredient, and the moderator can remove posts.
+primary_constraints: [REQUIRED] Six weeks, one developer, and the club has no budget at all.
+data_sources: [UNDECIDED] The client has not decided whether the club's paper recipe binder is scanned in or the members type the recipes again.
+platform: [REQUIRED] A website only, because the members use their phones and old laptops.
+security_rules: [REQUIRED] Members sign in with a shared club password plus their own nickname. The moderator has an extra admin password.
+integration_needs: [EXCLUDED] No outside services in version 1: no social media sharing, no email newsletters and no nutrition database.
+
+DOCUMENT
+# System Vision Document
+
+**Initial request:** Build me a recipe sharing app.
+
+## Target Users
+Home cooks of all skill levels who want to discover, save, and share recipes with friends, family, or the public. The app also serves food bloggers and culinary enthusiasts who want to build a following around their cooking.
+
+## Core Functionality
+Users can create, upload, and publish recipes with ingredients, step-by-step instructions, photos, and tags. They can browse, search, and filter a shared recipe library, save favorites, and follow other cooks. The app also supports rating, commenting, and sharing recipes via links.
+
+## Primary Constraints
+The app must be easy to use on mobile devices while cooking, with large touch targets and a clean, readable layout. It must load quickly even with many images, and it should work reliably on slower connections.
+
+## Data Sources
+Recipe data is user-generated and stored in the app’s own database. No external recipe databases or APIs are required for the initial version, though optional import from a URL may be considered later.
+
+## Platform
+The initial release will be a responsive web application accessible from modern desktop and mobile browsers. Native iOS and Android apps are a future consideration.
+
+## Security Rules
+Users must create an account to publish recipes, comment, or save favorites; browsing public recipes can be done without logging in. Users can edit or delete only their own content, and all user input is sanitized to prevent script injection. Passwords are stored using strong, salted hashing.
+
+## Integrations
+The app will integrate with an email service for account verification and notifications. Social sharing will use standard web share APIs or simple copy-link functionality, with no third-party social login required in the first version.

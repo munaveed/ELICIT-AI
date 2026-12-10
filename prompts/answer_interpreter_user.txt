@@ -1,0 +1,6 @@
+CURRENT CHECKLIST
+{checklist}
+
+QUESTION ASKED: {question}
+USER'S TEXT: {user_text}
+Return the checklist updates as json.

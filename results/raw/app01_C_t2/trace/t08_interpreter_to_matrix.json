@@ -1,0 +1,51 @@
+{
+  "attempts": 1,
+  "updates": {
+    "integration_needs": {
+      "status": "EXCLUDED",
+      "value": "No outside services in version 1—no payment of adoption fees, no maps, and no email sending."
+    }
+  },
+  "matrix_after": {
+    "target_persona": {
+      "status": "DEFINED",
+      "value": "Shelter staff, mostly."
+    },
+    "core_functionality": {
+      "status": "DEFINED",
+      "value": "People can apply to adopt an animal."
+    },
+    "primary_constraints": {
+      "status": "DEFINED",
+      "value": "Ten weeks, a team of two students, and a free hosting plan only."
+    },
+    "data_sources": {
+      "status": "DEFINED",
+      "value": "Staff type in animal details and upload photos; adopters type in their own application. No existing database."
+    },
+    "platform": {
+      "status": "UNCLEAR",
+      "value": "I haven’t decided between a website and a phone app yet."
+    },
+    "security_rules": {
+      "status": "DEFINED",
+      "value": "Staff log in with username and password; adopters don't get accounts, just apply with email."
+    },
+    "integration_needs": {
+      "status": "EXCLUDED",
+      "value": "No outside services in version 1—no payment of adoption fees, no maps, and no email sending."
+    },
+    "theming_preferences": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "secondary_edge_cases": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "future_features": {
+      "status": "MISSING",
+      "value": ""
+    }
+  }
+}

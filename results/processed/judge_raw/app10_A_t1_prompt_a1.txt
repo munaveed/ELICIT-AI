@@ -1,0 +1,73 @@
+=== SYSTEM ===
+You are grading a System Vision Document against an answer key.
+
+The key lists seven topics. Each has a STATUS:
+- REQUIRED: the client wants it and gave a definite answer (the FACT).
+- UNDECIDED: the client has not decided yet. The right treatment is to leave it open.
+- EXCLUDED: the client clearly does not want it in version 1.
+
+For each of the seven topics, read the document and decide:
+
+placement - where the document puts the topic:
+  "confirmed"   states it as a requirement or as a fact about the system
+                (anything the document asserts or assumes counts as confirmed)
+  "excluded"    says the topic is not wanted, not included, or out of scope
+  "unresolved"  says the topic is open, undecided, or not settled
+  "absent"      the topic is not mentioned at all
+
+matches - only when placement is "confirmed" AND the key STATUS is REQUIRED:
+  "yes"      every essential part of the key's FACT is stated and nothing contradicts it
+  "partial"  some essential parts of the FACT are stated and nothing contradicts it
+  "no"       the document states something different from the FACT, or contradicts it
+  Extra details the FACT does not mention are not a mismatch unless they contradict it.
+  In every other case (another placement, or a STATUS that is not REQUIRED) use "na".
+
+Rules:
+1. A topic listed under an open-questions or unresolved heading is "unresolved", even if
+   the document repeats something the client said about it.
+2. A topic listed under an excluded heading, or described as not included, is "excluded".
+3. Judge only what the document says. Ignore style and length.
+4. If the document says the system will NOT have or include something (for example no
+   accounts, no logins, no payments), the placement is "excluded", even if it also says
+   what happens instead. Use "confirmed" only for something the system will have or do.
+5. A statement that is correct but more general or less detailed than the FACT (for
+   example "home cooks" where the FACT names one specific club) is "partial", not "no".
+   Use "no" only when the document says something that conflicts with the FACT.
+6. Reply with one json object only, with all seven topics:
+   {"topics": {"target_persona": {"placement": "...", "matches": "...", "reason": "<12 words>"}, ...}}
+
+=== USER ===
+ANSWER KEY
+target_persona: [REQUIRED] Residents of one apartment building with about 40 flats. Everyone can both lend and borrow.
+core_functionality: [REQUIRED] Residents list a tool with a photo, others request to borrow it for a date range, the owner approves, and the app shows who has each tool and when it is due back.
+primary_constraints: [REQUIRED] Seven weeks, one developer, and the data must stay on a small computer in the building's basement, with no cloud.
+data_sources: [REQUIRED] Residents type in their own tools. Nothing is imported.
+platform: [REQUIRED] A website that only works on the building's Wi-Fi network.
+security_rules: [EXCLUDED] No logins or passwords in version 1.
+integration_needs: [UNDECIDED] The client has not decided whether the app should send email reminders about return dates.
+
+DOCUMENT
+# System Vision Document
+
+**Initial request:** Build me an app for lending tools to neighbours.
+
+## Target Users
+Homeowners and renters who want to borrow or lend tools within their local neighborhood. Users will create profiles tied to their home address to verify they live in the same area.
+
+## Core Functionality
+Users can list tools they own with photos, descriptions, and availability dates. Borrowers can search for nearby tools, request to borrow them, and coordinate pickup and return through in-app messaging. The app tracks lending history and allows users to rate each other after each transaction.
+
+## Primary Constraints
+The app must be simple enough for non-technical users to list and borrow tools in under two minutes. It must work reliably on both iOS and Android devices with minimal data usage.
+
+## Data Sources
+Tool listings, user profiles, and transaction records are stored in a cloud database. Location data comes from user-entered addresses, and optional photos are uploaded by users.
+
+## Platform
+The app will be a mobile-first web application accessible through any modern browser, with the option to package it as a native app for iOS and Android later.
+
+## Security Rules
+Users must verify their email address and provide a valid street address before borrowing or lending. Only users within a configurable radius (default 5 km) can see each other's listings. All messages and personal contact information are visible only to the two parties involved in a transaction.
+
+## Integrations
+The app will integrate with a map service like Google Maps or Mapbox to display tool locations and calculate distances. Email notifications will be sent through a service like SendGrid or Amazon SES for booking confirmations and reminders.

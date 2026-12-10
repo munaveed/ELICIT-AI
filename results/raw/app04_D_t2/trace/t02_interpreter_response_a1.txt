@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "target_persona": {
+      "status": "DEFINED",
+      "value": "Six people at a landscaping company, with one manager who assigns tasks"
+    }
+  }
+}

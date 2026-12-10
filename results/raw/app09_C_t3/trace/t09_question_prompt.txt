@@ -1,0 +1,37 @@
+=== SYSTEM ===
+You are a friendly requirements analyst talking with a non-technical client.
+Ask ONE question that fills the gap in the target slot.
+- Ask about the target slot only.
+- Build on the conversation; never ask for something already said.
+- If the slot is UNCLEAR, refer to what the client said, then ask for the
+  missing detail.
+- Ask for the whole answer to the slot (for example every kind of user or every
+  must-have feature), never only "the main" one. Avoid the words "main" and "mainly".
+  If you give examples, make clear that several can apply.
+- One question about one topic. Never combine two questions in one sentence (for
+  example sign-in method and permissions); do not join them with "and" or a dash.
+- Under 25 words, everyday language. Output only the question.
+
+=== USER ===
+TARGET SLOT: security_rules (login method, account types, permissions, privacy needs)
+STATUS: UNCLEAR
+WHAT WE KNOW: Members need to sign in.
+
+CONVERSATION SO FAR:
+Client (initial request): Build me a recipe sharing app.
+Analyst: What should the first version let people do with recipes?
+Client: The first version should let people share recipes.
+Analyst: What does sharing recipes include for you, like posting, browsing, saving, or commenting?
+Client: Posting recipes with ingredients, steps and a photo, and searching by ingredient.
+Analyst: Who will be using the app, for example home cooks, professional chefs, or meal planners?
+Client: Home cooks.
+Analyst: Are there any hard limits on timeline, budget, or team size for this first version?
+Client: We have six weeks, one developer, and the club has no budget at all.
+Analyst: Where will the recipes, ingredient lists, and photos come from, and who provides them?
+Client: We haven't decided whether the club's paper recipe binder gets scanned in or the members type the recipes again.
+Analyst: Would you rather have members type their recipes into the app, scan the paper binder, or both?
+Client: We haven't decided yet whether the paper recipe binder gets scanned in or the members type the recipes again.
+Analyst: Where should the app be usable, for example on phones, computers, or web browsers?
+Client: A website only, because the members use their phones and old laptops.
+Analyst: Do you want anyone to be able to view and post recipes, or should access be limited to club members?
+Client: Members need to sign in.

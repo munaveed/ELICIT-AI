@@ -1,0 +1,16 @@
+## Target Users
+The app serves a single user, who is the developer.
+
+## Core Functionality
+The app logs exercises, sets, reps, and weight for each workout session.
+The app displays a chart of the heaviest weight lifted for each exercise over time.
+
+## Primary Constraints
+The app must be completed within six weeks by one developer.
+The app must work offline.
+
+## Data Sources
+The user types in all workout data after each session.
+
+## Platform
+The app runs only on Android phones.

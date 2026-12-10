@@ -1,0 +1,39 @@
+{
+  "topics": {
+    "target_persona": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "Says pickup or delivery, not one town; omits two owners."
+    },
+    "core_functionality": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "Adds delivery, online payment; omits 8pm cutoff and baking list."
+    },
+    "primary_constraints": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "Omits eight weeks, one developer, under $20 budget."
+    },
+    "data_sources": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Manual entry by staff, but adds photos and auto-decrement."
+    },
+    "platform": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "Responsive web app, no native app."
+    },
+    "security_rules": {
+      "placement": "confirmed",
+      "matches": "na",
+      "reason": "Key is undecided; document mandates accounts."
+    },
+    "integration_needs": {
+      "placement": "confirmed",
+      "matches": "na",
+      "reason": "Key excludes payment; document includes it."
+    }
+  }
+}

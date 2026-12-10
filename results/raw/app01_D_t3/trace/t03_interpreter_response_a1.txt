@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "target_persona": {
+      "status": "DEFINED",
+      "value": "Shelter staff, mostly"
+    }
+  }
+}

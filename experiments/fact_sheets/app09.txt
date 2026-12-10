@@ -1,0 +1,28 @@
+FACT SHEET for the simulated client: Recipe sharing
+(generated from the answer key in apps.json by make_fact_sheets.py - do not edit by hand)
+REQUIRED topics have a definite answer, some with a vague first answer and a detail that is
+only given if the analyst asks a follow-up. UNDECIDED and NOT WANTED topics are as stated.
+
+Topic: who will use it (REQUIRED)
+First answer: Home cooks.
+Details: The members of one cooking club of about 60 people, and one volunteer who moderates.
+
+Topic: what version 1 must do (REQUIRED)
+First answer: Share recipes.
+Details: Post recipes with ingredients, steps and a photo. Search by ingredient. The moderator can remove posts.
+
+Topic: limits (REQUIRED)
+First answer: Six weeks, one developer, and the club has no budget at all.
+
+Topic: where the data comes from (UNDECIDED)
+Answer: The client has not decided whether the club's paper recipe binder is scanned in or the members type the recipes again.
+
+Topic: platform (REQUIRED)
+First answer: A website only, because the members use their phones and old laptops.
+
+Topic: login and accounts (REQUIRED)
+First answer: Members need to sign in.
+Details: A shared club password plus a personal nickname. The moderator has an extra admin password.
+
+Topic: outside services such as payments, maps or email (NOT WANTED)
+Answer: No outside services in version 1: no social media sharing, no email newsletters and no nutrition database.

@@ -1,0 +1,16 @@
+## Target Users
+The app is built for a single user.
+The user is the only person who enters and views workout data.
+
+## Core Functionality
+The app logs exercises, sets, reps, and weight for each workout session.
+The user records this information after completing a session.
+
+## Primary Constraints
+The project must be completed within six weeks.
+One developer builds the app.
+The app must work offline.
+
+## Data Sources
+All data is typed in by the user after each session.
+No other data sources are used.

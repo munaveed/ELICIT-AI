@@ -1,0 +1,1 @@
+What outside services should the online store connect to, like payments, email, or maps?

@@ -1,0 +1,39 @@
+{
+  "topics": {
+    "target_persona": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Mentions staff and adopters, but adds volunteers as secondary users."
+    },
+    "core_functionality": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Covers posting, applications, review, but adds fee payment and contract."
+    },
+    "primary_constraints": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "States different constraints: simplicity, browser access, status distinction."
+    },
+    "data_sources": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Manual entry and applications, but adds import of legacy data."
+    },
+    "platform": {
+      "placement": "confirmed",
+      "matches": "na",
+      "reason": "Document chooses web app, but key status is undecided."
+    },
+    "security_rules": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "Requires verified profile for adopters, contradicting email-only application."
+    },
+    "integration_needs": {
+      "placement": "confirmed",
+      "matches": "na",
+      "reason": "Document includes payments, email, API, but key status is excluded."
+    }
+  }
+}

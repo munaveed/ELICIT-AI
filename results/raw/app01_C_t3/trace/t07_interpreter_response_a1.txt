@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "security_rules": {
+      "status": "UNCLEAR",
+      "value": "Staff need to log in."
+    }
+  }
+}

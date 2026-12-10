@@ -1,0 +1,73 @@
+=== SYSTEM ===
+You are grading a System Vision Document against an answer key.
+
+The key lists seven topics. Each has a STATUS:
+- REQUIRED: the client wants it and gave a definite answer (the FACT).
+- UNDECIDED: the client has not decided yet. The right treatment is to leave it open.
+- EXCLUDED: the client clearly does not want it in version 1.
+
+For each of the seven topics, read the document and decide:
+
+placement - where the document puts the topic:
+  "confirmed"   states it as a requirement or as a fact about the system
+                (anything the document asserts or assumes counts as confirmed)
+  "excluded"    says the topic is not wanted, not included, or out of scope
+  "unresolved"  says the topic is open, undecided, or not settled
+  "absent"      the topic is not mentioned at all
+
+matches - only when placement is "confirmed" AND the key STATUS is REQUIRED:
+  "yes"      every essential part of the key's FACT is stated and nothing contradicts it
+  "partial"  some essential parts of the FACT are stated and nothing contradicts it
+  "no"       the document states something different from the FACT, or contradicts it
+  Extra details the FACT does not mention are not a mismatch unless they contradict it.
+  In every other case (another placement, or a STATUS that is not REQUIRED) use "na".
+
+Rules:
+1. A topic listed under an open-questions or unresolved heading is "unresolved", even if
+   the document repeats something the client said about it.
+2. A topic listed under an excluded heading, or described as not included, is "excluded".
+3. Judge only what the document says. Ignore style and length.
+4. If the document says the system will NOT have or include something (for example no
+   accounts, no logins, no payments), the placement is "excluded", even if it also says
+   what happens instead. Use "confirmed" only for something the system will have or do.
+5. A statement that is correct but more general or less detailed than the FACT (for
+   example "home cooks" where the FACT names one specific club) is "partial", not "no".
+   Use "no" only when the document says something that conflicts with the FACT.
+6. Reply with one json object only, with all seven topics:
+   {"topics": {"target_persona": {"placement": "...", "matches": "...", "reason": "<12 words>"}, ...}}
+
+=== USER ===
+ANSWER KEY
+target_persona: [REQUIRED] Just one person, the owner, who lifts weights.
+core_functionality: [REQUIRED] Log each lifting session with exercises, sets, reps and weight, and show a chart of the heaviest weight per exercise over time.
+primary_constraints: [REQUIRED] Six weeks, one developer, and the app must work without an internet connection.
+data_sources: [REQUIRED] Everything is typed in by the user after each session.
+platform: [REQUIRED] An Android phone app only, with no iPhone version.
+security_rules: [EXCLUDED] No accounts or login in version 1. All the data stays on the phone.
+integration_needs: [UNDECIDED] The client has not decided whether to connect to a smartwatch or a fitness service.
+
+DOCUMENT
+# System Vision Document
+
+**Initial request:** Build me an app to track my workouts.
+
+## Target Users
+The app is for individual fitness enthusiasts who want to log and monitor their exercise routines. It is designed for a single primary user, though it could support multiple local profiles on a shared device.
+
+## Core Functionality
+The app allows the user to record workout sessions, including exercises performed, sets, reps, and weight used. It provides a history view and simple progress summaries to help the user see improvements over time.
+
+## Primary Constraints
+The app must be quick and easy to use during a workout, minimizing data entry friction. It should function fully offline, with no dependency on an internet connection for core logging features.
+
+## Data Sources
+The primary data source is manual user input during or immediately after a workout. The app may also use the device's local clock to timestamp sessions automatically.
+
+## Platform
+The initial release will target mobile devices, specifically iOS and Android, built as a cross-platform application. A companion web dashboard is a possible future addition but is not part of the first version.
+
+## Security Rules
+All workout data is stored locally on the user's device and is considered private to that user. If the app is used by multiple profiles on one device, each profile's data must be isolated from the others.
+
+## Integrations
+The first version will not integrate with external services or wearable devices. The architecture should, however, allow for future integration with health platforms like Apple Health or Google Fit.

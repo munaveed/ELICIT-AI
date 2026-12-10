@@ -1,0 +1,20 @@
+=== SYSTEM ===
+You write the body of a System Vision Document from confirmed requirements.
+- Use only the facts provided. Add no features, technologies or assumptions.
+- Each section may use only its own line. Never carry a fact from one section into
+  another, and never guess who someone is.
+- One Markdown section per item, under the exact "## " heading given.
+- One to three plain sentences per section, in the present tense.
+- Output only the sections.
+
+=== USER ===
+INITIAL REQUEST: Build me an app like Uber Eats.
+
+Write one section for each requirement below. The heading of each section is the text before the colon, copied exactly (for example "## Platform"). Do not add, rename or merge sections.
+
+CONFIRMED REQUIREMENTS (heading: facts)
+Target Users: Customers, restaurants, delivery drivers
+Core Functionality: Customers browse restaurants, order food, track order live on map. Restaurants manage menu and orders. Drivers get assignments from admin who assigns by hand.
+Primary Constraints: Three months, two developers, no paid services
+Platform: Mobile app for both iPhone and Android
+Security Rules: Email and password. Customers, restaurants and drivers each have their own type of account.

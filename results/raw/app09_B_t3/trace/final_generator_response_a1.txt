@@ -1,0 +1,11 @@
+## Primary Constraints
+
+The project has a six-week deadline. One developer builds the entire system. No budget is available.
+
+## Platform
+
+The system runs as a website only. No mobile or desktop applications are included.
+
+## Security Rules
+
+Members sign in with a shared club password plus a personal nickname. A moderator signs in with an additional admin password.

@@ -1,0 +1,39 @@
+{
+  "topics": {
+    "target_persona": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "Document targets general home cooks, not one specific club."
+    },
+    "core_functionality": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Includes posting, search by ingredient, but omits moderator removal."
+    },
+    "primary_constraints": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "Document lists usability and performance constraints, not time/budget."
+    },
+    "data_sources": {
+      "placement": "confirmed",
+      "matches": "na",
+      "reason": "Key is undecided; document states user-generated content only."
+    },
+    "platform": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "Responsive web app matches website-only requirement."
+    },
+    "security_rules": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "Document requires individual accounts, not shared password plus nickname."
+    },
+    "integration_needs": {
+      "placement": "excluded",
+      "matches": "na",
+      "reason": "Document excludes social media and imports, but includes cloud/email."
+    }
+  }
+}

@@ -1,0 +1,8 @@
+## Primary Constraints
+The project is delivered in six weeks by one developer with no budget.
+
+## Platform
+The system is a website only.
+
+## Security Rules
+Members sign in with a shared club password plus a personal nickname, and the moderator has an extra admin password.

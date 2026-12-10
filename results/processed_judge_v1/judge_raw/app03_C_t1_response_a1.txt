@@ -1,0 +1,39 @@
+{
+  "topics": {
+    "target_persona": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "States students and staff, but omits staff can cancel and block rooms."
+    },
+    "core_functionality": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "States booking, cancel, block, but omits two-hour time slot limit."
+    },
+    "primary_constraints": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "States three months, three developers, university server."
+    },
+    "data_sources": {
+      "placement": "unresolved",
+      "matches": "na",
+      "reason": "Listed under unresolved heading."
+    },
+    "platform": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "States website and touch-screen kiosk."
+    },
+    "security_rules": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "States staff password, but omits student number and PIN."
+    },
+    "integration_needs": {
+      "placement": "excluded",
+      "matches": "na",
+      "reason": "Listed under excluded heading."
+    }
+  }
+}

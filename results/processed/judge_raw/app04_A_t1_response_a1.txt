@@ -1,0 +1,39 @@
+{
+  "topics": {
+    "target_persona": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Says small team 2-15, not landscaping company of six with manager."
+    },
+    "core_functionality": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Includes create, assign, due dates, complete; missing photo attachment."
+    },
+    "primary_constraints": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "Says simple and fast, but omits two months, one developer, offline."
+    },
+    "data_sources": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "All data entered by users, no external sources."
+    },
+    "platform": {
+      "placement": "confirmed",
+      "matches": "na",
+      "reason": "Key is undecided; document chooses responsive web app."
+    },
+    "security_rules": {
+      "placement": "confirmed",
+      "matches": "na",
+      "reason": "Key says excluded; document requires email/password login."
+    },
+    "integration_needs": {
+      "placement": "excluded",
+      "matches": "na",
+      "reason": "Document says no third-party integrations, but key requires SMS."
+    }
+  }
+}

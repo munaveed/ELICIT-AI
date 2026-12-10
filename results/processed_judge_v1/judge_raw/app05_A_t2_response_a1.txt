@@ -1,0 +1,39 @@
+{
+  "topics": {
+    "target_persona": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "Mentions delivery and staff roles not in key fact."
+    },
+    "core_functionality": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "Adds online payment and delivery, contradicts key fact."
+    },
+    "primary_constraints": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "Omits eight weeks, one developer, under $20 budget."
+    },
+    "data_sources": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "Adds photos, automatic decrement, contradicts no inventory system."
+    },
+    "platform": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "States responsive web app, no native app."
+    },
+    "security_rules": {
+      "placement": "confirmed",
+      "matches": "na",
+      "reason": "Key status undecided, document asserts account requirement."
+    },
+    "integration_needs": {
+      "placement": "confirmed",
+      "matches": "na",
+      "reason": "Key status excluded, document includes payment and email."
+    }
+  }
+}

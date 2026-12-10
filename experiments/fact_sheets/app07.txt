@@ -1,0 +1,27 @@
+FACT SHEET for the simulated client: Cross-device notes
+(generated from the answer key in apps.json by make_fact_sheets.py - do not edit by hand)
+REQUIRED topics have a definite answer, some with a vague first answer and a detail that is
+only given if the analyst asks a follow-up. UNDECIDED and NOT WANTED topics are as stated.
+
+Topic: who will use it (REQUIRED)
+First answer: Just me.
+Details: I am a student with a Windows laptop and an Android phone.
+
+Topic: what version 1 must do (REQUIRED)
+First answer: Write notes and have them on both devices.
+Details: Plain text with tags and search. Syncing within a minute when online, and merging if a note was edited on both.
+
+Topic: limits (REQUIRED)
+First answer: Twelve weeks, one developer, and no monthly fees. The developer's own home server may be used.
+
+Topic: where the data comes from (REQUIRED)
+First answer: All notes are typed by the user. The app can import a folder of existing text files once.
+
+Topic: platform (REQUIRED)
+First answer: A Windows desktop app and an Android app.
+
+Topic: login and accounts (UNDECIDED)
+Answer: The client has not decided how syncing should be protected, for example with a password or a key file.
+
+Topic: outside services such as payments, maps or email (NOT WANTED)
+Answer: No outside services in version 1: no Google Drive, no Dropbox and no email.

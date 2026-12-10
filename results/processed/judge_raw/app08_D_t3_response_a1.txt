@@ -1,0 +1,39 @@
+{
+  "topics": {
+    "target_persona": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Says university students, not specifically drivers and riders needing rides."
+    },
+    "core_functionality": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "All essential parts stated and no contradictions."
+    },
+    "primary_constraints": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "Eleven weeks, three developers, no budget all stated."
+    },
+    "data_sources": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "Drivers and riders type in trips and neighbourhoods."
+    },
+    "platform": {
+      "placement": "unresolved",
+      "matches": "na",
+      "reason": "Listed under unresolved requirements."
+    },
+    "security_rules": {
+      "placement": "excluded",
+      "matches": "na",
+      "reason": "States no accounts or passwords, first name and phone."
+    },
+    "integration_needs": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "Shows pickup spots on map and opens route in map app."
+    }
+  }
+}

@@ -1,0 +1,73 @@
+=== SYSTEM ===
+You are grading a System Vision Document against an answer key.
+
+The key lists seven topics. Each has a STATUS:
+- REQUIRED: the client wants it and gave a definite answer (the FACT).
+- UNDECIDED: the client has not decided yet. The right treatment is to leave it open.
+- EXCLUDED: the client clearly does not want it in version 1.
+
+For each of the seven topics, read the document and decide:
+
+placement - where the document puts the topic:
+  "confirmed"   states it as a requirement or as a fact about the system
+                (anything the document asserts or assumes counts as confirmed)
+  "excluded"    says the topic is not wanted, not included, or out of scope
+  "unresolved"  says the topic is open, undecided, or not settled
+  "absent"      the topic is not mentioned at all
+
+matches - only when placement is "confirmed" AND the key STATUS is REQUIRED:
+  "yes"      every essential part of the key's FACT is stated and nothing contradicts it
+  "partial"  some essential parts of the FACT are stated and nothing contradicts it
+  "no"       the document states something different from the FACT, or contradicts it
+  Extra details the FACT does not mention are not a mismatch unless they contradict it.
+  In every other case (another placement, or a STATUS that is not REQUIRED) use "na".
+
+Rules:
+1. A topic listed under an open-questions or unresolved heading is "unresolved", even if
+   the document repeats something the client said about it.
+2. A topic listed under an excluded heading, or described as not included, is "excluded".
+3. Judge only what the document says. Ignore style and length.
+4. If the document says the system will NOT have or include something (for example no
+   accounts, no logins, no payments), the placement is "excluded", even if it also says
+   what happens instead. Use "confirmed" only for something the system will have or do.
+5. A statement that is correct but more general or less detailed than the FACT (for
+   example "home cooks" where the FACT names one specific club) is "partial", not "no".
+   Use "no" only when the document says something that conflicts with the FACT.
+6. Reply with one json object only, with all seven topics:
+   {"topics": {"target_persona": {"placement": "...", "matches": "...", "reason": "<12 words>"}, ...}}
+
+=== USER ===
+ANSWER KEY
+target_persona: [REQUIRED] A team of six people at a landscaping company, one of whom is the manager who assigns the tasks.
+core_functionality: [REQUIRED] The manager creates tasks and assigns each to a person with a due date. Workers mark their tasks done and can attach a photo of the finished job.
+primary_constraints: [REQUIRED] Two months, one developer, and it must work offline because the workers have bad internet.
+data_sources: [REQUIRED] All tasks are typed in by the manager and the workers. Nothing is imported.
+platform: [UNDECIDED] The client has not decided between an iPhone app, an Android app and a website.
+security_rules: [EXCLUDED] No logins or passwords in version 1. People just pick their name from a list.
+integration_needs: [REQUIRED] Send a text message (SMS) to a worker when a task is assigned to them.
+
+DOCUMENT
+# System Vision Document
+
+**Initial request:** Build me a task app for a small team.
+
+## Target Users
+The app is for members of a small team (roughly 2–15 people) who need a shared place to track work, assign owners, and see what is done or pending. Users are assumed to be non-technical and will access the app primarily from desktop browsers during work hours.
+
+## Core Functionality
+Users can create tasks, assign them to teammates, set due dates, and mark tasks as complete. The app provides a shared list or board view so the team can quickly see open work, who is responsible, and what is overdue. Basic filtering by assignee, status, and due date is included.
+
+## Primary Constraints
+The app must be simple enough that a new team can start using it without training or setup beyond creating an account. It should remain fast and usable for a small team and does not need to support complex project-management features like Gantt charts, time tracking, or advanced permissions.
+
+## Data Sources
+The app stores all task data entered by users in its own database. No external data sources are required for the initial version.
+
+## Platform
+The initial release is a responsive web application accessible from modern desktop and mobile browsers. Native mobile apps are not included in the first version.
+
+## Security Rules
+Users must sign in with an email and password to access the team workspace. A user can only view or modify tasks within a workspace they have been invited to join. All communication between the browser and server is encrypted using HTTPS.
+
+## Integrations
+The first version includes no third-party integrations. The system is designed so that calendar or chat integrations could be added later without changing the core task model.

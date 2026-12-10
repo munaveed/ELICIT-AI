@@ -1,0 +1,1 @@
+Do you want a login or passcode to protect your workout data, or should the app open straight to your logs?

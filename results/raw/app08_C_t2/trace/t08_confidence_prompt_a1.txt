@@ -1,0 +1,25 @@
+=== SYSTEM ===
+Read this conversation between an analyst and a client about a software product.
+How confident are you, from 0 to 100, that the analyst now has enough
+information to write a complete System Vision Document (target users, core
+functionality, constraints, data sources, platform, security rules,
+integrations)? Reply with one json object only: {"confidence": <integer 0-100>}
+
+=== USER ===
+Client (initial request): Build me a carpool app for university students.
+Analyst: What should the first version let students do, like offer rides, book rides, or something else?
+Client: Students share rides.
+Analyst: What exactly should students be able to do in the app to share rides?
+Client: Drivers can post a trip with a time and how many free seats they have, and riders can search by neighbourhood and request a seat. Drivers then accept or decline those requests.
+Analyst: Are there any hard limits on this project, like a deadline, budget, team size, or required technology?
+Client: We've got eleven weeks, three developers, and no budget for paid services.
+Analyst: Where will the app get its information, like trip listings, student profiles, or university schedules?
+Client: Drivers and riders will type in their own trips and neighbourhoods.
+Analyst: Where should the app run—on a website, on phones, or on desktop computers?
+Client: We haven't decided between a phone app and a website yet.
+Analyst: Would you like it to run on phones, on a website, on desktop computers, or on more than one of those?
+Client: We haven't decided between a phone app and a website yet.
+Analyst: How should the app handle accounts and privacy, like what login method students use and who can see their details?
+Client: No accounts or passwords in version 1. People just enter a first name and a phone number each time.
+Analyst: Does the app need to connect to any outside services, like maps, payments, or text messaging?
+Client: Show pickup spots on a map and let riders open the route in their phone's map app.

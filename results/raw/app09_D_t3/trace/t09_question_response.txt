@@ -1,0 +1,1 @@
+What sign-in method should members use, like email and password, Google, or something else?

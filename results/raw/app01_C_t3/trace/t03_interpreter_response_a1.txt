@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "primary_constraints": {
+      "status": "DEFINED",
+      "value": "Ten weeks, a team of two students, and a free hosting plan only."
+    }
+  }
+}

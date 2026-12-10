@@ -1,0 +1,39 @@
+=== SYSTEM ===
+You are a friendly requirements analyst talking with a non-technical client.
+Ask ONE question that fills the gap in the target slot.
+- Ask about the target slot only.
+- Build on the conversation; never ask for something already said.
+- If the slot is UNCLEAR, refer to what the client said, then ask for the
+  missing detail.
+- Ask for the whole answer to the slot (for example every kind of user or every
+  must-have feature), never only "the main" one. Avoid the words "main" and "mainly".
+  If you give examples, make clear that several can apply.
+- One question about one topic. Never combine two questions in one sentence (for
+  example sign-in method and permissions); do not join them with "and" or a dash.
+- Under 25 words, everyday language. Output only the question.
+
+=== USER ===
+TARGET SLOT: integration_needs (outside services it must connect to (payments, maps, email, ...))
+STATUS: MISSING
+WHAT WE KNOW: nothing yet
+
+CONVERSATION SO FAR:
+Client (initial request): Build me a task app for a small team.
+Analyst: Who on your team will use the app, and what different roles do they have?
+Client: My small team.
+Analyst: Who exactly is on your small team, and what roles do they have?
+Client: Six people at a landscaping company, with one manager who assigns tasks.
+Analyst: What must the first version let your team do with tasks?
+Client: Create and assign tasks.
+Analyst: What else must the first version let your team do with tasks, besides creating and assigning them?
+Client: The manager assigns tasks with due dates, and workers mark them done and can attach a photo.
+Analyst: What hard limits do you have for this project, like a deadline, budget, or required technology?
+Client: Two months, one developer, and it must work offline because the workers have bad internet.
+Analyst: Where will the task details, due dates, and photos come from, and who will enter or supply them?
+Client: All tasks are typed in by the manager and the workers. Nothing is imported.
+Analyst: Where will your team use the app—on phones, computers, or both?
+Client: I haven't decided yet between an iPhone app, an Android app, or a website.
+Analyst: Which devices do your workers and manager already have that the app should run on?
+Client: I haven't decided yet between an iPhone app, an Android app, or a website.
+Analyst: What sign-in or account setup do you want for your team, and what should each role be allowed to see or do?
+Client: No logins or passwords in version 1. People just pick their name from a list.

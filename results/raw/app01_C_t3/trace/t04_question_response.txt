@@ -1,0 +1,1 @@
+Where will the app get its information, like animal listings and adoption applications?

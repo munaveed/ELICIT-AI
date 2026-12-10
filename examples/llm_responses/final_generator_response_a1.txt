@@ -1,0 +1,19 @@
+## Target Users
+Customers, restaurants, and delivery drivers use the system.
+
+## Core Functionality
+Customers browse restaurants, order food, and track orders live on a map.
+Restaurants manage menus and orders.
+Drivers receive assignments from an admin who assigns orders by hand.
+
+## Primary Constraints
+The project has a three-month timeline.
+Two developers build the system.
+The system uses no paid services.
+
+## Platform
+The system runs as a mobile app on both iPhone and Android.
+
+## Security Rules
+Users sign in with email and password.
+Customers, restaurants, and drivers each have their own account type.

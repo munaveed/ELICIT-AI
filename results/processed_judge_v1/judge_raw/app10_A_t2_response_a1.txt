@@ -1,0 +1,39 @@
+{
+  "topics": {
+    "target_persona": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "States neighborhood/radius, not one building with 40 flats."
+    },
+    "core_functionality": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Missing owner approval and due-back tracking."
+    },
+    "primary_constraints": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "Omits 7 weeks, one developer, basement server, no cloud."
+    },
+    "data_sources": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "Adds GPS/address data, not just resident-typed tools."
+    },
+    "platform": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "Says mobile-first iOS/Android, not Wi-Fi-only website."
+    },
+    "security_rules": {
+      "placement": "confirmed",
+      "matches": "na",
+      "reason": "Key says excluded, document confirms logins/verification."
+    },
+    "integration_needs": {
+      "placement": "confirmed",
+      "matches": "na",
+      "reason": "Key says undecided, document confirms email integration."
+    }
+  }
+}

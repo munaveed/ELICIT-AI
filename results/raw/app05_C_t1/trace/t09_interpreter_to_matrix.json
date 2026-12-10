@@ -1,0 +1,51 @@
+{
+  "attempts": 1,
+  "updates": {
+    "integration_needs": {
+      "status": "EXCLUDED",
+      "value": "No online payment, no delivery, no maps"
+    }
+  },
+  "matrix_after": {
+    "target_persona": {
+      "status": "DEFINED",
+      "value": "Customers of the bakery"
+    },
+    "core_functionality": {
+      "status": "UNCLEAR",
+      "value": "Customers can order bread online"
+    },
+    "primary_constraints": {
+      "status": "DEFINED",
+      "value": "Eight weeks, one developer, monthly budget under 20 dollars"
+    },
+    "data_sources": {
+      "status": "DEFINED",
+      "value": "Owners type in products, prices, daily quantities; no inventory system"
+    },
+    "platform": {
+      "status": "DEFINED",
+      "value": "Website only, designed to be used on a phone, no app-store app"
+    },
+    "security_rules": {
+      "status": "UNCLEAR",
+      "value": "Haven't decided yet whether customers need accounts or can order as guests"
+    },
+    "integration_needs": {
+      "status": "EXCLUDED",
+      "value": "No online payment, no delivery, no maps"
+    },
+    "theming_preferences": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "secondary_edge_cases": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "future_features": {
+      "status": "MISSING",
+      "value": ""
+    }
+  }
+}

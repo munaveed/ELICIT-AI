@@ -1,0 +1,29 @@
+FACT SHEET for the simulated client (Uber Eats-style app)
+Each topic has a status. REQUIRED topics have a definite answer. Some give a vague
+first answer and a detail that is only given if the analyst asks a follow-up.
+
+Topic: who will use it (REQUIRED)
+First answer: Customers who order food.
+Details: Also restaurants, who manage their menu and orders, and delivery drivers. Three kinds of users.
+
+Topic: what version 1 must do (REQUIRED)
+First answer: Browse restaurants, order food, and track the order live on a map. An admin assigns drivers by hand, there is no automatic dispatch.
+
+Topic: limits (REQUIRED)
+First answer: Three months, two developers, and no paid services.
+
+Topic: where the data comes from (REQUIRED)
+First answer: Restaurants type in their own menus and prices by hand.
+
+Topic: platform (REQUIRED)
+First answer: A mobile app for both iPhone and Android.
+
+Topic: login and accounts (REQUIRED)
+First answer: I need login.
+Details: Email and password. Customers, restaurants and drivers each have their own type of account.
+
+Topic: outside services such as payments, maps or SMS (NOT WANTED)
+Answer: No payment processing and no outside services in version 1. We do not want them yet.
+
+Topic: colours and branding (UNDECIDED)
+Answer: I have not decided on colours or branding yet.

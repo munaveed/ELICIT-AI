@@ -1,0 +1,11 @@
+## Primary Constraints
+The project is delivered in seven weeks by one developer.
+All data is stored on a small computer in the basement.
+No cloud services are used.
+
+## Data Sources
+Residents enter their own tools into the system.
+No tool data is imported from any external source.
+
+## Platform
+The system is a website accessible only on the building's Wi-Fi network.

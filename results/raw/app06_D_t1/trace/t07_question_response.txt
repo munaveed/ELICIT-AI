@@ -1,0 +1,1 @@
+Where should the app run: on the web, on phones like iPhone or Android, on computers, or some combination?

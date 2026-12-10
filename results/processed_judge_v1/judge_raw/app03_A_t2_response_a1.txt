@@ -1,0 +1,39 @@
+{
+  "topics": {
+    "target_persona": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Students and staff included, but faculty/TAs added beyond key."
+    },
+    "core_functionality": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Booking included, but staff cancel/block and two-hour limit omitted."
+    },
+    "primary_constraints": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "States performance, mobile, SSO; omits three months, three developers, own server."
+    },
+    "data_sources": {
+      "placement": "confirmed",
+      "matches": "na",
+      "reason": "Key is undecided; document asserts facilities database and directory."
+    },
+    "platform": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Responsive web app included, but kiosk omitted."
+    },
+    "security_rules": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "SSO and role-based permissions, but student number/PIN and staff password omitted."
+    },
+    "integration_needs": {
+      "placement": "confirmed",
+      "matches": "na",
+      "reason": "Key is excluded; document includes calendar sync and notifications."
+    }
+  }
+}

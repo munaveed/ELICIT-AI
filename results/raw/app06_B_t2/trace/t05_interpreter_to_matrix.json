@@ -1,0 +1,51 @@
+{
+  "attempts": 1,
+  "updates": {
+    "platform": {
+      "status": "DEFINED",
+      "value": "Website for customers, iPad app for staff at reception"
+    }
+  },
+  "matrix_after": {
+    "target_persona": {
+      "status": "UNCLEAR",
+      "value": "The salon's customers"
+    },
+    "core_functionality": {
+      "status": "UNCLEAR",
+      "value": "Customers book appointments"
+    },
+    "primary_constraints": {
+      "status": "DEFINED",
+      "value": "Ten weeks, two developers, no monthly fees beyond hosting"
+    },
+    "data_sources": {
+      "status": "UNCLEAR",
+      "value": "Undecided between importing from owner's paper price list or typing in again"
+    },
+    "platform": {
+      "status": "DEFINED",
+      "value": "Website for customers, iPad app for staff at reception"
+    },
+    "security_rules": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "integration_needs": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "theming_preferences": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "secondary_edge_cases": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "future_features": {
+      "status": "MISSING",
+      "value": ""
+    }
+  }
+}

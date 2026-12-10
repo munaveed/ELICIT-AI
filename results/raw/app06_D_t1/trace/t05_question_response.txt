@@ -1,0 +1,1 @@
+Where will the app get the list of stylists and services, and who will provide that information?

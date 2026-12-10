@@ -1,0 +1,39 @@
+{
+  "topics": {
+    "target_persona": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Says single user but not specifically owner who lifts weights."
+    },
+    "core_functionality": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Logs sets, reps, weights but lacks heaviest weight chart."
+    },
+    "primary_constraints": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Mentions mobile and poor internet, but not six weeks or one developer."
+    },
+    "data_sources": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "Manual user input after workout matches key."
+    },
+    "platform": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "Says both iOS and Android, but key requires Android only."
+    },
+    "security_rules": {
+      "placement": "confirmed",
+      "matches": "na",
+      "reason": "Key says excluded, document confirms security features."
+    },
+    "integration_needs": {
+      "placement": "excluded",
+      "matches": "na",
+      "reason": "Document excludes integrations, key says undecided."
+    }
+  }
+}

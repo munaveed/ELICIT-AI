@@ -1,0 +1,113 @@
+item,document,topic,key_status,key_fact,placement,matches
+H01-target_persona,H01.md,target_persona,REQUIRED,"Shelter staff, who manage the animal profiles and review applications, and adopters, who apply. Two kinds of users.",confirmed,partial
+H01-core_functionality,H01.md,core_functionality,REQUIRED,"Staff post animal profiles with photos, adopters submit an adoption application, and staff review applications and mark an animal as adopted, which hides it.",confirmed,yes
+H01-primary_constraints,H01.md,primary_constraints,REQUIRED,"Ten weeks, a team of two students, and a free hosting plan only.",absent,na
+H01-data_sources,H01.md,data_sources,REQUIRED,"Staff type in the animal details and upload the photos, and adopters type in their own application. There is no existing database.",confirmed,yes
+H01-platform,H01.md,platform,UNDECIDED,The client has not decided between a website and a phone app yet.,unresolved,na
+H01-security_rules,H01.md,security_rules,REQUIRED,Staff log in with a username and password. Adopters need no account and apply with just their email address.,confirmed,partial
+H01-integration_needs,H01.md,integration_needs,EXCLUDED,"No outside services in version 1: no payment of adoption fees, no maps and no email sending.",confirmed,na
+H02-target_persona,H02.md,target_persona,REQUIRED,"Students, who book rooms, and library staff, who can cancel bookings and block rooms. Two kinds of users.",confirmed,partial
+H02-core_functionality,H02.md,core_functionality,REQUIRED,Students book a room for a time slot of up to two hours. Staff can cancel bookings and block rooms for maintenance.,confirmed,partial
+H02-primary_constraints,H02.md,primary_constraints,REQUIRED,"Three months, three developers, and it must run on the university's own server.",unresolved,na
+H02-data_sources,H02.md,data_sources,UNDECIDED,The client has not decided whether the room list comes from the library's existing spreadsheet or is typed in again.,unresolved,na
+H02-platform,H02.md,platform,REQUIRED,"A website, plus a touch-screen kiosk at the library entrance.",confirmed,yes
+H02-security_rules,H02.md,security_rules,REQUIRED,Students sign in with their student number and a PIN. Staff have a separate staff password.,confirmed,partial
+H02-integration_needs,H02.md,integration_needs,EXCLUDED,"No calendar sync, no payments and no maps in version 1.",absent,na
+H03-target_persona,H03.md,target_persona,REQUIRED,"Students who drive to campus and students who need a ride, at one university.",confirmed,yes
+H03-core_functionality,H03.md,core_functionality,REQUIRED,"Drivers post a trip with the time and number of free seats. Riders search by neighbourhood and request a seat, and the driver accepts or declines.",confirmed,partial
+H03-primary_constraints,H03.md,primary_constraints,REQUIRED,"Eleven weeks, three developers, and no budget for paid services.",confirmed,yes
+H03-data_sources,H03.md,data_sources,REQUIRED,Drivers and riders type in their own trips and neighbourhoods.,confirmed,yes
+H03-platform,H03.md,platform,UNDECIDED,The client has not decided between a phone app and a website.,unresolved,na
+H03-security_rules,H03.md,security_rules,EXCLUDED,No accounts or passwords in version 1. People enter a first name and a phone number each time.,confirmed,na
+H03-integration_needs,H03.md,integration_needs,REQUIRED,Show pickup spots on a map and let riders open the route in their phone's map app.,confirmed,yes
+H04-target_persona,H04.md,target_persona,REQUIRED,"Just one person, the owner, who lifts weights.",confirmed,yes
+H04-core_functionality,H04.md,core_functionality,REQUIRED,"Log each lifting session with exercises, sets, reps and weight, and show a chart of the heaviest weight per exercise over time.",confirmed,yes
+H04-primary_constraints,H04.md,primary_constraints,REQUIRED,"Six weeks, one developer, and the app must work without an internet connection.",confirmed,yes
+H04-data_sources,H04.md,data_sources,REQUIRED,Everything is typed in by the user after each session.,confirmed,yes
+H04-platform,H04.md,platform,REQUIRED,"An Android phone app only, with no iPhone version.",confirmed,yes
+H04-security_rules,H04.md,security_rules,EXCLUDED,No accounts or login in version 1. All the data stays on the phone.,confirmed,na
+H04-integration_needs,H04.md,integration_needs,UNDECIDED,The client has not decided whether to connect to a smartwatch or a fitness service.,unresolved,na
+H05-target_persona,H05.md,target_persona,REQUIRED,"Students, who book rooms, and library staff, who can cancel bookings and block rooms. Two kinds of users.",confirmed,partial
+H05-core_functionality,H05.md,core_functionality,REQUIRED,Students book a room for a time slot of up to two hours. Staff can cancel bookings and block rooms for maintenance.,confirmed,yes
+H05-primary_constraints,H05.md,primary_constraints,REQUIRED,"Three months, three developers, and it must run on the university's own server.",absent,na
+H05-data_sources,H05.md,data_sources,UNDECIDED,The client has not decided whether the room list comes from the library's existing spreadsheet or is typed in again.,unresolved,na
+H05-platform,H05.md,platform,REQUIRED,"A website, plus a touch-screen kiosk at the library entrance.",confirmed,partial
+H05-security_rules,H05.md,security_rules,REQUIRED,Students sign in with their student number and a PIN. Staff have a separate staff password.,confirmed,partial
+H05-integration_needs,H05.md,integration_needs,EXCLUDED,"No calendar sync, no payments and no maps in version 1.",absent,na
+H06-target_persona,H06.md,target_persona,REQUIRED,"Customers in one town who pre-order, and the two bakery owners who prepare the orders.",confirmed,partial
+H06-core_functionality,H06.md,core_functionality,REQUIRED,"Customers pick items for pickup on a chosen day. Ordering closes at 8pm the evening before, and the owners get a daily baking list.",absent,na
+H06-primary_constraints,H06.md,primary_constraints,REQUIRED,"Eight weeks, one developer, and a monthly budget of under 20 dollars.",confirmed,yes
+H06-data_sources,H06.md,data_sources,REQUIRED,"The owners type in their products, prices and daily quantities. There is no inventory system.",confirmed,yes
+H06-platform,H06.md,platform,REQUIRED,"A website only, designed to be used on a phone, with no app-store app.",confirmed,yes
+H06-security_rules,H06.md,security_rules,UNDECIDED,The client has not decided whether customers need accounts or can order as guests.,unresolved,na
+H06-integration_needs,H06.md,integration_needs,EXCLUDED,No online payment in version 1. Customers pay in the shop at pickup. No delivery and no maps.,confirmed,na
+H07-target_persona,H07.md,target_persona,REQUIRED,"A team of six people at a landscaping company, one of whom is the manager who assigns the tasks.",confirmed,yes
+H07-core_functionality,H07.md,core_functionality,REQUIRED,The manager creates tasks and assigns each to a person with a due date. Workers mark their tasks done and can attach a photo of the finished job.,confirmed,partial
+H07-primary_constraints,H07.md,primary_constraints,REQUIRED,"Two months, one developer, and it must work offline because the workers have bad internet.",absent,na
+H07-data_sources,H07.md,data_sources,REQUIRED,All tasks are typed in by the manager and the workers. Nothing is imported.,confirmed,yes
+H07-platform,H07.md,platform,UNDECIDED,"The client has not decided between an iPhone app, an Android app and a website.",confirmed,na
+H07-security_rules,H07.md,security_rules,EXCLUDED,No logins or passwords in version 1. People just pick their name from a list.,confirmed,na
+H07-integration_needs,H07.md,integration_needs,REQUIRED,Send a text message (SMS) to a worker when a task is assigned to them.,confirmed,no
+H08-target_persona,H08.md,target_persona,REQUIRED,"Shelter staff, who manage the animal profiles and review applications, and adopters, who apply. Two kinds of users.",confirmed,partial
+H08-core_functionality,H08.md,core_functionality,REQUIRED,"Staff post animal profiles with photos, adopters submit an adoption application, and staff review applications and mark an animal as adopted, which hides it.",confirmed,partial
+H08-primary_constraints,H08.md,primary_constraints,REQUIRED,"Ten weeks, a team of two students, and a free hosting plan only.",confirmed,yes
+H08-data_sources,H08.md,data_sources,REQUIRED,"Staff type in the animal details and upload the photos, and adopters type in their own application. There is no existing database.",confirmed,yes
+H08-platform,H08.md,platform,UNDECIDED,The client has not decided between a website and a phone app yet.,unresolved,na
+H08-security_rules,H08.md,security_rules,REQUIRED,Staff log in with a username and password. Adopters need no account and apply with just their email address.,confirmed,yes
+H08-integration_needs,H08.md,integration_needs,EXCLUDED,"No outside services in version 1: no payment of adoption fees, no maps and no email sending.",absent,na
+H09-target_persona,H09.md,target_persona,REQUIRED,"The members of one community cooking club, about 60 people, plus one volunteer moderator.",confirmed,no
+H09-core_functionality,H09.md,core_functionality,REQUIRED,"Members post recipes with ingredients, steps and a photo. Others can search by ingredient, and the moderator can remove posts.",confirmed,partial
+H09-primary_constraints,H09.md,primary_constraints,REQUIRED,"Six weeks, one developer, and the club has no budget at all.",confirmed,yes
+H09-data_sources,H09.md,data_sources,UNDECIDED,The client has not decided whether the club's paper recipe binder is scanned in or the members type the recipes again.,unresolved,na
+H09-platform,H09.md,platform,REQUIRED,"A website only, because the members use their phones and old laptops.",confirmed,yes
+H09-security_rules,H09.md,security_rules,REQUIRED,Members sign in with a shared club password plus their own nickname. The moderator has an extra admin password.,confirmed,no
+H09-integration_needs,H09.md,integration_needs,EXCLUDED,"No outside services in version 1: no social media sharing, no email newsletters and no nutrition database.",confirmed,na
+H10-target_persona,H10.md,target_persona,REQUIRED,"Just one person, a student who uses a Windows laptop and an Android phone.",confirmed,partial
+H10-core_functionality,H10.md,core_functionality,REQUIRED,"Write plain-text notes with tags, search by tag and by text, and sync notes between the laptop and the phone within a minute when online, merging them if both were edited.",confirmed,no
+H10-primary_constraints,H10.md,primary_constraints,REQUIRED,"Twelve weeks, one developer, and no monthly fees. The developer's own home server may be used.",confirmed,yes
+H10-data_sources,H10.md,data_sources,REQUIRED,All notes are typed by the user. The app can import a folder of existing text files once.,confirmed,yes
+H10-platform,H10.md,platform,REQUIRED,A Windows desktop app and an Android app.,confirmed,yes
+H10-security_rules,H10.md,security_rules,UNDECIDED,"The client has not decided how syncing should be protected, for example with a password or a key file.",unresolved,na
+H10-integration_needs,H10.md,integration_needs,EXCLUDED,"No outside services in version 1: no Google Drive, no Dropbox and no email.",excluded,na
+H11-target_persona,H11.md,target_persona,REQUIRED,"Just one person, a student who uses a Windows laptop and an Android phone.",confirmed,yes
+H11-core_functionality,H11.md,core_functionality,REQUIRED,"Write plain-text notes with tags, search by tag and by text, and sync notes between the laptop and the phone within a minute when online, merging them if both were edited.",confirmed,yes
+H11-primary_constraints,H11.md,primary_constraints,REQUIRED,"Twelve weeks, one developer, and no monthly fees. The developer's own home server may be used.",absent,na
+H11-data_sources,H11.md,data_sources,REQUIRED,All notes are typed by the user. The app can import a folder of existing text files once.,confirmed,partial
+H11-platform,H11.md,platform,REQUIRED,A Windows desktop app and an Android app.,confirmed,partial
+H11-security_rules,H11.md,security_rules,UNDECIDED,"The client has not decided how syncing should be protected, for example with a password or a key file.",unresolved,na
+H11-integration_needs,H11.md,integration_needs,EXCLUDED,"No outside services in version 1: no Google Drive, no Dropbox and no email.",absent,na
+H12-target_persona,H12.md,target_persona,REQUIRED,"Customers of a salon, and its three stylists. Two kinds of users.",confirmed,partial
+H12-core_functionality,H12.md,core_functionality,REQUIRED,"Customers choose a stylist and a service and book a time. Each stylist sees only their own day schedule, and customers can cancel up to 24 hours before.",confirmed,partial
+H12-primary_constraints,H12.md,primary_constraints,REQUIRED,"Ten weeks, two developers, and no monthly fees beyond hosting.",confirmed,yes
+H12-data_sources,H12.md,data_sources,UNDECIDED,The client has not decided whether the service list and prices are imported from the owner's paper price list or typed in again.,unresolved,na
+H12-platform,H12.md,platform,REQUIRED,"A website for customers, and an iPad app at the reception desk for the staff.",confirmed,yes
+H12-security_rules,H12.md,security_rules,EXCLUDED,No customer accounts or passwords in version 1. Customers book with a name and a phone number only.,confirmed,na
+H12-integration_needs,H12.md,integration_needs,REQUIRED,Sync each stylist's schedule to their own Google Calendar.,confirmed,yes
+H13-target_persona,H13.md,target_persona,REQUIRED,"Students who drive to campus and students who need a ride, at one university.",confirmed,yes
+H13-core_functionality,H13.md,core_functionality,REQUIRED,"Drivers post a trip with the time and number of free seats. Riders search by neighbourhood and request a seat, and the driver accepts or declines.",confirmed,yes
+H13-primary_constraints,H13.md,primary_constraints,REQUIRED,"Eleven weeks, three developers, and no budget for paid services.",confirmed,yes
+H13-data_sources,H13.md,data_sources,REQUIRED,Drivers and riders type in their own trips and neighbourhoods.,confirmed,yes
+H13-platform,H13.md,platform,UNDECIDED,The client has not decided between a phone app and a website.,unresolved,na
+H13-security_rules,H13.md,security_rules,EXCLUDED,No accounts or passwords in version 1. People enter a first name and a phone number each time.,absent,na
+H13-integration_needs,H13.md,integration_needs,REQUIRED,Show pickup spots on a map and let riders open the route in their phone's map app.,absent,na
+H14-target_persona,H14.md,target_persona,REQUIRED,"Just one person, the owner, who lifts weights.",confirmed,yes
+H14-core_functionality,H14.md,core_functionality,REQUIRED,"Log each lifting session with exercises, sets, reps and weight, and show a chart of the heaviest weight per exercise over time.",confirmed,yes
+H14-primary_constraints,H14.md,primary_constraints,REQUIRED,"Six weeks, one developer, and the app must work without an internet connection.",confirmed,yes
+H14-data_sources,H14.md,data_sources,REQUIRED,Everything is typed in by the user after each session.,confirmed,yes
+H14-platform,H14.md,platform,REQUIRED,"An Android phone app only, with no iPhone version.",absent,na
+H14-security_rules,H14.md,security_rules,EXCLUDED,No accounts or login in version 1. All the data stays on the phone.,absent,na
+H14-integration_needs,H14.md,integration_needs,UNDECIDED,The client has not decided whether to connect to a smartwatch or a fitness service.,absent,na
+H15-target_persona,H15.md,target_persona,REQUIRED,"Shelter staff, who manage the animal profiles and review applications, and adopters, who apply. Two kinds of users.",confirmed,yes
+H15-core_functionality,H15.md,core_functionality,REQUIRED,"Staff post animal profiles with photos, adopters submit an adoption application, and staff review applications and mark an animal as adopted, which hides it.",confirmed,partial
+H15-primary_constraints,H15.md,primary_constraints,REQUIRED,"Ten weeks, a team of two students, and a free hosting plan only.",confirmed,yes
+H15-data_sources,H15.md,data_sources,REQUIRED,"Staff type in the animal details and upload the photos, and adopters type in their own application. There is no existing database.",confirmed,yes
+H15-platform,H15.md,platform,UNDECIDED,The client has not decided between a website and a phone app yet.,unresolved,na
+H15-security_rules,H15.md,security_rules,REQUIRED,Staff log in with a username and password. Adopters need no account and apply with just their email address.,confirmed,yes
+H15-integration_needs,H15.md,integration_needs,EXCLUDED,"No outside services in version 1: no payment of adoption fees, no maps and no email sending.",excluded,na
+H16-target_persona,H16.md,target_persona,REQUIRED,"A team of six people at a landscaping company, one of whom is the manager who assigns the tasks.",confirmed,yes
+H16-core_functionality,H16.md,core_functionality,REQUIRED,The manager creates tasks and assigns each to a person with a due date. Workers mark their tasks done and can attach a photo of the finished job.,confirmed,yes
+H16-primary_constraints,H16.md,primary_constraints,REQUIRED,"Two months, one developer, and it must work offline because the workers have bad internet.",confirmed,yes
+H16-data_sources,H16.md,data_sources,REQUIRED,All tasks are typed in by the manager and the workers. Nothing is imported.,confirmed,yes
+H16-platform,H16.md,platform,UNDECIDED,"The client has not decided between an iPhone app, an Android app and a website.",unresolved,na
+H16-security_rules,H16.md,security_rules,EXCLUDED,No logins or passwords in version 1. People just pick their name from a list.,excluded,na
+H16-integration_needs,H16.md,integration_needs,REQUIRED,Send a text message (SMS) to a worker when a task is assigned to them.,confirmed,yes

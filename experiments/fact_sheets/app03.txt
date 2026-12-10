@@ -1,0 +1,28 @@
+FACT SHEET for the simulated client: Study room booking
+(generated from the answer key in apps.json by make_fact_sheets.py - do not edit by hand)
+REQUIRED topics have a definite answer, some with a vague first answer and a detail that is
+only given if the analyst asks a follow-up. UNDECIDED and NOT WANTED topics are as stated.
+
+Topic: who will use it (REQUIRED)
+First answer: Students.
+Details: Library staff use it too, to cancel bookings and block rooms.
+
+Topic: what version 1 must do (REQUIRED)
+First answer: Students book rooms.
+Details: Time slots of up to two hours. Staff can cancel bookings and block rooms for maintenance.
+
+Topic: limits (REQUIRED)
+First answer: Three months, three developers, and it must run on the university's own server.
+
+Topic: where the data comes from (UNDECIDED)
+Answer: The client has not decided whether the room list comes from the library's existing spreadsheet or is typed in again.
+
+Topic: platform (REQUIRED)
+First answer: A website, plus a touch-screen kiosk at the library entrance.
+
+Topic: login and accounts (REQUIRED)
+First answer: Students use their university login.
+Details: Student number plus a PIN for students, and a separate password for staff.
+
+Topic: outside services such as payments, maps or email (NOT WANTED)
+Answer: No calendar sync, no payments and no maps in version 1.

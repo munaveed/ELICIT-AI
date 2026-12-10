@@ -1,0 +1,7 @@
+## Primary Constraints
+
+The project must be completed within ten weeks by a team of two developers. The solution cannot incur any monthly fees beyond standard hosting costs.
+
+## Platform
+
+Customers access the booking system through a website. Staff at the reception desk use an iPad app.

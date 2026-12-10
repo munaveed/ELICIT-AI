@@ -1,0 +1,14 @@
+## Target Users
+Shelter staff are the primary users of the app.
+
+## Core Functionality
+People can apply to adopt an animal through the app.
+
+## Primary Constraints
+The app must be built within ten weeks by a team of two students using only a free hosting plan.
+
+## Data Sources
+Staff type in animal details and upload photos, while adopters type in their own application, with no existing database.
+
+## Security Rules
+Staff use a username and password, while adopters do not get accounts and apply only with an email.

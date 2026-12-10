@@ -1,0 +1,39 @@
+{
+  "topics": {
+    "target_persona": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "Adds volunteers as primary users, conflicting with key's two user types."
+    },
+    "core_functionality": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Covers posting, applying, reviewing, but omits hiding adopted animals."
+    },
+    "primary_constraints": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "States different constraints: simplicity, accessibility, low-cost, not key's."
+    },
+    "data_sources": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "Says existing paper records may be imported, contradicting no existing database."
+    },
+    "platform": {
+      "placement": "confirmed",
+      "matches": "na",
+      "reason": "Key is undecided; document asserts responsive web app."
+    },
+    "security_rules": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Staff authentication matches; adopter account requirement conflicts with key."
+    },
+    "integration_needs": {
+      "placement": "confirmed",
+      "matches": "na",
+      "reason": "Key excludes integrations; document includes email and API."
+    }
+  }
+}

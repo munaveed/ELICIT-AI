@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "security_rules": {
+      "status": "DEFINED",
+      "value": "Everyone who signs in can see all posted recipes; nothing is private except the sign-in itself."
+    }
+  }
+}

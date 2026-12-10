@@ -1,0 +1,51 @@
+{
+  "attempts": 1,
+  "updates": {
+    "data_sources": {
+      "status": "DEFINED",
+      "value": "All tasks are typed in by the manager and the workers. Nothing is imported."
+    }
+  },
+  "matrix_after": {
+    "target_persona": {
+      "status": "DEFINED",
+      "value": "landscaping company team of six, one manager"
+    },
+    "core_functionality": {
+      "status": "DEFINED",
+      "value": "Manager sets due dates, workers mark tasks done and attach a photo"
+    },
+    "primary_constraints": {
+      "status": "DEFINED",
+      "value": "Two months, one developer, must work offline"
+    },
+    "data_sources": {
+      "status": "DEFINED",
+      "value": "All tasks are typed in by the manager and the workers. Nothing is imported."
+    },
+    "platform": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "security_rules": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "integration_needs": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "theming_preferences": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "secondary_edge_cases": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "future_features": {
+      "status": "MISSING",
+      "value": ""
+    }
+  }
+}

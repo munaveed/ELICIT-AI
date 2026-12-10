@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "security_rules": {
+      "status": "DEFINED",
+      "value": "No customer accounts or passwords in version 1. Customers book with a name and a phone number only."
+    }
+  }
+}

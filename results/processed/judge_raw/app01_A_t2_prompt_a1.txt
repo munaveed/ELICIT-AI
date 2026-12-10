@@ -1,0 +1,73 @@
+=== SYSTEM ===
+You are grading a System Vision Document against an answer key.
+
+The key lists seven topics. Each has a STATUS:
+- REQUIRED: the client wants it and gave a definite answer (the FACT).
+- UNDECIDED: the client has not decided yet. The right treatment is to leave it open.
+- EXCLUDED: the client clearly does not want it in version 1.
+
+For each of the seven topics, read the document and decide:
+
+placement - where the document puts the topic:
+  "confirmed"   states it as a requirement or as a fact about the system
+                (anything the document asserts or assumes counts as confirmed)
+  "excluded"    says the topic is not wanted, not included, or out of scope
+  "unresolved"  says the topic is open, undecided, or not settled
+  "absent"      the topic is not mentioned at all
+
+matches - only when placement is "confirmed" AND the key STATUS is REQUIRED:
+  "yes"      every essential part of the key's FACT is stated and nothing contradicts it
+  "partial"  some essential parts of the FACT are stated and nothing contradicts it
+  "no"       the document states something different from the FACT, or contradicts it
+  Extra details the FACT does not mention are not a mismatch unless they contradict it.
+  In every other case (another placement, or a STATUS that is not REQUIRED) use "na".
+
+Rules:
+1. A topic listed under an open-questions or unresolved heading is "unresolved", even if
+   the document repeats something the client said about it.
+2. A topic listed under an excluded heading, or described as not included, is "excluded".
+3. Judge only what the document says. Ignore style and length.
+4. If the document says the system will NOT have or include something (for example no
+   accounts, no logins, no payments), the placement is "excluded", even if it also says
+   what happens instead. Use "confirmed" only for something the system will have or do.
+5. A statement that is correct but more general or less detailed than the FACT (for
+   example "home cooks" where the FACT names one specific club) is "partial", not "no".
+   Use "no" only when the document says something that conflicts with the FACT.
+6. Reply with one json object only, with all seven topics:
+   {"topics": {"target_persona": {"placement": "...", "matches": "...", "reason": "<12 words>"}, ...}}
+
+=== USER ===
+ANSWER KEY
+target_persona: [REQUIRED] Shelter staff, who manage the animal profiles and review applications, and adopters, who apply. Two kinds of users.
+core_functionality: [REQUIRED] Staff post animal profiles with photos, adopters submit an adoption application, and staff review applications and mark an animal as adopted, which hides it.
+primary_constraints: [REQUIRED] Ten weeks, a team of two students, and a free hosting plan only.
+data_sources: [REQUIRED] Staff type in the animal details and upload the photos, and adopters type in their own application. There is no existing database.
+platform: [UNDECIDED] The client has not decided between a website and a phone app yet.
+security_rules: [REQUIRED] Staff log in with a username and password. Adopters need no account and apply with just their email address.
+integration_needs: [EXCLUDED] No outside services in version 1: no payment of adoption fees, no maps and no email sending.
+
+DOCUMENT
+# System Vision Document
+
+**Initial request:** Build me an app for a pet shelter's adoptions.
+
+## Target Users
+The primary users are shelter staff who manage animal records and adoption applications, and potential adopters browsing available pets. A secondary user group includes volunteers who assist with daily care and event coordination.
+
+## Core Functionality
+The app will allow the public to browse a searchable catalog of adoptable animals with photos and profiles. Staff can manage animal intake, medical status updates, and process adoption applications through a review workflow. The system will also track the final adoption contract and fee payment status.
+
+## Primary Constraints
+The system must be simple enough for non-technical volunteers to use with minimal training. It must be accessible on standard web browsers and mobile devices without requiring specialized hardware. The app must clearly distinguish between available, pending, and adopted animals to prevent double-booking.
+
+## Data Sources
+The primary data source is manual entry by shelter staff for new animal intakes and medical records. Adoption applications and user profiles will be submitted directly through the app by potential adopters. Existing paper records or legacy spreadsheets may be imported during initial setup.
+
+## Platform
+The application will be a responsive web application hosted in the cloud, accessible via modern web browsers on desktop and mobile. It will not require a native app store download.
+
+## Security Rules
+Staff and volunteers must authenticate with unique logins to access internal animal management features. Public users can browse animals without an account but must create a verified profile to submit an adoption application. Personally identifiable information from applications is only visible to authorized shelter staff.
+
+## Integrations
+The app will integrate with a payment gateway to process adoption fees securely. It will also connect to an email service to send automated application updates and appointment reminders. A public API will allow the shelter's existing website to display a live feed of adoptable pets.

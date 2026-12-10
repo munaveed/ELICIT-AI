@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "security_rules": {
+      "status": "EXCLUDED",
+      "value": "No accounts or passwords in version 1; just first name and phone number each time."
+    }
+  }
+}

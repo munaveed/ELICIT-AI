@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "platform": {
+      "status": "DEFINED",
+      "value": "Both — a Windows desktop app and an Android app"
+    }
+  }
+}

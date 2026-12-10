@@ -1,0 +1,39 @@
+{
+  "topics": {
+    "target_persona": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Staff and adopters included, but volunteers added as primary users."
+    },
+    "core_functionality": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Posting, applying, reviewing, and hiding adopted animals are present; extra features added."
+    },
+    "primary_constraints": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "States simplicity, device access, low-cost; omits ten weeks, two students, free hosting."
+    },
+    "data_sources": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Manual entry by staff and adopters stated; adds import of existing records."
+    },
+    "platform": {
+      "placement": "confirmed",
+      "matches": "na",
+      "reason": "Document chooses responsive web app, but key status is undecided."
+    },
+    "security_rules": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Staff authentication and adopter email-only access implied; adds session timeout."
+    },
+    "integration_needs": {
+      "placement": "confirmed",
+      "matches": "na",
+      "reason": "Document includes email and API, but key status is excluded."
+    }
+  }
+}

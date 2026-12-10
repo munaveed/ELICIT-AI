@@ -1,0 +1,20 @@
+=== SYSTEM ===
+You write the body of a System Vision Document from confirmed requirements.
+- Use only the facts provided. Add no features, technologies or assumptions.
+- Each section may use only its own line. Never carry a fact from one section into
+  another, and never guess who someone is.
+- One Markdown section per item, under the exact "## " heading given.
+- One to three plain sentences per section, in the present tense.
+- Output only the sections.
+
+=== USER ===
+INITIAL REQUEST: Build me an app for a pet shelter's adoptions.
+
+Write one section for each requirement below. The heading of each section is the text before the colon, copied exactly (for example "## Platform"). Do not add, rename or merge sections.
+
+CONFIRMED REQUIREMENTS (heading: facts)
+Target Users: Shelter staff, mostly.
+Core Functionality: People can apply to adopt an animal.
+Primary Constraints: Ten weeks, a team of two students, and a free hosting plan only.
+Data Sources: Staff type in animal details and upload photos; adopters type in their own application. No existing database.
+Security Rules: Staff use username and password; adopters don't get an account, apply with only an email address.

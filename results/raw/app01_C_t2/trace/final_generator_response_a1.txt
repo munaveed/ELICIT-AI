@@ -1,0 +1,10 @@
+## Target Users
+Shelter staff are the primary users of the system.
+## Core Functionality
+People can apply to adopt an animal through the system.
+## Primary Constraints
+The project has a ten-week timeline, a team of two students, and a free hosting plan only.
+## Data Sources
+Staff type in animal details and upload photos, while adopters type in their own application, with no existing database.
+## Security Rules
+Staff log in with a username and password, while adopters do not get accounts and just apply with an email.

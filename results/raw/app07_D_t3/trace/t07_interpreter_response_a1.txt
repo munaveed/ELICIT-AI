@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "security_rules": {
+      "status": "UNCLEAR",
+      "value": "Maybe a password or a key file, but not sure"
+    }
+  }
+}

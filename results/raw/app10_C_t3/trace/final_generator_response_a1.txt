@@ -1,0 +1,13 @@
+## Target Users
+Residents of one apartment building with about 40 flats can lend and borrow tools.
+
+## Primary Constraints
+The project has seven weeks and one developer.
+Data is stored on a small computer in the basement with no cloud use.
+
+## Data Sources
+Residents type in their own tools.
+Nothing is imported.
+
+## Platform
+The platform is a website that only works on the building's Wi-Fi network.

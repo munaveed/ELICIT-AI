@@ -1,0 +1,51 @@
+{
+  "attempts": 1,
+  "updates": {
+    "integration_needs": {
+      "status": "DEFINED",
+      "value": "Show pickup spots on a map and let riders open the route in their phone's map app."
+    }
+  },
+  "matrix_after": {
+    "target_persona": {
+      "status": "DEFINED",
+      "value": "university students"
+    },
+    "core_functionality": {
+      "status": "DEFINED",
+      "value": "Drivers post trips with time and free seats, riders search by neighbourhood and request a seat, drivers accept or decline."
+    },
+    "primary_constraints": {
+      "status": "DEFINED",
+      "value": "eleven weeks, three developers, no budget for paid services"
+    },
+    "data_sources": {
+      "status": "DEFINED",
+      "value": "Drivers and riders type in their own trips and neighbourhoods."
+    },
+    "platform": {
+      "status": "UNCLEAR",
+      "value": "I haven't decided between a phone app and a website yet."
+    },
+    "security_rules": {
+      "status": "EXCLUDED",
+      "value": "No accounts or passwords in version 1—people just enter a first name and a phone number each time."
+    },
+    "integration_needs": {
+      "status": "DEFINED",
+      "value": "Show pickup spots on a map and let riders open the route in their phone's map app."
+    },
+    "theming_preferences": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "secondary_edge_cases": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "future_features": {
+      "status": "MISSING",
+      "value": ""
+    }
+  }
+}

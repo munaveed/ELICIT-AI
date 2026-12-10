@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "primary_constraints": {
+      "status": "DEFINED",
+      "value": "Twelve weeks, one developer, no monthly fees, own home server if needed"
+    }
+  }
+}

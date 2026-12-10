@@ -1,0 +1,1 @@
+Which devices do your workers and manager already have that the app should run on?

@@ -1,0 +1,12 @@
+{
+  "updates": {
+    "target_persona": {
+      "status": "UNCLEAR",
+      "value": "small team"
+    },
+    "core_functionality": {
+      "status": "UNCLEAR",
+      "value": "task app"
+    }
+  }
+}

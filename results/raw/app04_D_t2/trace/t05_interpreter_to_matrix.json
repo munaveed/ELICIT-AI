@@ -1,0 +1,51 @@
+{
+  "attempts": 1,
+  "updates": {
+    "primary_constraints": {
+      "status": "DEFINED",
+      "value": "Two months, one developer, must work offline"
+    }
+  },
+  "matrix_after": {
+    "target_persona": {
+      "status": "DEFINED",
+      "value": "Six people at a landscaping company, with one manager who assigns tasks"
+    },
+    "core_functionality": {
+      "status": "DEFINED",
+      "value": "Manager assigns tasks with due dates, workers mark them done and can attach a photo"
+    },
+    "primary_constraints": {
+      "status": "DEFINED",
+      "value": "Two months, one developer, must work offline"
+    },
+    "data_sources": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "platform": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "security_rules": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "integration_needs": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "theming_preferences": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "secondary_edge_cases": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "future_features": {
+      "status": "MISSING",
+      "value": ""
+    }
+  }
+}

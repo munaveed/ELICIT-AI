@@ -1,0 +1,610 @@
+{
+  "run_id": "app10_C_t1",
+  "condition": "C",
+  "initial_idea": "Build me an app for lending tools to neighbours.",
+  "model": "deepseek-v4-pro",
+  "prompt_fingerprint": "b007d1d80e04",
+  "stop_reason": "confident",
+  "questions_asked": 6,
+  "completeness": 0.571,
+  "critical_all_defined": true,
+  "final_matrix": {
+    "target_persona": {
+      "status": "DEFINED",
+      "value": "Residents of one apartment building with about 40 flats, everyone can lend and borrow"
+    },
+    "core_functionality": {
+      "status": "DEFINED",
+      "value": "List a tool with a photo, request a date range, owner approves, show who has it and return date."
+    },
+    "primary_constraints": {
+      "status": "DEFINED",
+      "value": "Seven weeks, one developer, data on small computer in basement, no cloud"
+    },
+    "data_sources": {
+      "status": "DEFINED",
+      "value": "Residents type in their own tools. Nothing is imported."
+    },
+    "platform": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "security_rules": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "integration_needs": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "theming_preferences": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "secondary_edge_cases": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "future_features": {
+      "status": "MISSING",
+      "value": ""
+    }
+  },
+  "buckets": {
+    "confirmed": [
+      {
+        "slot": "target_persona",
+        "heading": "Target Users",
+        "tier": "critical",
+        "status": "DEFINED",
+        "value": "Residents of one apartment building with about 40 flats, everyone can lend and borrow"
+      },
+      {
+        "slot": "core_functionality",
+        "heading": "Core Functionality",
+        "tier": "critical",
+        "status": "DEFINED",
+        "value": "List a tool with a photo, request a date range, owner approves, show who has it and return date."
+      },
+      {
+        "slot": "primary_constraints",
+        "heading": "Primary Constraints",
+        "tier": "critical",
+        "status": "DEFINED",
+        "value": "Seven weeks, one developer, data on small computer in basement, no cloud"
+      },
+      {
+        "slot": "data_sources",
+        "heading": "Data Sources",
+        "tier": "important",
+        "status": "DEFINED",
+        "value": "Residents type in their own tools. Nothing is imported."
+      }
+    ],
+    "excluded": [],
+    "unresolved": [
+      {
+        "slot": "platform",
+        "heading": "Platform",
+        "tier": "important",
+        "status": "MISSING",
+        "value": ""
+      },
+      {
+        "slot": "security_rules",
+        "heading": "Security Rules",
+        "tier": "important",
+        "status": "MISSING",
+        "value": ""
+      },
+      {
+        "slot": "integration_needs",
+        "heading": "Integrations",
+        "tier": "important",
+        "status": "MISSING",
+        "value": ""
+      },
+      {
+        "slot": "theming_preferences",
+        "heading": "Theming Preferences",
+        "tier": "nice_to_have",
+        "status": "MISSING",
+        "value": ""
+      },
+      {
+        "slot": "secondary_edge_cases",
+        "heading": "Secondary Edge Cases",
+        "tier": "nice_to_have",
+        "status": "MISSING",
+        "value": ""
+      },
+      {
+        "slot": "future_features",
+        "heading": "Future Features",
+        "tier": "nice_to_have",
+        "status": "MISSING",
+        "value": ""
+      }
+    ]
+  },
+  "turns": [
+    {
+      "turn": 0,
+      "slot": null,
+      "question": null,
+      "answer": "Build me an app for lending tools to neighbours.",
+      "updates": {
+        "core_functionality": {
+          "status": "UNCLEAR",
+          "value": "lending tools to neighbours"
+        }
+      },
+      "attempts": 1,
+      "matrix_after": {
+        "target_persona": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "core_functionality": {
+          "status": "UNCLEAR",
+          "value": "lending tools to neighbours"
+        },
+        "primary_constraints": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "data_sources": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "platform": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "security_rules": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "integration_needs": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "theming_preferences": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "secondary_edge_cases": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "future_features": {
+          "status": "MISSING",
+          "value": ""
+        }
+      },
+      "completeness": 0.0
+    },
+    {
+      "turn": 1,
+      "slot": "core_functionality",
+      "question": "What should the first version let people do when lending tools to neighbours?",
+      "answer": "The first version should let neighbours lend tools to each other.",
+      "updates": {
+        "core_functionality": {
+          "status": "UNCLEAR",
+          "value": "The first version should let neighbours lend tools to each other."
+        }
+      },
+      "attempts": 1,
+      "matrix_after": {
+        "target_persona": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "core_functionality": {
+          "status": "UNCLEAR",
+          "value": "The first version should let neighbours lend tools to each other."
+        },
+        "primary_constraints": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "data_sources": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "platform": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "security_rules": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "integration_needs": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "theming_preferences": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "secondary_edge_cases": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "future_features": {
+          "status": "MISSING",
+          "value": ""
+        }
+      },
+      "completeness": 0.0
+    },
+    {
+      "turn": 2,
+      "slot": "core_functionality",
+      "question": "What exactly should neighbours be able to do in the app when lending tools to each other?",
+      "answer": "They can list a tool with a photo, others can request a date range, and the owner approves it. The app shows who has it and the return date.",
+      "updates": {
+        "core_functionality": {
+          "status": "DEFINED",
+          "value": "List a tool with a photo, request a date range, owner approves, show who has it and return date."
+        }
+      },
+      "attempts": 1,
+      "matrix_after": {
+        "target_persona": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "core_functionality": {
+          "status": "DEFINED",
+          "value": "List a tool with a photo, request a date range, owner approves, show who has it and return date."
+        },
+        "primary_constraints": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "data_sources": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "platform": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "security_rules": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "integration_needs": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "theming_preferences": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "secondary_edge_cases": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "future_features": {
+          "status": "MISSING",
+          "value": ""
+        }
+      },
+      "completeness": 0.143
+    },
+    {
+      "turn": 3,
+      "slot": "target_persona",
+      "question": "Who will be using the app, for example neighbours who lend, neighbours who borrow, or someone else?",
+      "answer": "Neighbours.",
+      "updates": {
+        "target_persona": {
+          "status": "UNCLEAR",
+          "value": "Neighbours."
+        }
+      },
+      "attempts": 1,
+      "matrix_after": {
+        "target_persona": {
+          "status": "UNCLEAR",
+          "value": "Neighbours."
+        },
+        "core_functionality": {
+          "status": "DEFINED",
+          "value": "List a tool with a photo, request a date range, owner approves, show who has it and return date."
+        },
+        "primary_constraints": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "data_sources": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "platform": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "security_rules": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "integration_needs": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "theming_preferences": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "secondary_edge_cases": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "future_features": {
+          "status": "MISSING",
+          "value": ""
+        }
+      },
+      "completeness": 0.143
+    },
+    {
+      "turn": 4,
+      "slot": "target_persona",
+      "question": "Who are all the different types of neighbours who will use the app?",
+      "answer": "It’s for residents of one apartment building with about 40 flats, and everyone can lend and borrow.",
+      "updates": {
+        "target_persona": {
+          "status": "DEFINED",
+          "value": "Residents of one apartment building with about 40 flats, everyone can lend and borrow"
+        }
+      },
+      "attempts": 1,
+      "matrix_after": {
+        "target_persona": {
+          "status": "DEFINED",
+          "value": "Residents of one apartment building with about 40 flats, everyone can lend and borrow"
+        },
+        "core_functionality": {
+          "status": "DEFINED",
+          "value": "List a tool with a photo, request a date range, owner approves, show who has it and return date."
+        },
+        "primary_constraints": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "data_sources": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "platform": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "security_rules": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "integration_needs": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "theming_preferences": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "secondary_edge_cases": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "future_features": {
+          "status": "MISSING",
+          "value": ""
+        }
+      },
+      "completeness": 0.286
+    },
+    {
+      "turn": 5,
+      "slot": "primary_constraints",
+      "question": "What hard limits do you have for this project, like a deadline, budget, or team size?",
+      "answer": "Seven weeks, one developer, and the data has to stay on a small computer in the building's basement—no cloud.",
+      "updates": {
+        "primary_constraints": {
+          "status": "DEFINED",
+          "value": "Seven weeks, one developer, data on small computer in basement, no cloud"
+        }
+      },
+      "attempts": 1,
+      "matrix_after": {
+        "target_persona": {
+          "status": "DEFINED",
+          "value": "Residents of one apartment building with about 40 flats, everyone can lend and borrow"
+        },
+        "core_functionality": {
+          "status": "DEFINED",
+          "value": "List a tool with a photo, request a date range, owner approves, show who has it and return date."
+        },
+        "primary_constraints": {
+          "status": "DEFINED",
+          "value": "Seven weeks, one developer, data on small computer in basement, no cloud"
+        },
+        "data_sources": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "platform": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "security_rules": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "integration_needs": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "theming_preferences": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "secondary_edge_cases": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "future_features": {
+          "status": "MISSING",
+          "value": ""
+        }
+      },
+      "completeness": 0.429
+    },
+    {
+      "turn": 6,
+      "slot": "data_sources",
+      "question": "Where will the app get its data, and who supplies it?",
+      "answer": "Residents type in their own tools. Nothing is imported.",
+      "updates": {
+        "data_sources": {
+          "status": "DEFINED",
+          "value": "Residents type in their own tools. Nothing is imported."
+        }
+      },
+      "attempts": 1,
+      "matrix_after": {
+        "target_persona": {
+          "status": "DEFINED",
+          "value": "Residents of one apartment building with about 40 flats, everyone can lend and borrow"
+        },
+        "core_functionality": {
+          "status": "DEFINED",
+          "value": "List a tool with a photo, request a date range, owner approves, show who has it and return date."
+        },
+        "primary_constraints": {
+          "status": "DEFINED",
+          "value": "Seven weeks, one developer, data on small computer in basement, no cloud"
+        },
+        "data_sources": {
+          "status": "DEFINED",
+          "value": "Residents type in their own tools. Nothing is imported."
+        },
+        "platform": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "security_rules": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "integration_needs": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "theming_preferences": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "secondary_edge_cases": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "future_features": {
+          "status": "MISSING",
+          "value": ""
+        }
+      },
+      "completeness": 0.571
+    }
+  ],
+  "stopping_decisions": [
+    {
+      "stop": false,
+      "reason": "",
+      "questions_asked": 0,
+      "confidence": 20,
+      "threshold_percent": 80
+    },
+    {
+      "stop": false,
+      "reason": "",
+      "questions_asked": 1,
+      "confidence": 20,
+      "threshold_percent": 80
+    },
+    {
+      "stop": false,
+      "reason": "",
+      "questions_asked": 2,
+      "confidence": 65,
+      "threshold_percent": 80
+    },
+    {
+      "stop": false,
+      "reason": "",
+      "questions_asked": 3,
+      "confidence": 55,
+      "threshold_percent": 80
+    },
+    {
+      "stop": false,
+      "reason": "",
+      "questions_asked": 4,
+      "confidence": 55,
+      "threshold_percent": 80
+    },
+    {
+      "stop": false,
+      "reason": "",
+      "questions_asked": 5,
+      "confidence": 55,
+      "threshold_percent": 80
+    },
+    {
+      "stop": true,
+      "reason": "confident",
+      "questions_asked": 6,
+      "confidence": 85,
+      "threshold_percent": 80
+    }
+  ],
+  "validator_failures": [],
+  "document_info": {
+    "llm_used": true,
+    "attempts": 1,
+    "fallback": false,
+    "failures": []
+  },
+  "llm_calls": 27,
+  "input_tokens": 13943,
+  "output_tokens": 697,
+  "seconds": 38.8,
+  "config": {
+    "threshold": 0.8,
+    "max_questions": 12,
+    "max_asks_per_slot": 2,
+    "max_retries": 2,
+    "temperature": {
+      "answer_interpreter": 0.0,
+      "question_generator": 0.3,
+      "document_generator": 0.3,
+      "client_simulator": 0.0,
+      "direct_generator": 0.3,
+      "confidence": 0.0
+    },
+    "max_tokens": {
+      "answer_interpreter": 600,
+      "question_generator": 120,
+      "document_generator": 900,
+      "client_simulator": 150,
+      "direct_generator": 900,
+      "confidence": 20
+    }
+  },
+  "started": "2026-11-05T22:27:44.877854",
+  "finished": "2026-11-05T22:28:23.669590"
+}

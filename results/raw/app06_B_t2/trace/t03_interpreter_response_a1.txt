@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "primary_constraints": {
+      "status": "DEFINED",
+      "value": "Ten weeks, two developers, no monthly fees beyond hosting"
+    }
+  }
+}

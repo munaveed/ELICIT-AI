@@ -1,0 +1,17 @@
+{
+  "slot": "security_rules",
+  "status": "UNCLEAR",
+  "known": "Students use their university login",
+  "asks_so_far": {
+    "target_persona": 1,
+    "core_functionality": 2,
+    "primary_constraints": 1,
+    "data_sources": 2,
+    "platform": 1,
+    "security_rules": 2,
+    "integration_needs": 0,
+    "theming_preferences": 0,
+    "secondary_edge_cases": 0,
+    "future_features": 0
+  }
+}

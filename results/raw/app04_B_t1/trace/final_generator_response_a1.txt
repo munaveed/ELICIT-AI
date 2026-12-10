@@ -1,0 +1,10 @@
+## Primary Constraints
+The app is built within two months by one developer.  
+The app must work offline.
+
+## Data Sources
+All tasks are typed in by the manager and the workers.  
+Nothing is imported.
+
+## Integrations
+The app sends a text message (SMS) to a worker when a task is assigned to them.

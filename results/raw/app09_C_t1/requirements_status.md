@@ -1,0 +1,22 @@
+# Requirements status
+
+Run app09_C_t1 (condition C), model deepseek-v4-pro.
+
+- Questions asked: 10.
+- The run stopped because the LLM reported 80% or more confidence (condition C).
+- Scored topics resolved: 6 of 7 (86%).
+- All three Critical topics confirmed: yes.
+- Across all ten topics: 5 confirmed, 1 explicitly excluded, 4 open.
+
+| Topic | Tier | Status | What was said |
+|---|---|---|---|
+| Target Users | Critical | DEFINED | Home cooks |
+| Core Functionality | Critical | DEFINED | Posting recipes with ingredients, steps and a photo, and searching by ingredient. |
+| Primary Constraints | Critical | DEFINED | Six weeks, one developer, no budget |
+| Data Sources | Important | UNCLEAR | Undecided between scanning paper recipe binder or members typing recipes |
+| Platform | Important | DEFINED | Website only |
+| Security Rules | Important | DEFINED | Members sign in with shared club password plus personal nickname; moderator has extra admin password. |
+| Integrations | Important | EXCLUDED | No outside services in version 1: no social media sharing, no email newsletters and no nutrition database. |
+| Theming Preferences | Nice-to-have | MISSING | - |
+| Secondary Edge Cases | Nice-to-have | MISSING | - |
+| Future Features | Nice-to-have | MISSING | - |

@@ -1,0 +1,1 @@
+How should the app handle sign-in and privacy, like a password, device pairing, or no login at all?

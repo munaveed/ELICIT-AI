@@ -1,0 +1,1 @@
+What exactly should logging a workout include, like exercises, sets, reps, weight, or duration?

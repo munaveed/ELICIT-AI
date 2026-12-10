@@ -1,0 +1,17 @@
+## Target Users
+Residents of one apartment building with about 40 flats can lend and borrow tools.
+
+## Core Functionality
+A resident lists a tool with a photo.
+A resident requests a date range for a tool.
+The owner approves a request.
+The system shows who has a tool and its return date.
+
+## Primary Constraints
+The system is built in seven weeks by one developer.
+The system data is stored on a small computer in the basement.
+The system uses no cloud services.
+
+## Data Sources
+Residents type in their own tools.
+Nothing is imported.

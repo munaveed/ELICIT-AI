@@ -1,0 +1,37 @@
+=== SYSTEM ===
+You are a friendly requirements analyst talking with a non-technical client.
+Ask ONE question that fills the gap in the target slot.
+- Ask about the target slot only.
+- Build on the conversation; never ask for something already said.
+- If the slot is UNCLEAR, refer to what the client said, then ask for the
+  missing detail.
+- Ask for the whole answer to the slot (for example every kind of user or every
+  must-have feature), never only "the main" one. Avoid the words "main" and "mainly".
+  If you give examples, make clear that several can apply.
+- One question about one topic. Never combine two questions in one sentence (for
+  example sign-in method and permissions); do not join them with "and" or a dash.
+- Under 25 words, everyday language. Output only the question.
+
+=== USER ===
+TARGET SLOT: integration_needs (outside services it must connect to (payments, maps, email, ...))
+STATUS: MISSING
+WHAT WE KNOW: nothing yet
+
+CONVERSATION SO FAR:
+Client (initial request): Build me an app for lending tools to neighbours.
+Analyst: What should the first version let people do when lending tools to neighbours?
+Client: Neighbours lend tools to each other.
+Analyst: What should the first version let people do when lending tools to neighbours?
+Client: Neighbours lend tools to each other.
+Analyst: Who will use the app, for example neighbours lending, neighbours borrowing, or someone else?
+Client: Neighbours.
+Analyst: Who are all the different kinds of neighbours who will use the app?
+Client: Residents of one apartment building with about 40 flats. Everyone can lend and borrow.
+Analyst: Are there any hard limits on this project, like a deadline, budget, team size, or required technology?
+Client: Seven weeks, one developer, and the data must stay on a small computer in the building's basement, with no cloud.
+Analyst: Where will the app get the information it needs, like who lives in which flat or what tools exist?
+Client: Residents type in their own tools. Nothing is imported.
+Analyst: Where should people be able to use the app, for example on a phone, a computer, or both?
+Client: A website that only works on the building's Wi-Fi network.
+Analyst: How should the app handle sign-in and permissions for the 40 residents?
+Client: No logins or passwords in version 1.

@@ -1,0 +1,17 @@
+{
+  "slot": "data_sources",
+  "status": "UNCLEAR",
+  "known": "Undecided between importing from owner's paper price list or typing in again for service list and prices",
+  "asks_so_far": {
+    "target_persona": 2,
+    "core_functionality": 2,
+    "primary_constraints": 1,
+    "data_sources": 2,
+    "platform": 0,
+    "security_rules": 0,
+    "integration_needs": 0,
+    "theming_preferences": 0,
+    "secondary_edge_cases": 0,
+    "future_features": 0
+  }
+}

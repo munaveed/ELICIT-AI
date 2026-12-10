@@ -1,0 +1,39 @@
+{
+  "topics": {
+    "target_persona": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Mentions customers and staff, but not three stylists or two user kinds."
+    },
+    "core_functionality": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Booking and schedules present, but cancellation and stylist-specific views missing."
+    },
+    "primary_constraints": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "States different constraints, omits ten weeks, two developers, no monthly fees."
+    },
+    "data_sources": {
+      "placement": "confirmed",
+      "matches": "na",
+      "reason": "Assumes central database, but key status is undecided."
+    },
+    "platform": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "Says responsive web app, not website plus iPad app."
+    },
+    "security_rules": {
+      "placement": "confirmed",
+      "matches": "na",
+      "reason": "Requires authentication, but key excludes accounts and passwords."
+    },
+    "integration_needs": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "Mentions email/SMS and customer calendar, not stylist Google Calendar sync."
+    }
+  }
+}

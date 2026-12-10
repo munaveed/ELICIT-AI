@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "core_functionality": {
+      "status": "DEFINED",
+      "value": "Customers can order bread, pick a pickup day, and ordering closes at 8pm the night before."
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "platform": {
+      "status": "UNCLEAR",
+      "value": "We haven’t decided yet whether it’ll be a phone app or a website."
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "core_functionality": {
+      "status": "DEFINED",
+      "value": "Posting recipes with ingredients, steps and a photo, and searching by ingredient."
+    }
+  }
+}

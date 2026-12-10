@@ -1,0 +1,51 @@
+{
+  "attempts": 1,
+  "updates": {
+    "platform": {
+      "status": "DEFINED",
+      "value": "Website only"
+    }
+  },
+  "matrix_after": {
+    "target_persona": {
+      "status": "UNCLEAR",
+      "value": "Home cooks."
+    },
+    "core_functionality": {
+      "status": "UNCLEAR",
+      "value": "It should let people share recipes."
+    },
+    "primary_constraints": {
+      "status": "DEFINED",
+      "value": "Six weeks, one developer, no budget"
+    },
+    "data_sources": {
+      "status": "UNCLEAR",
+      "value": "Undecided between scanning paper binder or members typing recipes"
+    },
+    "platform": {
+      "status": "DEFINED",
+      "value": "Website only"
+    },
+    "security_rules": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "integration_needs": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "theming_preferences": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "secondary_edge_cases": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "future_features": {
+      "status": "MISSING",
+      "value": ""
+    }
+  }
+}

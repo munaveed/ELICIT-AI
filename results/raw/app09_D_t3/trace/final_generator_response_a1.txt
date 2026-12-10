@@ -1,0 +1,18 @@
+## Target Users
+Home cooks use the app to share and find recipes.
+
+## Core Functionality
+Users post recipes that include ingredients, steps, and a photo.
+Users search for recipes by ingredient.
+
+## Primary Constraints
+The project has a six-week timeline.
+One developer builds the app.
+The project has no budget.
+
+## Platform
+The app runs as a website only.
+
+## Security Rules
+Users access the app with a shared club password and a personal nickname.
+A moderator uses an extra admin password for additional access.

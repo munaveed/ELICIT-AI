@@ -1,0 +1,1 @@
+Where will the app get the information it needs, like trip details, student profiles, or neighbourhood lists?

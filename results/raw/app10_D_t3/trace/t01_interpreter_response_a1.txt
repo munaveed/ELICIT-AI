@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "core_functionality": {
+      "status": "UNCLEAR",
+      "value": "The first version should let neighbours lend tools to each other."
+    }
+  }
+}

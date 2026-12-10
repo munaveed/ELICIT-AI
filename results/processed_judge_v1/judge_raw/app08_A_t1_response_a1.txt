@@ -1,0 +1,39 @@
+{
+  "topics": {
+    "target_persona": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Mentions students but not drivers needing rides or one university."
+    },
+    "core_functionality": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "Describes automatic matching, not driver posts and rider requests."
+    },
+    "primary_constraints": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "States email requirement and platform support, not time/team/budget."
+    },
+    "data_sources": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Self-entered info included, but adds email verification and ratings."
+    },
+    "platform": {
+      "placement": "confirmed",
+      "matches": "na",
+      "reason": "Document chooses native mobile app, but key is undecided."
+    },
+    "security_rules": {
+      "placement": "confirmed",
+      "matches": "na",
+      "reason": "Document includes accounts/passwords, but key excludes them."
+    },
+    "integration_needs": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Mentions mapping API, but not opening route in phone's map app."
+    }
+  }
+}

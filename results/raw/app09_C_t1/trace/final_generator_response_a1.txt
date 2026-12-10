@@ -1,0 +1,16 @@
+## Target Users
+Home cooks use the app to share and find recipes.
+
+## Core Functionality
+Members post recipes that include ingredients, steps, and a photo.
+Members search for recipes by ingredient.
+
+## Primary Constraints
+The app is built within six weeks by one developer with no budget.
+
+## Platform
+The app runs as a website only.
+
+## Security Rules
+Members sign in with a shared club password and a personal nickname.
+A moderator signs in with an additional admin password.

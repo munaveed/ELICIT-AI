@@ -1,0 +1,12 @@
+{
+  "updates": {
+    "core_functionality": {
+      "status": "DEFINED",
+      "value": "Customers order bread from site, pickup only"
+    },
+    "secondary_edge_cases": {
+      "status": "EXCLUDED",
+      "value": "No delivery"
+    }
+  }
+}

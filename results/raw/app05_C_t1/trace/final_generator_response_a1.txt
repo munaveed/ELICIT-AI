@@ -1,0 +1,15 @@
+## Target Users
+Customers of the bakery use the online store.
+
+## Primary Constraints
+The project has eight weeks and one developer.
+The monthly budget stays under 20 dollars.
+
+## Data Sources
+Owners type in products, prices, and daily quantities.
+No inventory system exists.
+
+## Platform
+The store is a website only.
+The website is designed to be used on a phone.
+No app-store app exists.

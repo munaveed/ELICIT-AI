@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "platform": {
+      "status": "DEFINED",
+      "value": "Website for customers, iPad app at reception for staff"
+    }
+  }
+}

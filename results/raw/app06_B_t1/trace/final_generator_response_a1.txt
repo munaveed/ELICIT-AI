@@ -1,0 +1,10 @@
+## Primary Constraints
+The project must be completed within ten weeks by a team of two developers.
+The solution must avoid any monthly fees beyond hosting costs.
+
+## Platform
+Customers access the booking system through a website.
+Staff at reception use an iPad app.
+
+## Integrations
+Each stylist's schedule syncs to their own Google Calendar.

@@ -1,0 +1,11 @@
+## Primary Constraints
+The project must be completed within eight weeks by a single developer.
+The total monthly operating budget remains under twenty dollars.
+
+## Data Sources
+The bakery owners manually enter product names, prices, and daily quantities.
+No external inventory system is connected to the store.
+
+## Platform
+The store operates as a website only, with no app-store application.
+The website is designed primarily for use on phones.

@@ -1,0 +1,1 @@
+Which devices do you want it to work on: phones, computers, or both?

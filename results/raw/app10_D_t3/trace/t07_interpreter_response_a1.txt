@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "platform": {
+      "status": "DEFINED",
+      "value": "Website, only on building's Wi-Fi network"
+    }
+  }
+}

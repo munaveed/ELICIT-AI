@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "target_persona": {
+      "status": "DEFINED",
+      "value": "Residents of one apartment building with about 40 flats, everyone can lend and borrow"
+    }
+  }
+}

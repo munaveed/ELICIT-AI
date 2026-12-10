@@ -1,0 +1,14 @@
+## Target Users
+University students use the app to share rides to and from campus.
+
+## Primary Constraints
+The team delivers the app within eleven weeks using three developers and no paid services.
+
+## Data Sources
+Drivers and riders type in their own trips and neighbourhoods.
+
+## Security Rules
+Version 1 has no accounts or passwords; people enter a first name and a phone number each time.
+
+## Integrations
+The app shows pickup spots on a map and lets riders open the route in their phone's map app.

@@ -1,0 +1,11 @@
+## Primary Constraints
+The project must be completed within eleven weeks by a team of three developers. The team has no budget for paid services.
+
+## Data Sources
+Drivers and riders type in their own trips and neighbourhoods. The system uses only this self-entered information.
+
+## Security Rules
+Version 1 has no accounts or passwords. People enter a first name and a phone number each time they use the system.
+
+## Integrations
+The system shows pickup spots on a map. Riders can open the route in their phone's map app.

@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "data_sources": {
+      "status": "UNCLEAR",
+      "value": "We haven't decided yet whether the paper recipe binder gets scanned in or the members type the recipes again."
+    }
+  }
+}

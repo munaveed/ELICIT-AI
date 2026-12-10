@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "core_functionality": {
+      "status": "DEFINED",
+      "value": "Drivers post trip with time and free seats; riders search by neighbourhood and request seat; drivers accept/decline requests."
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "core_functionality": {
+      "status": "DEFINED",
+      "value": "Manager assigns tasks with due dates, workers mark them done and can attach a photo"
+    }
+  }
+}

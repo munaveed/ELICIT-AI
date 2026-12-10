@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "data_sources": {
+      "status": "UNCLEAR",
+      "value": "Undecided between scanning paper binder or members typing recipes"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+## Target Users
+Neighbours use the app to lend and borrow tools within the building.
+
+## Core Functionality
+A neighbour lists a tool with a photo. Another neighbour requests a date range for that tool. The owner approves the request. The app shows who currently has the tool and the return date.
+
+## Primary Constraints
+The app is built in seven weeks by one developer. All data is stored on a small computer in the basement. No cloud services are used.
+
+## Data Sources
+Residents type in their own tools. Nothing is imported.
+
+## Platform
+The app is a website that only works on the building's Wi-Fi network.

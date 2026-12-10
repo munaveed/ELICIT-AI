@@ -1,0 +1,1 @@
+Which source do you want for the service list and prices: the owner's paper price list, typing them in again, or both?

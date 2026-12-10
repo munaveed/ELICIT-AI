@@ -1,0 +1,14 @@
+## Platform
+The app runs on a single user's device.
+
+## Target Users
+The only user is the individual who requested the app.
+
+## Core Functionality
+The app logs exercises, sets, reps, and weight for each workout session.
+
+## Primary Constraints
+The app must be completed within six weeks by one developer and must work offline.
+
+## Data Sources
+All data is typed in by the user after each session.

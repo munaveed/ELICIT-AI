@@ -1,0 +1,810 @@
+{
+  "run_id": "app09_D_t1",
+  "condition": "D",
+  "initial_idea": "Build me a recipe sharing app.",
+  "model": "deepseek-v4-pro",
+  "prompt_fingerprint": "b007d1d80e04",
+  "stop_reason": "complete",
+  "questions_asked": 9,
+  "completeness": 0.857,
+  "critical_all_defined": true,
+  "final_matrix": {
+    "target_persona": {
+      "status": "DEFINED",
+      "value": "Home cooks"
+    },
+    "core_functionality": {
+      "status": "DEFINED",
+      "value": "Posting recipes with ingredients, steps and a photo, and searching by ingredient."
+    },
+    "primary_constraints": {
+      "status": "DEFINED",
+      "value": "Six weeks, one developer, no budget"
+    },
+    "data_sources": {
+      "status": "UNCLEAR",
+      "value": "Undecided between scanning paper binder or members typing recipes"
+    },
+    "platform": {
+      "status": "DEFINED",
+      "value": "Website only"
+    },
+    "security_rules": {
+      "status": "DEFINED",
+      "value": "Everyone who signs in can see all posted recipes; nothing is private except the sign-in itself."
+    },
+    "integration_needs": {
+      "status": "EXCLUDED",
+      "value": "No outside services in version 1: no social media sharing, no email newsletters and no nutrition database."
+    },
+    "theming_preferences": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "secondary_edge_cases": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "future_features": {
+      "status": "MISSING",
+      "value": ""
+    }
+  },
+  "buckets": {
+    "confirmed": [
+      {
+        "slot": "target_persona",
+        "heading": "Target Users",
+        "tier": "critical",
+        "status": "DEFINED",
+        "value": "Home cooks"
+      },
+      {
+        "slot": "core_functionality",
+        "heading": "Core Functionality",
+        "tier": "critical",
+        "status": "DEFINED",
+        "value": "Posting recipes with ingredients, steps and a photo, and searching by ingredient."
+      },
+      {
+        "slot": "primary_constraints",
+        "heading": "Primary Constraints",
+        "tier": "critical",
+        "status": "DEFINED",
+        "value": "Six weeks, one developer, no budget"
+      },
+      {
+        "slot": "platform",
+        "heading": "Platform",
+        "tier": "important",
+        "status": "DEFINED",
+        "value": "Website only"
+      },
+      {
+        "slot": "security_rules",
+        "heading": "Security Rules",
+        "tier": "important",
+        "status": "DEFINED",
+        "value": "Everyone who signs in can see all posted recipes; nothing is private except the sign-in itself."
+      }
+    ],
+    "excluded": [
+      {
+        "slot": "integration_needs",
+        "heading": "Integrations",
+        "tier": "important",
+        "status": "EXCLUDED",
+        "value": "No outside services in version 1: no social media sharing, no email newsletters and no nutrition database."
+      }
+    ],
+    "unresolved": [
+      {
+        "slot": "data_sources",
+        "heading": "Data Sources",
+        "tier": "important",
+        "status": "UNCLEAR",
+        "value": "Undecided between scanning paper binder or members typing recipes"
+      },
+      {
+        "slot": "theming_preferences",
+        "heading": "Theming Preferences",
+        "tier": "nice_to_have",
+        "status": "MISSING",
+        "value": ""
+      },
+      {
+        "slot": "secondary_edge_cases",
+        "heading": "Secondary Edge Cases",
+        "tier": "nice_to_have",
+        "status": "MISSING",
+        "value": ""
+      },
+      {
+        "slot": "future_features",
+        "heading": "Future Features",
+        "tier": "nice_to_have",
+        "status": "MISSING",
+        "value": ""
+      }
+    ]
+  },
+  "turns": [
+    {
+      "turn": 0,
+      "slot": null,
+      "question": null,
+      "answer": "Build me a recipe sharing app.",
+      "updates": {
+        "core_functionality": {
+          "status": "UNCLEAR",
+          "value": "recipe sharing app"
+        }
+      },
+      "attempts": 1,
+      "matrix_after": {
+        "target_persona": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "core_functionality": {
+          "status": "UNCLEAR",
+          "value": "recipe sharing app"
+        },
+        "primary_constraints": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "data_sources": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "platform": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "security_rules": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "integration_needs": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "theming_preferences": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "secondary_edge_cases": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "future_features": {
+          "status": "MISSING",
+          "value": ""
+        }
+      },
+      "completeness": 0.0
+    },
+    {
+      "turn": 1,
+      "slot": "core_functionality",
+      "question": "What should the first version let people do with recipes?",
+      "answer": "The first version should let people share recipes.",
+      "updates": {
+        "core_functionality": {
+          "status": "UNCLEAR",
+          "value": "share recipes"
+        }
+      },
+      "attempts": 1,
+      "matrix_after": {
+        "target_persona": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "core_functionality": {
+          "status": "UNCLEAR",
+          "value": "share recipes"
+        },
+        "primary_constraints": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "data_sources": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "platform": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "security_rules": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "integration_needs": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "theming_preferences": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "secondary_edge_cases": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "future_features": {
+          "status": "MISSING",
+          "value": ""
+        }
+      },
+      "completeness": 0.0
+    },
+    {
+      "turn": 2,
+      "slot": "core_functionality",
+      "question": "What does sharing a recipe involve for you—posting it, searching for others’ recipes, saving favorites, or something else?",
+      "answer": "Posting recipes with ingredients, steps and a photo, and searching by ingredient.",
+      "updates": {
+        "core_functionality": {
+          "status": "DEFINED",
+          "value": "Posting recipes with ingredients, steps and a photo, and searching by ingredient."
+        }
+      },
+      "attempts": 1,
+      "matrix_after": {
+        "target_persona": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "core_functionality": {
+          "status": "DEFINED",
+          "value": "Posting recipes with ingredients, steps and a photo, and searching by ingredient."
+        },
+        "primary_constraints": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "data_sources": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "platform": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "security_rules": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "integration_needs": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "theming_preferences": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "secondary_edge_cases": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "future_features": {
+          "status": "MISSING",
+          "value": ""
+        }
+      },
+      "completeness": 0.143
+    },
+    {
+      "turn": 3,
+      "slot": "target_persona",
+      "question": "Who will be using the app—home cooks, professional chefs, or other groups?",
+      "answer": "Home cooks.",
+      "updates": {
+        "target_persona": {
+          "status": "DEFINED",
+          "value": "Home cooks"
+        }
+      },
+      "attempts": 1,
+      "matrix_after": {
+        "target_persona": {
+          "status": "DEFINED",
+          "value": "Home cooks"
+        },
+        "core_functionality": {
+          "status": "DEFINED",
+          "value": "Posting recipes with ingredients, steps and a photo, and searching by ingredient."
+        },
+        "primary_constraints": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "data_sources": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "platform": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "security_rules": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "integration_needs": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "theming_preferences": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "secondary_edge_cases": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "future_features": {
+          "status": "MISSING",
+          "value": ""
+        }
+      },
+      "completeness": 0.286
+    },
+    {
+      "turn": 4,
+      "slot": "primary_constraints",
+      "question": "Are there any hard limits on this project, like a deadline, budget, team size, or required technology?",
+      "answer": "Six weeks, one developer, and the club has no budget at all.",
+      "updates": {
+        "primary_constraints": {
+          "status": "DEFINED",
+          "value": "Six weeks, one developer, no budget"
+        }
+      },
+      "attempts": 1,
+      "matrix_after": {
+        "target_persona": {
+          "status": "DEFINED",
+          "value": "Home cooks"
+        },
+        "core_functionality": {
+          "status": "DEFINED",
+          "value": "Posting recipes with ingredients, steps and a photo, and searching by ingredient."
+        },
+        "primary_constraints": {
+          "status": "DEFINED",
+          "value": "Six weeks, one developer, no budget"
+        },
+        "data_sources": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "platform": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "security_rules": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "integration_needs": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "theming_preferences": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "secondary_edge_cases": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "future_features": {
+          "status": "MISSING",
+          "value": ""
+        }
+      },
+      "completeness": 0.429
+    },
+    {
+      "turn": 5,
+      "slot": "data_sources",
+      "question": "Where will the recipes, ingredient lists, steps, and photos come from?",
+      "answer": "I haven’t decided yet whether we’ll scan in the club’s paper recipe binder or have members type the recipes again.",
+      "updates": {
+        "data_sources": {
+          "status": "UNCLEAR",
+          "value": "Undecided between scanning paper binder or members typing recipes"
+        }
+      },
+      "attempts": 1,
+      "matrix_after": {
+        "target_persona": {
+          "status": "DEFINED",
+          "value": "Home cooks"
+        },
+        "core_functionality": {
+          "status": "DEFINED",
+          "value": "Posting recipes with ingredients, steps and a photo, and searching by ingredient."
+        },
+        "primary_constraints": {
+          "status": "DEFINED",
+          "value": "Six weeks, one developer, no budget"
+        },
+        "data_sources": {
+          "status": "UNCLEAR",
+          "value": "Undecided between scanning paper binder or members typing recipes"
+        },
+        "platform": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "security_rules": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "integration_needs": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "theming_preferences": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "secondary_edge_cases": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "future_features": {
+          "status": "MISSING",
+          "value": ""
+        }
+      },
+      "completeness": 0.429
+    },
+    {
+      "turn": 6,
+      "slot": "data_sources",
+      "question": "Where will the recipes come from—scanning the paper binder, members typing them in, or both?",
+      "answer": "I haven’t decided yet whether we’ll scan in the club’s paper recipe binder or have members type the recipes again.",
+      "updates": {
+        "data_sources": {
+          "status": "UNCLEAR",
+          "value": "Undecided between scanning paper binder or members typing recipes"
+        }
+      },
+      "attempts": 1,
+      "matrix_after": {
+        "target_persona": {
+          "status": "DEFINED",
+          "value": "Home cooks"
+        },
+        "core_functionality": {
+          "status": "DEFINED",
+          "value": "Posting recipes with ingredients, steps and a photo, and searching by ingredient."
+        },
+        "primary_constraints": {
+          "status": "DEFINED",
+          "value": "Six weeks, one developer, no budget"
+        },
+        "data_sources": {
+          "status": "UNCLEAR",
+          "value": "Undecided between scanning paper binder or members typing recipes"
+        },
+        "platform": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "security_rules": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "integration_needs": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "theming_preferences": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "secondary_edge_cases": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "future_features": {
+          "status": "MISSING",
+          "value": ""
+        }
+      },
+      "completeness": 0.429
+    },
+    {
+      "turn": 7,
+      "slot": "platform",
+      "question": "Where should people be able to use the app—on a website, on phones, or on computers?",
+      "answer": "A website only, because the members use their phones and old laptops.",
+      "updates": {
+        "platform": {
+          "status": "DEFINED",
+          "value": "Website only"
+        }
+      },
+      "attempts": 1,
+      "matrix_after": {
+        "target_persona": {
+          "status": "DEFINED",
+          "value": "Home cooks"
+        },
+        "core_functionality": {
+          "status": "DEFINED",
+          "value": "Posting recipes with ingredients, steps and a photo, and searching by ingredient."
+        },
+        "primary_constraints": {
+          "status": "DEFINED",
+          "value": "Six weeks, one developer, no budget"
+        },
+        "data_sources": {
+          "status": "UNCLEAR",
+          "value": "Undecided between scanning paper binder or members typing recipes"
+        },
+        "platform": {
+          "status": "DEFINED",
+          "value": "Website only"
+        },
+        "security_rules": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "integration_needs": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "theming_preferences": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "secondary_edge_cases": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "future_features": {
+          "status": "MISSING",
+          "value": ""
+        }
+      },
+      "completeness": 0.571
+    },
+    {
+      "turn": 8,
+      "slot": "security_rules",
+      "question": "Do you want everyone to see all posted recipes, or should some recipes or member details be private?",
+      "answer": "Everyone who signs in can see all posted recipes; nothing is private except the sign-in itself.",
+      "updates": {
+        "security_rules": {
+          "status": "DEFINED",
+          "value": "Everyone who signs in can see all posted recipes; nothing is private except the sign-in itself."
+        }
+      },
+      "attempts": 1,
+      "matrix_after": {
+        "target_persona": {
+          "status": "DEFINED",
+          "value": "Home cooks"
+        },
+        "core_functionality": {
+          "status": "DEFINED",
+          "value": "Posting recipes with ingredients, steps and a photo, and searching by ingredient."
+        },
+        "primary_constraints": {
+          "status": "DEFINED",
+          "value": "Six weeks, one developer, no budget"
+        },
+        "data_sources": {
+          "status": "UNCLEAR",
+          "value": "Undecided between scanning paper binder or members typing recipes"
+        },
+        "platform": {
+          "status": "DEFINED",
+          "value": "Website only"
+        },
+        "security_rules": {
+          "status": "DEFINED",
+          "value": "Everyone who signs in can see all posted recipes; nothing is private except the sign-in itself."
+        },
+        "integration_needs": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "theming_preferences": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "secondary_edge_cases": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "future_features": {
+          "status": "MISSING",
+          "value": ""
+        }
+      },
+      "completeness": 0.714
+    },
+    {
+      "turn": 9,
+      "slot": "integration_needs",
+      "question": "Do you need the app to connect to any outside services, like email, payments, or anything else?",
+      "answer": "No outside services in version 1: no social media sharing, no email newsletters and no nutrition database.",
+      "updates": {
+        "integration_needs": {
+          "status": "EXCLUDED",
+          "value": "No outside services in version 1: no social media sharing, no email newsletters and no nutrition database."
+        }
+      },
+      "attempts": 1,
+      "matrix_after": {
+        "target_persona": {
+          "status": "DEFINED",
+          "value": "Home cooks"
+        },
+        "core_functionality": {
+          "status": "DEFINED",
+          "value": "Posting recipes with ingredients, steps and a photo, and searching by ingredient."
+        },
+        "primary_constraints": {
+          "status": "DEFINED",
+          "value": "Six weeks, one developer, no budget"
+        },
+        "data_sources": {
+          "status": "UNCLEAR",
+          "value": "Undecided between scanning paper binder or members typing recipes"
+        },
+        "platform": {
+          "status": "DEFINED",
+          "value": "Website only"
+        },
+        "security_rules": {
+          "status": "DEFINED",
+          "value": "Everyone who signs in can see all posted recipes; nothing is private except the sign-in itself."
+        },
+        "integration_needs": {
+          "status": "EXCLUDED",
+          "value": "No outside services in version 1: no social media sharing, no email newsletters and no nutrition database."
+        },
+        "theming_preferences": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "secondary_edge_cases": {
+          "status": "MISSING",
+          "value": ""
+        },
+        "future_features": {
+          "status": "MISSING",
+          "value": ""
+        }
+      },
+      "completeness": 0.857
+    }
+  ],
+  "stopping_decisions": [
+    {
+      "stop": false,
+      "reason": "",
+      "questions_asked": 0,
+      "critical_all_defined": false,
+      "completeness": 0.0,
+      "threshold": 0.8
+    },
+    {
+      "stop": false,
+      "reason": "",
+      "questions_asked": 1,
+      "critical_all_defined": false,
+      "completeness": 0.0,
+      "threshold": 0.8
+    },
+    {
+      "stop": false,
+      "reason": "",
+      "questions_asked": 2,
+      "critical_all_defined": false,
+      "completeness": 0.143,
+      "threshold": 0.8
+    },
+    {
+      "stop": false,
+      "reason": "",
+      "questions_asked": 3,
+      "critical_all_defined": false,
+      "completeness": 0.286,
+      "threshold": 0.8
+    },
+    {
+      "stop": false,
+      "reason": "",
+      "questions_asked": 4,
+      "critical_all_defined": true,
+      "completeness": 0.429,
+      "threshold": 0.8
+    },
+    {
+      "stop": false,
+      "reason": "",
+      "questions_asked": 5,
+      "critical_all_defined": true,
+      "completeness": 0.429,
+      "threshold": 0.8
+    },
+    {
+      "stop": false,
+      "reason": "",
+      "questions_asked": 6,
+      "critical_all_defined": true,
+      "completeness": 0.429,
+      "threshold": 0.8
+    },
+    {
+      "stop": false,
+      "reason": "",
+      "questions_asked": 7,
+      "critical_all_defined": true,
+      "completeness": 0.571,
+      "threshold": 0.8
+    },
+    {
+      "stop": false,
+      "reason": "",
+      "questions_asked": 8,
+      "critical_all_defined": true,
+      "completeness": 0.714,
+      "threshold": 0.8
+    },
+    {
+      "stop": true,
+      "reason": "complete",
+      "questions_asked": 9,
+      "critical_all_defined": true,
+      "completeness": 0.857,
+      "threshold": 0.8
+    }
+  ],
+  "validator_failures": [],
+  "document_info": {
+    "llm_used": true,
+    "attempts": 1,
+    "fallback": false,
+    "failures": []
+  },
+  "llm_calls": 29,
+  "input_tokens": 18822,
+  "output_tokens": 854,
+  "seconds": 45.9,
+  "config": {
+    "threshold": 0.8,
+    "max_questions": 12,
+    "max_asks_per_slot": 2,
+    "max_retries": 2,
+    "temperature": {
+      "answer_interpreter": 0.0,
+      "question_generator": 0.3,
+      "document_generator": 0.3,
+      "client_simulator": 0.0,
+      "direct_generator": 0.3,
+      "confidence": 0.0
+    },
+    "max_tokens": {
+      "answer_interpreter": 600,
+      "question_generator": 120,
+      "document_generator": 900,
+      "client_simulator": 150,
+      "direct_generator": 900,
+      "confidence": 20
+    }
+  },
+  "started": "2026-11-05T22:26:35.401963",
+  "finished": "2026-11-05T22:27:21.255769"
+}

@@ -1,0 +1,27 @@
+FACT SHEET for the simulated client: Bakery online store
+(generated from the answer key in apps.json by make_fact_sheets.py - do not edit by hand)
+REQUIRED topics have a definite answer, some with a vague first answer and a detail that is
+only given if the analyst asks a follow-up. UNDECIDED and NOT WANTED topics are as stated.
+
+Topic: who will use it (REQUIRED)
+First answer: Customers of the bakery.
+Details: The two bakery owners use it too, to see and prepare orders. Customers are all local to one town.
+
+Topic: what version 1 must do (REQUIRED)
+First answer: Customers order bread online.
+Details: Pickup only, on a chosen day. Ordering closes at 8pm the day before, and the owners get a daily baking list.
+
+Topic: limits (REQUIRED)
+First answer: Eight weeks, one developer, and a monthly budget of under 20 dollars.
+
+Topic: where the data comes from (REQUIRED)
+First answer: The owners type in their products, prices and daily quantities. There is no inventory system.
+
+Topic: platform (REQUIRED)
+First answer: A website only, designed to be used on a phone, with no app-store app.
+
+Topic: login and accounts (UNDECIDED)
+Answer: The client has not decided whether customers need accounts or can order as guests.
+
+Topic: outside services such as payments, maps or email (NOT WANTED)
+Answer: No online payment in version 1. Customers pay in the shop at pickup. No delivery and no maps.

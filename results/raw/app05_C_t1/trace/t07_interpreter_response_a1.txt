@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "security_rules": {
+      "status": "UNCLEAR",
+      "value": "Haven't decided yet whether customers need accounts or can order as guests"
+    }
+  }
+}

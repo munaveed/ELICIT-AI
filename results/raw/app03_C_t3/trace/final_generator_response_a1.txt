@@ -1,0 +1,10 @@
+## Target Users
+Students use the system to reserve study rooms.
+
+## Primary Constraints
+The project must be completed within three months by three developers.
+The system must run on the university's own server.
+
+## Platform
+The system is delivered as a website.
+A touch-screen kiosk is located at the library entrance.

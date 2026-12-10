@@ -1,0 +1,121 @@
+﻿item,slot,question,answer,a_label,b_label,agreed,final_label
+L001,target_persona,"Who will use the app, for example home cooks, professional chefs, or food bloggers?",Home cooks.,DEFINED,DEFINED,TRUE,DEFINED
+L002,target_persona,Who are the different kinds of neighbours who will use the app?,Residents of one apartment building with about 40 flats. Everyone can lend and borrow.,DEFINED,DEFINED,TRUE,DEFINED
+L003,security_rules,"Would you like customers to have accounts, order as guests, or both, and what personal details should you collect from them?",I haven’t decided yet whether customers need accounts or can order as guests.,UNCLEAR,UNCLEAR,TRUE,UNCLEAR
+L004,platform,"Where should the app run—on a website, on phones, or on desktop computers?",We haven't decided between a phone app and a website yet.,UNCLEAR,UNCLEAR,TRUE,UNCLEAR
+L005,platform,"Where should people be able to use the app—on a website, on phones, or on computers?","A website, plus a touch-screen kiosk at the library entrance.",DEFINED,DEFINED,TRUE,DEFINED
+L006,target_persona,"Who will be using this app besides you, if anyone?",Just me.,DEFINED,DEFINED,TRUE,DEFINED
+L007,data_sources,"Where will the task, due date, and photo information come from, and who will enter or supply it?",All tasks are typed in by the manager and the workers. Nothing is imported.,DEFINED,DEFINED,TRUE,DEFINED
+L008,data_sources,"Where does the data the app needs come from, and who provides it?",Residents type in their own tools. Nothing is imported.,DEFINED,DEFINED,TRUE,DEFINED
+L009,primary_constraints,"Are there any hard limits on time, budget, team size or technology?","Twelve weeks, one developer, and no monthly fees. The developer's own home server may be used.",DEFINED,DEFINED,TRUE,DEFINED
+L010,data_sources,"Where will the app get its information about tools and neighbours, and who will provide that information?",Residents type in their own tools. Nothing is imported.,DEFINED,UNCLEAR,FALSE,UNCLEAR
+L011,security_rules,"What should staff log in with, and should adopters have accounts too?","Staff use a username and password, and adopters don’t get accounts—they just apply with an email address.",DEFINED,DEFINED,TRUE,DEFINED
+L012,security_rules,"How should people sign in, and who is allowed to do what?",No accounts or login in version 1. All the data stays on the phone.,DEFINED,EXCLUDED,FALSE,EXCLUDED
+L013,target_persona,Who will be using the app to book appointments?,The salon's customers.,DEFINED,DEFINED,TRUE,DEFINED
+L014,security_rules,"How should people sign in, and who is allowed to do what?","I haven’t decided how syncing should be protected yet, like whether to use a password or a key file.",UNCLEAR,UNCLEAR,TRUE,UNCLEAR
+L015,platform,"Where should the app run: on the web, on phones, on computers, or somewhere else?","A website for customers, and an iPad app at the reception desk for the staff.",DEFINED,DEFINED,TRUE,DEFINED
+L016,core_functionality,"What does sharing a recipe involve for you—posting it, searching for others’ recipes, saving favorites, or something else?","Posting recipes with ingredients, steps and a photo, and searching by ingredient.",DEFINED,DEFINED,TRUE,DEFINED
+L017,target_persona,"Who else will use the app, like a salon owner or receptionist?",The salon's customers.,DEFINED,UNCLEAR,FALSE,DEFINED
+L018,data_sources,"Where will the recipe information come from, and who will provide it?",I haven't decided yet whether the club's paper recipe binder gets scanned in or the members type the recipes again.,UNCLEAR,UNCLEAR,TRUE,UNCLEAR
+L019,security_rules,"How should customers and the two owners sign in, and what should each be allowed to see or do?",We haven’t decided yet whether customers need accounts or can just order as guests.,UNCLEAR,UNCLEAR,TRUE,UNCLEAR
+L020,platform,"Where should the app run: on the web, on phones, on computers, or somewhere else?","A website for customers, and an iPad app at the reception desk for the staff.",DEFINED,DEFINED,TRUE,DEFINED
+L021,data_sources,"Where will the task information come from, and who will supply it?",All tasks are typed in by the manager and the workers. Nothing is imported.,DEFINED,DEFINED,TRUE,DEFINED
+L022,core_functionality,What must the first version of the app do? Please list all of the features it needs.,Create and assign tasks.,DEFINED,UNCLEAR,FALSE,DEFINED
+L023,security_rules,"How should people sign in to the app, and what can different users see or change?",No customer accounts or passwords in version 1. Customers book with a name and a phone number only.,DEFINED,UNCLEAR,FALSE,EXCLUDED
+L024,core_functionality,What should the first version let people do when lending tools to neighbours?,Neighbours lend tools to each other.,UNCLEAR,UNCLEAR,TRUE,UNCLEAR
+L025,core_functionality,What should customers be able to do in the app when it first launches?,Customers book appointments.,DEFINED,DEFINED,TRUE,DEFINED
+L026,platform,"Where should the app run—on a website, on phones, or on computers?","A website for customers, and an iPad app at the reception desk for the staff.",DEFINED,DEFINED,TRUE,DEFINED
+L027,security_rules,"How should people sign in, and who is allowed to do what?",No accounts or passwords in version 1. People just enter a first name and a phone number each time.,DEFINED,UNCLEAR,FALSE,EXCLUDED
+L028,platform,"Where should the app run: on the web, on phones like iPhone or Android, on computers, or some combination?","A website for customers, and an iPad app at the reception desk for the staff.",DEFINED,DEFINED,TRUE,DEFINED
+L029,platform,"Where should customers be able to use the online store—on a website, a phone app, or both?","A website only, designed to be used on a phone, with no app-store app.",DEFINED,DEFINED,TRUE,DEFINED
+L030,target_persona,"Who on your team will use the app, and what different roles do they have?",My small team.,UNCLEAR,UNCLEAR,TRUE,UNCLEAR
+L031,security_rules,"Do you want a login or passcode to protect your workout data, or should the app open straight to your logs?",No accounts or login in version 1. All the data stays on the phone.,DEFINED,DEFINED,TRUE,DEFINED
+L032,primary_constraints,"Are there any hard limits on time, budget, team size or technology?","Seven weeks, one developer, and the data must stay on a small computer in the building's basement, with no cloud.",DEFINED,DEFINED,TRUE,DEFINED
+L033,security_rules,"How should people sign in to the app, and what different account types or permissions do you need?",No customer accounts or passwords in version 1. Customers book with a name and a phone number only.,DEFINED,UNCLEAR,FALSE,EXCLUDED
+L034,core_functionality,What must the first version of the app do? Please list all of the features it needs.,Customers book appointments.,DEFINED,UNCLEAR,FALSE,UNCLEAR
+L035,data_sources,"Where does the data the app needs come from, and who provides it?",I haven't decided yet whether the service list and prices are imported from the owner's paper price list or typed in again.,UNCLEAR,UNCLEAR,TRUE,UNCLEAR
+L036,platform,"Where do you want to use the app—on a phone, a computer, or both?","An Android phone app only, with no iPhone version.",DEFINED,DEFINED,TRUE,DEFINED
+L037,security_rules,"How should customers and staff sign in, and what account types or permissions should each have?",No customer accounts or passwords in version 1. Customers book with a name and a phone number only.,DEFINED,UNCLEAR,FALSE,EXCLUDED
+L038,core_functionality,What should the first version let people do when lending tools to neighbours?,The first version should let neighbours lend tools to each other.,UNCLEAR,UNCLEAR,TRUE,UNCLEAR
+L039,target_persona,"Who will use the app—for example, visitors, staff, or other roles?","Shelter staff, mostly.",UNCLEAR,UNCLEAR,TRUE,UNCLEAR
+L040,integration_needs,"What outside services should the app connect to, like payments, maps, or email reminders?",Sync each stylist's schedule to their own Google Calendar.,DEFINED,DEFINED,TRUE,DEFINED
+L041,core_functionality,What should the first version let people do?,People can apply to adopt an animal.,DEFINED,UNCLEAR,FALSE,DEFINED
+L042,platform,"Where should the app run: on the web, on phones, on computers, or somewhere else?",I haven't decided between a phone app and a website yet.,UNCLEAR,NONE,FALSE,UNCLEAR
+L043,integration_needs,"Does the app need to connect to any outside services, such as payments, maps or email?","No outside services in version 1: no Google Drive, no Dropbox and no email.",DEFINED,EXCLUDED,FALSE,EXCLUDED
+L044,integration_needs,"Does this app need to connect to any outside services, like email, payments, maps, or cloud storage?","No outside services in version 1: no Google Drive, no Dropbox and no email.",DEFINED,EXCLUDED,FALSE,EXCLUDED
+L045,platform,"Where should the app run: on the web, on phones, on computers, or somewhere else?","A website only, because the members use their phones and old laptops.",UNCLEAR,DEFINED,FALSE,UNCLEAR
+L046,data_sources,"Where does the data the app needs come from, and who provides it?",I haven't decided yet whether we'll scan in the club's paper recipe binder or have members type the recipes again.,UNCLEAR,UNCLEAR,TRUE,UNCLEAR
+L047,primary_constraints,"Are there any hard limits on timeline, budget, team size, or required technology for this project?","Ten weeks, a team of two students, and a free hosting plan only.",DEFINED,DEFINED,TRUE,DEFINED
+L048,integration_needs,"Does the app need to connect to any outside services, like the university login system, email, or calendars?","No, I don't want any calendar sync, payments, or maps in version 1.",DEFINED,EXCLUDED,FALSE,EXCLUDED
+L049,data_sources,"Where will the app get the information it needs, like who lives in which flat or what tools exist?",Residents type in their own tools. Nothing is imported.,DEFINED,UNCLEAR,FALSE,UNCLEAR
+L050,integration_needs,"Does the app need to connect to any outside services, like payments, maps, email, or text reminders?",Sync each stylist's schedule to their own Google Calendar.,DEFINED,DEFINED,TRUE,DEFINED
+L051,target_persona,"Who will use the app — students, faculty, staff, or any other groups?",Students.,DEFINED,DEFINED,TRUE,DEFINED
+L052,target_persona,Who will use this app? Please describe every kind of user.,Just me.,DEFINED,DEFINED,TRUE,DEFINED
+L053,core_functionality,What must the first version let your team do with tasks?,Create and assign tasks.,DEFINED,UNCLEAR,FALSE,DEFINED
+L054,data_sources,"Where will the app get its data, and who supplies it?",Residents type in their own tools. Nothing is imported.,DEFINED,DEFINED,TRUE,DEFINED
+L055,primary_constraints,"Do you have any hard limits on timeline, budget, or required technology for this project?","Twelve weeks, one developer, and no monthly fees. The developer's own home server may be used.",DEFINED,DEFINED,TRUE,DEFINED
+L056,core_functionality,What exactly should customers be able to do when booking an appointment?,They pick a stylist and a service.,UNCLEAR,UNCLEAR,TRUE,UNCLEAR
+L057,target_persona,"Who will use the app besides you, if anyone?",Just me.,DEFINED,DEFINED,TRUE,DEFINED
+L058,platform,"Where should the app run: on the web, on phones, on computers, or somewhere else?","A website only, designed to be used on a phone, with no app-store app.",DEFINED,DEFINED,TRUE,DEFINED
+L059,security_rules,"How should people sign in, and who is allowed to do what?",No accounts or login in version 1. All the data stays on the phone.,DEFINED,DEFINED,TRUE,DEFINED
+L060,primary_constraints,"What are the hard limits for this project, such as timeline, budget, team size, or required technology?","Six weeks, one developer, and the club has no budget at all.",DEFINED,DEFINED,TRUE,DEFINED
+L061,core_functionality,What must the first version let students do?,Students share rides.,DEFINED,UNCLEAR,FALSE,DEFINED
+L062,integration_needs,"Does the app need to connect to any outside services, like email, payments, or maps?","No outside services in version 1—no payment, maps, or email sending.",DEFINED,EXCLUDED,FALSE,EXCLUDED
+L063,core_functionality,What must the first version of the app do? Please list all of the features it needs.,Create and assign tasks.,DEFINED,UNCLEAR,FALSE,DEFINED
+L064,integration_needs,"Does the app need to connect to any outside services, like maps, payments, or email?",Show pickup spots on a map and let riders open the route in their phone's map app.,DEFINED,DEFINED,TRUE,DEFINED
+L065,core_functionality,What must the first version of the app do? Please list all of the features it needs.,Students book rooms.,DEFINED,UNCLEAR,FALSE,UNCLEAR
+L066,platform,"Where should the app run: on the web, on phones, on computers, or somewhere else?","A website only, because the members use their phones and old laptops.",DEFINED,DEFINED,TRUE,DEFINED
+L067,target_persona,"Who will use the app, for example home cooks, professional chefs, or other types of users?",Home cooks.,DEFINED,DEFINED,TRUE,DEFINED
+L068,target_persona,Who will use this app? Please describe every kind of user.,Students.,DEFINED,DEFINED,TRUE,DEFINED
+L069,core_functionality,What should students be able to do in the app from day one?,Students book rooms.,DEFINED,DEFINED,TRUE,DEFINED
+L070,security_rules,"How should people sign in, and who is allowed to do what?",Staff need to log in.,DEFINED,UNCLEAR,FALSE,UNCLEAR
+L071,data_sources,"Where does the data the app needs come from, and who provides it?","All notes are typed by me, and the app can import a folder of existing text files once.",DEFINED,DEFINED,TRUE,DEFINED
+L072,primary_constraints,"What hard limits do you have for this project, like a deadline, budget, or required technology?","Ten weeks, two developers, and no monthly fees beyond hosting.",DEFINED,DEFINED,TRUE,DEFINED
+L073,core_functionality,What should the first version let people do?,People can apply to adopt an animal.,DEFINED,UNCLEAR,FALSE,DEFINED
+L074,data_sources,"Where will the app get the information it needs, like services, prices, and available time slots?",I haven't decided whether the service list and prices are imported from the owner's paper price list or typed in again.,UNCLEAR,UNCLEAR,TRUE,UNCLEAR
+L075,target_persona,Who will use this app? Please describe every kind of user.,Home cooks.,UNCLEAR,DEFINED,FALSE,DEFINED
+L076,primary_constraints,"What hard limits do you have for this project, like a deadline, budget, or required technology?","Two months, one developer, and it must work offline because the workers have bad internet.",DEFINED,DEFINED,TRUE,DEFINED
+L077,data_sources,"Where will the trip and request information come from, and who provides it?",Drivers and riders type in their own trips and neighbourhoods.,DEFINED,DEFINED,TRUE,DEFINED
+L078,data_sources,"Where will the exercise, set, rep, and weight data come from when you log a workout?",Everything is typed in by the user after each session.,DEFINED,DEFINED,TRUE,DEFINED
+L079,integration_needs,"Does the app need to connect to any outside services, such as payments, maps or email?",Show pickup spots on a map and let riders open the route in their phone's map app.,DEFINED,DEFINED,TRUE,DEFINED
+L080,security_rules,"How should customers and staff sign in to the app, and what should each be allowed to see or change?",No customer accounts or passwords in version 1 — customers just book with a name and phone number.,DEFINED,UNCLEAR,FALSE,EXCLUDED
+L081,core_functionality,What should the first version do for students?,Students share rides.,DEFINED,UNCLEAR,FALSE,DEFINED
+L082,target_persona,"Who on your team will use the app, and what roles do they have?",My small team.,UNCLEAR,UNCLEAR,TRUE,UNCLEAR
+L083,platform,"Where should the app run: on the web, on phones, on computers, or somewhere else?","A website for customers, and an iPad app at the reception desk for the staff.",DEFINED,DEFINED,TRUE,DEFINED
+L084,core_functionality,What should the first version let people do?,People can apply to adopt an animal.,DEFINED,UNCLEAR,FALSE,DEFINED
+L085,data_sources,"Where does the appointment data come from, and who supplies it?",I haven't decided whether the service list and prices are imported from the owner's paper price list or typed in again.,UNCLEAR,UNCLEAR,TRUE,UNCLEAR
+L086,security_rules,"How should people sign in, and who is allowed to do what?",No customer accounts or passwords in version 1. Customers book with a name and a phone number only.,DEFINED,UNCLEAR,FALSE,EXCLUDED
+L087,integration_needs,"What outside services must the app connect to, like payments, maps, email, or calendars?","No calendar sync, no payments and no maps in version 1.",DEFINED,EXCLUDED,FALSE,EXCLUDED
+L088,data_sources,"Which of those two options do you want to use for the recipe data, or would you like both?",I haven't decided yet whether we'll scan in the club's paper recipe binder or have members type the recipes again.,UNCLEAR,UNCLEAR,TRUE,UNCLEAR
+L089,core_functionality,What exactly should the app do when you track a workout?,Log my workouts.,DEFINED,UNCLEAR,FALSE,DEFINED
+L090,data_sources,"Where should the room list and booking data come from — the library's existing spreadsheet, manual entry, or another source?",I haven't decided yet whether the room list comes from the library's existing spreadsheet or gets typed in again.,UNCLEAR,UNCLEAR,TRUE,UNCLEAR
+L091,integration_needs,"Does the app need to connect to any outside services, such as payments, maps or email?","No outside services in version 1: no payment of adoption fees, no maps and no email sending.",DEFINED,EXCLUDED,FALSE,EXCLUDED
+L092,primary_constraints,"Are there any hard limits on timeline, budget, team size, or required technology for this project?","We have six weeks, one developer, and the club has no budget at all.",DEFINED,DEFINED,TRUE,DEFINED
+L093,platform,"On which devices should students use the app — web browsers, iPhones, Android phones, or computers?","It’s a website, plus a touch-screen kiosk at the library entrance.",DEFINED,DEFINED,TRUE,DEFINED
+L094,primary_constraints,"Are there any hard limits I should know about, like a deadline, budget, team size, or required technology?","Six weeks, one developer, and the app must work without an internet connection.",DEFINED,DEFINED,TRUE,DEFINED
+L095,target_persona,Who will use this app? Please describe every kind of user.,Neighbours.,DEFINED,UNCLEAR,FALSE,DEFINED
+L096,security_rules,"How should people sign in, and who is allowed to do what?","Members need to sign in with a shared club password plus a personal nickname, and the moderator has an extra admin password.",DEFINED,DEFINED,TRUE,DEFINED
+L097,core_functionality,What must the app let your team do in the first version?,Create and assign tasks.,DEFINED,UNCLEAR,FALSE,DEFINED
+L098,core_functionality,What must the first version of the app do? Please list all of the features it needs.,It should let people share recipes.,DEFINED,UNCLEAR,FALSE,UNCLEAR
+L099,integration_needs,"Does the app need to connect to any outside services, such as payments, maps or email?","No outside services in version 1: no Google Drive, no Dropbox and no email.",DEFINED,EXCLUDED,FALSE,EXCLUDED
+L100,core_functionality,What should the first version do besides writing notes and syncing them across your devices?,"For version 1, that's really it—just plain text notes with tags and search, and they sync across my devices.",DEFINED,DEFINED,TRUE,DEFINED
+L101,platform,"Where should the app run: on the web, on phones, on computers, or somewhere else?",A website that only works on the building's Wi-Fi network.,DEFINED,DEFINED,TRUE,DEFINED
+L102,data_sources,"Where will the app get its information, like the list of stylists, services, and available time slots?",I haven't decided whether the service list and prices are imported from the owner's paper price list or typed in again.,UNCLEAR,UNCLEAR,TRUE,UNCLEAR
+L103,primary_constraints,"Are there any hard limits on time, budget, team size or technology?","Three months, three developers, and it must run on the university's own server.",DEFINED,DEFINED,TRUE,DEFINED
+L104,target_persona,"Who will use the app, for example visitors, shelter staff, or volunteers?","Shelter staff, mostly.",UNCLEAR,UNCLEAR,TRUE,UNCLEAR
+L105,core_functionality,What must customers be able to do in the app when it first launches?,Customers book appointments.,DEFINED,DEFINED,TRUE,DEFINED
+L106,security_rules,"How should students sign in to the app, and what account types or permissions should exist?",Students use their university login.,DEFINED,DEFINED,TRUE,DEFINED
+L107,core_functionality,"What should the first version let people do, like booking, rescheduling, or canceling appointments?",Customers book appointments.,DEFINED,UNCLEAR,FALSE,UNCLEAR
+L108,primary_constraints,"Are there any hard limits on time, budget, team size or technology?","Three months, three developers, and it must run on the university's own server.",DEFINED,DEFINED,TRUE,DEFINED
+L109,target_persona,"Who will use the app, for example home cooks, professional chefs, or meal planners?",Home cooks.,DEFINED,DEFINED,TRUE,DEFINED
+L110,core_functionality,"What kinds of bread can customers order, and can they choose pickup or delivery?","Customers can order whatever bread the owners put on the site, and it’s pickup only — no delivery.",DEFINED,DEFINED,TRUE,DEFINED
+L111,primary_constraints,"Do you have any hard limits for this project, like a deadline, budget, team size, or required technology?","Twelve weeks, one developer, and no monthly fees. The developer's own home server may be used.",DEFINED,DEFINED,TRUE,DEFINED
+L112,core_functionality,What must the first version of the app do? Please list all of the features it needs.,Log my workouts.,DEFINED,UNCLEAR,FALSE,UNCLEAR
+L113,data_sources,"Where does the data the app needs come from, and who provides it?",Everything is typed in by the user after each session.,DEFINED,DEFINED,TRUE,DEFINED
+L114,platform,"Where do you want to use the app—on a phone, a computer, or both?","An Android phone app only, with no iPhone version.",DEFINED,DEFINED,TRUE,DEFINED
+L115,primary_constraints,"Are there any hard limits on this project, like a deadline, budget, team size, or required technology?","Six weeks, one developer, and the club has no budget at all.",DEFINED,DEFINED,TRUE,DEFINED
+L116,target_persona,Who will use this app? Please describe every kind of user.,Just me.,DEFINED,DEFINED,TRUE,DEFINED
+L117,security_rules,"How should people sign in, and who is allowed to do what?","Members need to sign in with a shared club password plus a personal nickname, and the moderator has an extra admin password.",DEFINED,DEFINED,TRUE,DEFINED
+L118,primary_constraints,"What hard limits do you have for this project, like a deadline, budget, team size, or required technology?","Seven weeks, one developer, and the data must stay on a small computer in the building's basement, with no cloud.",DEFINED,DEFINED,TRUE,DEFINED
+L119,core_functionality,What should the app do when you track a workout?,Log my workouts.,DEFINED,UNCLEAR,FALSE,DEFINED
+L120,integration_needs,"Which outside services must the app connect to, such as payments, maps, or email?","No outside services in version 1: no Google Drive, no Dropbox and no email.",DEFINED,EXCLUDED,FALSE,EXCLUDED

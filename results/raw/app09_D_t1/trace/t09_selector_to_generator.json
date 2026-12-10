@@ -1,0 +1,17 @@
+{
+  "slot": "integration_needs",
+  "status": "MISSING",
+  "known": "",
+  "asks_so_far": {
+    "target_persona": 1,
+    "core_functionality": 2,
+    "primary_constraints": 1,
+    "data_sources": 2,
+    "platform": 1,
+    "security_rules": 1,
+    "integration_needs": 1,
+    "theming_preferences": 0,
+    "secondary_edge_cases": 0,
+    "future_features": 0
+  }
+}

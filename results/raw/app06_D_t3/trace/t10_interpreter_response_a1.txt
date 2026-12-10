@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "integration_needs": {
+      "status": "DEFINED",
+      "value": "Sync each stylist's schedule to their own Google Calendar"
+    }
+  }
+}

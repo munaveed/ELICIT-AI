@@ -1,0 +1,1 @@
+What should the first version be able to do with notes, beyond writing and syncing them?

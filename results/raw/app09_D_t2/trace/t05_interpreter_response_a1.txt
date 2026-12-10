@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "data_sources": {
+      "status": "UNCLEAR",
+      "value": "Recipes from club members; undecided between scanning paper binder or members typing them"
+    }
+  }
+}

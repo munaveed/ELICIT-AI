@@ -1,0 +1,1 @@
+How should the app handle sign-in and permissions for the 40 residents?

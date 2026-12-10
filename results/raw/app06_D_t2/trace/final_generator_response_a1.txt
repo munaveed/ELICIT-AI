@@ -1,0 +1,16 @@
+## Target Users
+The salon's customers use the system to book appointments.
+
+## Core Functionality
+Customers book appointments for hair salon services.
+
+## Primary Constraints
+The system is built within ten weeks by two developers.
+The system incurs no monthly fees beyond hosting.
+
+## Platform
+Customers access the system through a website.
+Reception staff use the system through an iPad app.
+
+## Integrations
+Each stylist's schedule syncs to their own Google Calendar.

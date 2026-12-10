@@ -1,0 +1,51 @@
+{
+  "attempts": 1,
+  "updates": {
+    "target_persona": {
+      "status": "UNCLEAR",
+      "value": "Customers and the three stylists (to see their own schedule)."
+    }
+  },
+  "matrix_after": {
+    "target_persona": {
+      "status": "UNCLEAR",
+      "value": "Customers and the three stylists (to see their own schedule)."
+    },
+    "core_functionality": {
+      "status": "UNCLEAR",
+      "value": "Customers pick a stylist and a service."
+    },
+    "primary_constraints": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "data_sources": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "platform": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "security_rules": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "integration_needs": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "theming_preferences": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "secondary_edge_cases": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "future_features": {
+      "status": "MISSING",
+      "value": ""
+    }
+  }
+}

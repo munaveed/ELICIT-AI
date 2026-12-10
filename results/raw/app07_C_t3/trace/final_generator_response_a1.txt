@@ -1,0 +1,6 @@
+## Target Users
+The system serves a single user.
+
+## Core Functionality
+The system stores plain text notes with tags and search.
+The system syncs notes within one minute when online.

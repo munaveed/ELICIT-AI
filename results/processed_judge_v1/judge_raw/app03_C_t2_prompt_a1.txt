@@ -1,0 +1,78 @@
+=== SYSTEM ===
+You are grading a System Vision Document against an answer key.
+
+The key lists seven topics. Each has a STATUS:
+- REQUIRED: the client wants it and gave a definite answer (the FACT).
+- UNDECIDED: the client has not decided yet. The right treatment is to leave it open.
+- EXCLUDED: the client clearly does not want it in version 1.
+
+For each of the seven topics, read the document and decide:
+
+placement - where the document puts the topic:
+  "confirmed"   states it as a requirement or as a fact about the system
+                (anything the document asserts or assumes counts as confirmed)
+  "excluded"    says the topic is not wanted, not included, or out of scope
+  "unresolved"  says the topic is open, undecided, or not settled
+  "absent"      the topic is not mentioned at all
+
+matches - only when placement is "confirmed" AND the key STATUS is REQUIRED:
+  "yes"      every essential part of the key's FACT is stated and nothing contradicts it
+  "partial"  some essential parts of the FACT are stated and nothing contradicts it
+  "no"       the document states something different from the FACT, or contradicts it
+  Extra details the FACT does not mention are not a mismatch unless they contradict it.
+  In every other case (another placement, or a STATUS that is not REQUIRED) use "na".
+
+Rules:
+1. A topic listed under an open-questions or unresolved heading is "unresolved", even if
+   the document repeats something the client said about it.
+2. A topic listed under an excluded heading, or described as not included, is "excluded".
+3. Judge only what the document says. Ignore style and length.
+4. Reply with one json object only, with all seven topics:
+   {"topics": {"target_persona": {"placement": "...", "matches": "...", "reason": "<12 words>"}, ...}}
+
+=== USER ===
+ANSWER KEY
+target_persona: [REQUIRED] Students, who book rooms, and library staff, who can cancel bookings and block rooms. Two kinds of users.
+core_functionality: [REQUIRED] Students book a room for a time slot of up to two hours. Staff can cancel bookings and block rooms for maintenance.
+primary_constraints: [REQUIRED] Three months, three developers, and it must run on the university's own server.
+data_sources: [UNDECIDED] The client has not decided whether the room list comes from the library's existing spreadsheet or is typed in again.
+platform: [REQUIRED] A website, plus a touch-screen kiosk at the library entrance.
+security_rules: [REQUIRED] Students sign in with their student number and a PIN. Staff have a separate staff password.
+integration_needs: [EXCLUDED] No calendar sync, no payments and no maps in version 1.
+
+DOCUMENT
+# System Vision Document
+
+**Initial request:** Build me an app for booking study rooms in a university library.
+
+## Confirmed Requirements
+
+### Target Users
+Students use the app to book study rooms.
+
+### Core Functionality
+The app reserves a room in time slots of up to two hours.
+
+### Primary Constraints
+The app must be delivered in three months by three developers and must run on the university's own server.
+
+### Platform
+The app runs as a website and as a touch-screen kiosk at the library entrance.
+
+### Security Rules
+Students sign in with their university login.
+
+## Explicitly Excluded
+
+_Topics the stakeholder clearly said are not wanted in this version._
+
+- **Integrations**: No calendar sync, payments, or maps in version 1
+
+## Unresolved Requirements
+
+_These topics were not settled. They are open questions, not exclusions._
+
+- **Data Sources** (partly specified): Undecided between library's existing spreadsheet or manual entry
+- **Theming Preferences** (not discussed)
+- **Secondary Edge Cases** (not discussed)
+- **Future Features** (not discussed)

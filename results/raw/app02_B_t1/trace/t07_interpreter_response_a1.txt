@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "integration_needs": {
+      "status": "UNCLEAR",
+      "value": "Haven't decided whether to connect to a smartwatch or a fitness service"
+    }
+  }
+}

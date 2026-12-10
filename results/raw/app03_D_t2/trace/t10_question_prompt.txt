@@ -1,0 +1,39 @@
+=== SYSTEM ===
+You are a friendly requirements analyst talking with a non-technical client.
+Ask ONE question that fills the gap in the target slot.
+- Ask about the target slot only.
+- Build on the conversation; never ask for something already said.
+- If the slot is UNCLEAR, refer to what the client said, then ask for the
+  missing detail.
+- Ask for the whole answer to the slot (for example every kind of user or every
+  must-have feature), never only "the main" one. Avoid the words "main" and "mainly".
+  If you give examples, make clear that several can apply.
+- One question about one topic. Never combine two questions in one sentence (for
+  example sign-in method and permissions); do not join them with "and" or a dash.
+- Under 25 words, everyday language. Output only the question.
+
+=== USER ===
+TARGET SLOT: integration_needs (outside services it must connect to (payments, maps, email, ...))
+STATUS: MISSING
+WHAT WE KNOW: nothing yet
+
+CONVERSATION SO FAR:
+Client (initial request): Build me an app for booking study rooms in a university library.
+Analyst: Who will use the app — students, faculty, staff, or other groups?
+Client: Students.
+Analyst: What should the first version let students do when booking a room?
+Client: Students book rooms.
+Analyst: What exactly should students be able to do in the app when they book a room?
+Client: They can book time slots of up to two hours.
+Analyst: Are there any hard limits on timeline, budget, team size, or required technology for this project?
+Client: Three months, three developers, and it has to run on the university's own server.
+Analyst: Where will the app get its information about rooms, availability, and bookings — from existing university systems, staff, or somewhere else?
+Client: I haven't decided yet whether the room list comes from the library's existing spreadsheet or gets typed in again.
+Analyst: Where should the room list and booking data come from — the library's existing spreadsheet, manual entry, or another source?
+Client: I haven't decided yet whether the room list comes from the library's existing spreadsheet or gets typed in again.
+Analyst: What devices should students use to book rooms — phones, computers, or both?
+Client: A website, plus a touch-screen kiosk at the library entrance.
+Analyst: How should students sign in to the app, and what account types or permissions should exist?
+Client: Students use their university login.
+Analyst: What should happen with that university login — should it just identify them, or also control what they can see and do?
+Client: Just identify them for now.

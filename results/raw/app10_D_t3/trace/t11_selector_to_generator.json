@@ -1,0 +1,17 @@
+{
+  "slot": "integration_needs",
+  "status": "UNCLEAR",
+  "known": "We haven’t decided whether the app should send email reminders about return dates.",
+  "asks_so_far": {
+    "target_persona": 2,
+    "core_functionality": 2,
+    "primary_constraints": 1,
+    "data_sources": 1,
+    "platform": 1,
+    "security_rules": 2,
+    "integration_needs": 2,
+    "theming_preferences": 0,
+    "secondary_edge_cases": 0,
+    "future_features": 0
+  }
+}

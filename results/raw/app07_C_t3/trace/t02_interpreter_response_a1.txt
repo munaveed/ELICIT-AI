@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "core_functionality": {
+      "status": "DEFINED",
+      "value": "plain text notes with tags and search, sync within a minute when online"
+    }
+  }
+}

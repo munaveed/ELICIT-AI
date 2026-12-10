@@ -1,0 +1,1 @@
+Where will the app get the information it needs, like who lives in which flat or what tools exist?

@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "data_sources": {
+      "status": "DEFINED",
+      "value": "Everything is typed in by the user after each session"
+    }
+  }
+}

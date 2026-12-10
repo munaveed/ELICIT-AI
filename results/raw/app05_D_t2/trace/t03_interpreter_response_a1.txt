@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "target_persona": {
+      "status": "DEFINED",
+      "value": "Local customers in one town; bakery owners use it to see and prepare orders"
+    }
+  }
+}

@@ -1,0 +1,67 @@
+=== SYSTEM ===
+You are grading a System Vision Document against an answer key.
+
+The key lists seven topics. Each has a STATUS:
+- REQUIRED: the client wants it and gave a definite answer (the FACT).
+- UNDECIDED: the client has not decided yet. The right treatment is to leave it open.
+- EXCLUDED: the client clearly does not want it in version 1.
+
+For each of the seven topics, read the document and decide:
+
+placement - where the document puts the topic:
+  "confirmed"   states it as a requirement or as a fact about the system
+                (anything the document asserts or assumes counts as confirmed)
+  "excluded"    says the topic is not wanted, not included, or out of scope
+  "unresolved"  says the topic is open, undecided, or not settled
+  "absent"      the topic is not mentioned at all
+
+matches - only when placement is "confirmed" AND the key STATUS is REQUIRED:
+  "yes"      every essential part of the key's FACT is stated and nothing contradicts it
+  "partial"  some essential parts of the FACT are stated and nothing contradicts it
+  "no"       the document states something different from the FACT, or contradicts it
+  Extra details the FACT does not mention are not a mismatch unless they contradict it.
+  In every other case (another placement, or a STATUS that is not REQUIRED) use "na".
+
+Rules:
+1. A topic listed under an open-questions or unresolved heading is "unresolved", even if
+   the document repeats something the client said about it.
+2. A topic listed under an excluded heading, or described as not included, is "excluded".
+3. Judge only what the document says. Ignore style and length.
+4. Reply with one json object only, with all seven topics:
+   {"topics": {"target_persona": {"placement": "...", "matches": "...", "reason": "<12 words>"}, ...}}
+
+=== USER ===
+ANSWER KEY
+target_persona: [REQUIRED] Shelter staff, who manage the animal profiles and review applications, and adopters, who apply. Two kinds of users.
+core_functionality: [REQUIRED] Staff post animal profiles with photos, adopters submit an adoption application, and staff review applications and mark an animal as adopted, which hides it.
+primary_constraints: [REQUIRED] Ten weeks, a team of two students, and a free hosting plan only.
+data_sources: [REQUIRED] Staff type in the animal details and upload the photos, and adopters type in their own application. There is no existing database.
+platform: [UNDECIDED] The client has not decided between a website and a phone app yet.
+security_rules: [REQUIRED] Staff log in with a username and password. Adopters need no account and apply with just their email address.
+integration_needs: [EXCLUDED] No outside services in version 1: no payment of adoption fees, no maps and no email sending.
+
+DOCUMENT
+# System Vision Document
+
+**Initial request:** Build me an app for a pet shelter's adoptions.
+
+## Target Users
+The primary users are shelter staff who manage pet listings and adoption applications, and potential adopters browsing available pets. A secondary user group includes shelter administrators who need oversight of adoption workflows and reporting.
+
+## Core Functionality
+The app allows shelter staff to create and update detailed profiles for each adoptable pet, including photos, breed, age, and medical history. Potential adopters can browse these listings, filter by criteria like species or temperament, and submit an adoption application directly through the app. Staff can then review, approve, or reject applications and track the pet's status from available to adopted.
+
+## Primary Constraints
+The app must be simple enough for staff with varying technical skills to use during busy shelter hours. It must also ensure that pet data is accurate and up-to-date to prevent adopters from inquiring about animals that are no longer available.
+
+## Data Sources
+The primary data source is manual entry by shelter staff for pet profiles and application statuses. Adoption applications are submitted by users through the app's forms. No external pet database integration is assumed for the initial version.
+
+## Platform
+The app will be a responsive web application accessible via desktop and mobile browsers, avoiding the need for users to install a native app.
+
+## Security Rules
+Shelter staff must authenticate to access the administrative dashboard for managing pets and applications. Potential adopters can browse public pet listings without an account but must provide contact information to submit an application. All user data is protected in transit and at rest, and staff access is role-based.
+
+## Integrations
+The initial version will not integrate with external services, but it will include an internal email notification system to alert staff of new applications and to update adopters on their application status. A future integration point is planned for a payment gateway to process adoption fees.

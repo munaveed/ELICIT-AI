@@ -1,0 +1,39 @@
+{
+  "topics": {
+    "target_persona": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "States students who commute and share rides at one university."
+    },
+    "core_functionality": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Mentions posting, searching, requests, but omits driver accept/decline and seat count."
+    },
+    "primary_constraints": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "Says free and one university, but omits 11 weeks and 3 developers."
+    },
+    "data_sources": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "Says user-generated ride data, but adds university email verification not in key."
+    },
+    "platform": {
+      "placement": "confirmed",
+      "matches": "na",
+      "reason": "Key is undecided; document chooses mobile app and web."
+    },
+    "security_rules": {
+      "placement": "confirmed",
+      "matches": "na",
+      "reason": "Key excludes accounts; document requires authentication and verification."
+    },
+    "integration_needs": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "Omits map display and route opening; adds SSO and push notifications."
+    }
+  }
+}

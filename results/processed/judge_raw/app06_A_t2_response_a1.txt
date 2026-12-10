@@ -1,0 +1,39 @@
+{
+  "topics": {
+    "target_persona": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Mentions customers and staff, but not three stylists or two user kinds."
+    },
+    "core_functionality": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Covers booking and stylist selection, but not per-stylist schedules or 24-hour cancellation."
+    },
+    "primary_constraints": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "States different constraints: double-booking prevention and simplicity, not ten weeks/two developers/no fees."
+    },
+    "data_sources": {
+      "placement": "confirmed",
+      "matches": "na",
+      "reason": "Key is undecided; document asserts central database with service menus."
+    },
+    "platform": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "Says responsive web app, not website plus iPad app."
+    },
+    "security_rules": {
+      "placement": "confirmed",
+      "matches": "na",
+      "reason": "Key is excluded; document requires authentication and HTTPS."
+    },
+    "integration_needs": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "Mentions email/SMS and payment, not Google Calendar sync."
+    }
+  }
+}

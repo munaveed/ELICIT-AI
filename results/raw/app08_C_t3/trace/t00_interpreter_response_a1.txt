@@ -1,0 +1,12 @@
+{
+  "updates": {
+    "target_persona": {
+      "status": "DEFINED",
+      "value": "university students"
+    },
+    "core_functionality": {
+      "status": "UNCLEAR",
+      "value": "carpool app"
+    }
+  }
+}

@@ -1,0 +1,1 @@
+Where should the app run—on a website, on phones, or as a desktop program?

@@ -1,0 +1,51 @@
+{
+  "attempts": 1,
+  "updates": {
+    "platform": {
+      "status": "DEFINED",
+      "value": "Android phone app only, no iPhone version"
+    }
+  },
+  "matrix_after": {
+    "target_persona": {
+      "status": "DEFINED",
+      "value": "Just me"
+    },
+    "core_functionality": {
+      "status": "DEFINED",
+      "value": "Log exercises, sets, reps and weight per session, plus a chart of heaviest weight per exercise over time"
+    },
+    "primary_constraints": {
+      "status": "DEFINED",
+      "value": "Six weeks, one developer, must work offline"
+    },
+    "data_sources": {
+      "status": "DEFINED",
+      "value": "Everything is typed in by the user after each session"
+    },
+    "platform": {
+      "status": "DEFINED",
+      "value": "Android phone app only, no iPhone version"
+    },
+    "security_rules": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "integration_needs": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "theming_preferences": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "secondary_edge_cases": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "future_features": {
+      "status": "MISSING",
+      "value": ""
+    }
+  }
+}

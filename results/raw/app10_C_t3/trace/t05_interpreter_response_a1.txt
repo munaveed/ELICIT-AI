@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "primary_constraints": {
+      "status": "DEFINED",
+      "value": "Seven weeks, one developer, data on small computer in basement, no cloud"
+    }
+  }
+}

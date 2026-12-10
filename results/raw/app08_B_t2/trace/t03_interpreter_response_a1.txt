@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "primary_constraints": {
+      "status": "DEFINED",
+      "value": "Eleven weeks, three developers, no budget for paid services"
+    }
+  }
+}

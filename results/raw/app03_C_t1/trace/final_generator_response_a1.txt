@@ -1,0 +1,14 @@
+## Target Users
+Students and library staff use the system.
+
+## Core Functionality
+Students book rooms. Library staff cancel bookings and block rooms.
+
+## Primary Constraints
+The system must be delivered in three months by three developers. It must run on the university's own server.
+
+## Platform
+The system runs as a website and on a touch-screen kiosk at the library entrance.
+
+## Security Rules
+Library staff use a separate password.

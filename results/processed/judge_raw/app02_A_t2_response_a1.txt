@@ -1,0 +1,39 @@
+{
+  "topics": {
+    "target_persona": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Single user but not specified as owner who lifts weights."
+    },
+    "core_functionality": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Logs exercises, sets, reps, weight; chart of heaviest weight missing."
+    },
+    "primary_constraints": {
+      "placement": "confirmed",
+      "matches": "partial",
+      "reason": "Offline works, but six weeks and one developer not mentioned."
+    },
+    "data_sources": {
+      "placement": "confirmed",
+      "matches": "yes",
+      "reason": "All data manually entered by user after session."
+    },
+    "platform": {
+      "placement": "confirmed",
+      "matches": "no",
+      "reason": "Says mobile web app, not Android phone app only."
+    },
+    "security_rules": {
+      "placement": "confirmed",
+      "matches": "na",
+      "reason": "Key says excluded, document requires account login."
+    },
+    "integration_needs": {
+      "placement": "excluded",
+      "matches": "na",
+      "reason": "Says no external integrations, but key is undecided."
+    }
+  }
+}

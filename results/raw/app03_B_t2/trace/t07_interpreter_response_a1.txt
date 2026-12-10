@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "integration_needs": {
+      "status": "EXCLUDED",
+      "value": "No calendar sync, no payments and no maps in version 1"
+    }
+  }
+}

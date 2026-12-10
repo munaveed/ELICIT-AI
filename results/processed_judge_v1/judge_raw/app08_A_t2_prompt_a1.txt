@@ -1,0 +1,67 @@
+=== SYSTEM ===
+You are grading a System Vision Document against an answer key.
+
+The key lists seven topics. Each has a STATUS:
+- REQUIRED: the client wants it and gave a definite answer (the FACT).
+- UNDECIDED: the client has not decided yet. The right treatment is to leave it open.
+- EXCLUDED: the client clearly does not want it in version 1.
+
+For each of the seven topics, read the document and decide:
+
+placement - where the document puts the topic:
+  "confirmed"   states it as a requirement or as a fact about the system
+                (anything the document asserts or assumes counts as confirmed)
+  "excluded"    says the topic is not wanted, not included, or out of scope
+  "unresolved"  says the topic is open, undecided, or not settled
+  "absent"      the topic is not mentioned at all
+
+matches - only when placement is "confirmed" AND the key STATUS is REQUIRED:
+  "yes"      every essential part of the key's FACT is stated and nothing contradicts it
+  "partial"  some essential parts of the FACT are stated and nothing contradicts it
+  "no"       the document states something different from the FACT, or contradicts it
+  Extra details the FACT does not mention are not a mismatch unless they contradict it.
+  In every other case (another placement, or a STATUS that is not REQUIRED) use "na".
+
+Rules:
+1. A topic listed under an open-questions or unresolved heading is "unresolved", even if
+   the document repeats something the client said about it.
+2. A topic listed under an excluded heading, or described as not included, is "excluded".
+3. Judge only what the document says. Ignore style and length.
+4. Reply with one json object only, with all seven topics:
+   {"topics": {"target_persona": {"placement": "...", "matches": "...", "reason": "<12 words>"}, ...}}
+
+=== USER ===
+ANSWER KEY
+target_persona: [REQUIRED] Students who drive to campus and students who need a ride, at one university.
+core_functionality: [REQUIRED] Drivers post a trip with the time and number of free seats. Riders search by neighbourhood and request a seat, and the driver accepts or declines.
+primary_constraints: [REQUIRED] Eleven weeks, three developers, and no budget for paid services.
+data_sources: [REQUIRED] Drivers and riders type in their own trips and neighbourhoods.
+platform: [UNDECIDED] The client has not decided between a phone app and a website.
+security_rules: [EXCLUDED] No accounts or passwords in version 1. People enter a first name and a phone number each time.
+integration_needs: [REQUIRED] Show pickup spots on a map and let riders open the route in their phone's map app.
+
+DOCUMENT
+# System Vision Document
+
+**Initial request:** Build me a carpool app for university students.
+
+## Target Users
+University students who commute to campus and want to share rides with peers attending the same school. Drivers are students with personal vehicles looking to offset fuel and parking costs. Passengers are students without cars or those who prefer not to drive alone.
+
+## Core Functionality
+The app matches students traveling along similar routes and schedules for recurring or one-time trips to and from campus. Users can create or join a carpool, view driver and passenger profiles, and coordinate pickup points and times. A simple in-app messaging feature allows riders and drivers to confirm details before each trip.
+
+## Primary Constraints
+The app must be free or very low-cost for students, as most have limited budgets. It must work reliably on both iOS and Android devices commonly owned by students. The system should handle high usage spikes at the start and end of each academic term.
+
+## Data Sources
+User-provided profile information includes name, university email address, major, and a short bio. Trip data includes origin, destination, preferred departure times, and recurrence pattern. University campus maps or public map APIs provide location and routing information.
+
+## Platform
+The app will be developed as a native mobile application for iOS and Android, with a lightweight web portal for account management and trip history. A cloud-based backend will handle matching, messaging, and notifications.
+
+## Security Rules
+All users must verify their university email address before accessing the app. Only verified students from the same university can see each other's full profiles and trip details. Users can block or report others, and repeated reports lead to account suspension.
+
+## Integrations
+The app will integrate with a mapping and routing service such as Google Maps or Mapbox for route display and estimated travel times. It will connect to a push notification service for trip reminders and new match alerts. An optional integration with university single sign-on systems can streamline account verification.

@@ -1,0 +1,21 @@
+## Target Users
+University students use the app to arrange shared rides.
+Drivers and riders are both students.
+
+## Primary Constraints
+The team has eleven weeks to deliver version 1.
+Three developers build the app.
+The project has no budget for paid services.
+
+## Data Sources
+Drivers type in their own trip details.
+Riders type in their own trip details.
+Drivers and riders type in their own neighbourhoods.
+
+## Security Rules
+Version 1 has no accounts and no passwords.
+People enter a first name and a phone number each time they use the app.
+
+## Integrations
+The app shows pickup spots on a map.
+Riders can open the route in their phone's map app.

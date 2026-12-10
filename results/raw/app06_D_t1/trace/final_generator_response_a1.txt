@@ -1,0 +1,11 @@
+## Target Users
+The salon's customers book appointments through the website.
+
+## Primary Constraints
+The project must be completed within ten weeks by two developers.
+
+## Platform
+Customers use a website to book appointments.
+
+## Integrations
+Each stylist's schedule syncs to their own Google Calendar.

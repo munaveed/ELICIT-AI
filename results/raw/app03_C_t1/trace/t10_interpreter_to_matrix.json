@@ -1,0 +1,51 @@
+{
+  "attempts": 1,
+  "updates": {
+    "integration_needs": {
+      "status": "EXCLUDED",
+      "value": "No calendar sync, no payments and no maps in version 1"
+    }
+  },
+  "matrix_after": {
+    "target_persona": {
+      "status": "DEFINED",
+      "value": "Students and library staff"
+    },
+    "core_functionality": {
+      "status": "DEFINED",
+      "value": "Students book rooms; library staff cancel bookings and block rooms"
+    },
+    "primary_constraints": {
+      "status": "DEFINED",
+      "value": "Three months, three developers, must run on university's own server"
+    },
+    "data_sources": {
+      "status": "UNCLEAR",
+      "value": "Undecided between library's existing spreadsheet or manual entry for room list"
+    },
+    "platform": {
+      "status": "DEFINED",
+      "value": "Website and touch-screen kiosk at library entrance"
+    },
+    "security_rules": {
+      "status": "DEFINED",
+      "value": "Staff use a separate password"
+    },
+    "integration_needs": {
+      "status": "EXCLUDED",
+      "value": "No calendar sync, no payments and no maps in version 1"
+    },
+    "theming_preferences": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "secondary_edge_cases": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "future_features": {
+      "status": "MISSING",
+      "value": ""
+    }
+  }
+}

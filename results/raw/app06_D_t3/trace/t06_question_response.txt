@@ -1,0 +1,1 @@
+Where will the app get the list of services, stylists, and their schedules?

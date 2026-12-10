@@ -1,0 +1,27 @@
+FACT SHEET for the simulated client: Workout tracker
+(generated from the answer key in apps.json by make_fact_sheets.py - do not edit by hand)
+REQUIRED topics have a definite answer, some with a vague first answer and a detail that is
+only given if the analyst asks a follow-up. UNDECIDED and NOT WANTED topics are as stated.
+
+Topic: who will use it (REQUIRED)
+First answer: Just me.
+Details: I lift weights and I am the only user.
+
+Topic: what version 1 must do (REQUIRED)
+First answer: Log my workouts.
+Details: Exercises, sets, reps and weight for each session, plus a chart of the heaviest weight per exercise over time.
+
+Topic: limits (REQUIRED)
+First answer: Six weeks, one developer, and the app must work without an internet connection.
+
+Topic: where the data comes from (REQUIRED)
+First answer: Everything is typed in by the user after each session.
+
+Topic: platform (REQUIRED)
+First answer: An Android phone app only, with no iPhone version.
+
+Topic: login and accounts (NOT WANTED)
+Answer: No accounts or login in version 1. All the data stays on the phone.
+
+Topic: outside services such as payments, maps or email (UNDECIDED)
+Answer: The client has not decided whether to connect to a smartwatch or a fitness service.

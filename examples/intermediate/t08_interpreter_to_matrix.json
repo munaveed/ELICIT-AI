@@ -1,0 +1,51 @@
+{
+  "attempts": 1,
+  "updates": {
+    "security_rules": {
+      "status": "UNCLEAR",
+      "value": "I need login."
+    }
+  },
+  "matrix_after": {
+    "target_persona": {
+      "status": "DEFINED",
+      "value": "Customers, restaurants, delivery drivers"
+    },
+    "core_functionality": {
+      "status": "DEFINED",
+      "value": "Customers browse restaurants, order food, track order live on map. Restaurants manage menu and orders. Drivers get assignments from admin who assigns by hand."
+    },
+    "primary_constraints": {
+      "status": "DEFINED",
+      "value": "Three months, two developers, no paid services"
+    },
+    "data_sources": {
+      "status": "UNCLEAR",
+      "value": "Restaurants type in their own menus and prices by hand. Customer details and orders not covered."
+    },
+    "platform": {
+      "status": "DEFINED",
+      "value": "Mobile app for both iPhone and Android"
+    },
+    "security_rules": {
+      "status": "UNCLEAR",
+      "value": "I need login."
+    },
+    "integration_needs": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "theming_preferences": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "secondary_edge_cases": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "future_features": {
+      "status": "MISSING",
+      "value": ""
+    }
+  }
+}

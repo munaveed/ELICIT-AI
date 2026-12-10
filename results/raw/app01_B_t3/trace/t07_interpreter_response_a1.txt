@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "integration_needs": {
+      "status": "EXCLUDED",
+      "value": "No outside services in version 1: no payment of adoption fees, no maps and no email sending."
+    }
+  }
+}

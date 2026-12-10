@@ -1,0 +1,1 @@
+What outside services, if any, does the app need to connect to—like payments, maps, email, or calendars?

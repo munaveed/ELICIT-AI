@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "data_sources": {
+      "status": "DEFINED",
+      "value": "Owners manually enter products, prices, and daily quantities; no inventory system"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+## Target Users
+The app is for a single user.
+
+## Core Functionality
+The app handles plain text notes.
+
+## Primary Constraints
+The app must be built within twelve weeks by one developer.
+The app must not incur monthly fees.
+The developer's own home server may be used.
+
+## Data Sources
+All notes are typed by the user.
+The app imports a folder of existing text files once.
+
+## Platform
+The app runs as a Windows desktop app and an Android app.

@@ -1,0 +1,51 @@
+{
+  "attempts": 1,
+  "updates": {
+    "security_rules": {
+      "status": "EXCLUDED",
+      "value": "No logins or passwords in version 1."
+    }
+  },
+  "matrix_after": {
+    "target_persona": {
+      "status": "DEFINED",
+      "value": "Residents of one apartment building with about 40 flats. Everyone can lend and borrow."
+    },
+    "core_functionality": {
+      "status": "UNCLEAR",
+      "value": "Neighbours lend tools to each other."
+    },
+    "primary_constraints": {
+      "status": "DEFINED",
+      "value": "Seven weeks, one developer, data on a small computer in the building's basement, no cloud"
+    },
+    "data_sources": {
+      "status": "DEFINED",
+      "value": "Residents type in their own tools. Nothing is imported."
+    },
+    "platform": {
+      "status": "DEFINED",
+      "value": "A website that only works on the building's Wi-Fi network."
+    },
+    "security_rules": {
+      "status": "EXCLUDED",
+      "value": "No logins or passwords in version 1."
+    },
+    "integration_needs": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "theming_preferences": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "secondary_edge_cases": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "future_features": {
+      "status": "MISSING",
+      "value": ""
+    }
+  }
+}

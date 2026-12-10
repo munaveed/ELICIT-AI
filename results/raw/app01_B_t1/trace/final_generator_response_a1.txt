@@ -1,0 +1,5 @@
+## Primary Constraints
+The project must be completed within ten weeks by a team of two students. The application must run on a free hosting plan only.
+
+## Data Sources
+Staff enter animal details and upload photos directly into the application. Adopters enter their own application information. No existing database is available.

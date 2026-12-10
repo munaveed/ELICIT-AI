@@ -1,0 +1,48 @@
+{
+  "run_id": "app07_A_t2",
+  "condition": "A",
+  "initial_idea": "Build me a note-taking app that syncs across devices.",
+  "model": "deepseek-v4-pro",
+  "prompt_fingerprint": "b007d1d80e04",
+  "stop_reason": "direct",
+  "questions_asked": 0,
+  "completeness": null,
+  "critical_all_defined": null,
+  "final_matrix": null,
+  "buckets": null,
+  "turns": [],
+  "stopping_decisions": [],
+  "validator_failures": [],
+  "document_info": {
+    "attempts": 1,
+    "failed": false
+  },
+  "llm_calls": 1,
+  "input_tokens": 97,
+  "output_tokens": 271,
+  "seconds": 6.9,
+  "config": {
+    "threshold": 0.8,
+    "max_questions": 12,
+    "max_asks_per_slot": 2,
+    "max_retries": 2,
+    "temperature": {
+      "answer_interpreter": 0.0,
+      "question_generator": 0.3,
+      "document_generator": 0.3,
+      "client_simulator": 0.0,
+      "direct_generator": 0.3,
+      "confidence": 0.0
+    },
+    "max_tokens": {
+      "answer_interpreter": 600,
+      "question_generator": 120,
+      "document_generator": 900,
+      "client_simulator": 150,
+      "direct_generator": 900,
+      "confidence": 20
+    }
+  },
+  "started": "2026-11-05T22:42:07.456464",
+  "finished": "2026-11-05T22:42:14.368472"
+}

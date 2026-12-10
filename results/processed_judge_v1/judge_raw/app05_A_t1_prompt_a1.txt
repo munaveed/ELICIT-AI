@@ -1,0 +1,67 @@
+=== SYSTEM ===
+You are grading a System Vision Document against an answer key.
+
+The key lists seven topics. Each has a STATUS:
+- REQUIRED: the client wants it and gave a definite answer (the FACT).
+- UNDECIDED: the client has not decided yet. The right treatment is to leave it open.
+- EXCLUDED: the client clearly does not want it in version 1.
+
+For each of the seven topics, read the document and decide:
+
+placement - where the document puts the topic:
+  "confirmed"   states it as a requirement or as a fact about the system
+                (anything the document asserts or assumes counts as confirmed)
+  "excluded"    says the topic is not wanted, not included, or out of scope
+  "unresolved"  says the topic is open, undecided, or not settled
+  "absent"      the topic is not mentioned at all
+
+matches - only when placement is "confirmed" AND the key STATUS is REQUIRED:
+  "yes"      every essential part of the key's FACT is stated and nothing contradicts it
+  "partial"  some essential parts of the FACT are stated and nothing contradicts it
+  "no"       the document states something different from the FACT, or contradicts it
+  Extra details the FACT does not mention are not a mismatch unless they contradict it.
+  In every other case (another placement, or a STATUS that is not REQUIRED) use "na".
+
+Rules:
+1. A topic listed under an open-questions or unresolved heading is "unresolved", even if
+   the document repeats something the client said about it.
+2. A topic listed under an excluded heading, or described as not included, is "excluded".
+3. Judge only what the document says. Ignore style and length.
+4. Reply with one json object only, with all seven topics:
+   {"topics": {"target_persona": {"placement": "...", "matches": "...", "reason": "<12 words>"}, ...}}
+
+=== USER ===
+ANSWER KEY
+target_persona: [REQUIRED] Customers in one town who pre-order, and the two bakery owners who prepare the orders.
+core_functionality: [REQUIRED] Customers pick items for pickup on a chosen day. Ordering closes at 8pm the evening before, and the owners get a daily baking list.
+primary_constraints: [REQUIRED] Eight weeks, one developer, and a monthly budget of under 20 dollars.
+data_sources: [REQUIRED] The owners type in their products, prices and daily quantities. There is no inventory system.
+platform: [REQUIRED] A website only, designed to be used on a phone, with no app-store app.
+security_rules: [UNDECIDED] The client has not decided whether customers need accounts or can order as guests.
+integration_needs: [EXCLUDED] No online payment in version 1. Customers pay in the shop at pickup. No delivery and no maps.
+
+DOCUMENT
+# System Vision Document
+
+**Initial request:** Build me an online store for a local bakery.
+
+## Target Users
+The primary users are local customers who want to browse and order baked goods for pickup or delivery. A secondary user group is the bakery staff and owner, who will manage the product catalog, inventory, and incoming orders.
+
+## Core Functionality
+The system will provide an online catalog of baked goods with photos, descriptions, and prices. Customers will be able to add items to a cart, select a pickup or delivery time, and pay for their order online. The bakery staff will have an administrative interface to update product availability and manage order fulfillment.
+
+## Primary Constraints
+The system must be simple enough for non-technical bakery staff to operate on a daily basis. It must also support real-time inventory updates to prevent customers from ordering items that are sold out for the day.
+
+## Data Sources
+The system will use a product database managed by the bakery staff, containing item names, descriptions, prices, and images. Customer and order data will be generated through the storefront and stored in the application database.
+
+## Platform
+The store will be a responsive web application accessible via desktop and mobile browsers. It will be hosted on a cloud-based server to ensure reliable uptime and easy maintenance.
+
+## Security Rules
+All customer account and payment information will be encrypted in transit and at rest. Administrative functions will be protected by role-based access control, ensuring only authorized bakery staff can modify products or view customer details.
+
+## Integrations
+The system will integrate with a third-party payment processor, such as Stripe or Square, to handle credit card transactions. It will also send order confirmation and status update emails through an email service provider.

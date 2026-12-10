@@ -1,0 +1,51 @@
+{
+  "attempts": 1,
+  "updates": {
+    "integration_needs": {
+      "status": "EXCLUDED",
+      "value": "No outside services in version 1—no online payment, no delivery, no maps."
+    }
+  },
+  "matrix_after": {
+    "target_persona": {
+      "status": "DEFINED",
+      "value": "Customers of the bakery"
+    },
+    "core_functionality": {
+      "status": "DEFINED",
+      "value": "Customers can pick what they want and choose a day to pick it up."
+    },
+    "primary_constraints": {
+      "status": "DEFINED",
+      "value": "Eight weeks, one developer, monthly budget under 20 dollars"
+    },
+    "data_sources": {
+      "status": "DEFINED",
+      "value": "Owners type in products, prices and daily quantities. No inventory system."
+    },
+    "platform": {
+      "status": "DEFINED",
+      "value": "Website only, designed for phone use, no app-store app"
+    },
+    "security_rules": {
+      "status": "UNCLEAR",
+      "value": "We haven’t decided yet whether customers need accounts or can just order as guests."
+    },
+    "integration_needs": {
+      "status": "EXCLUDED",
+      "value": "No outside services in version 1—no online payment, no delivery, no maps."
+    },
+    "theming_preferences": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "secondary_edge_cases": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "future_features": {
+      "status": "MISSING",
+      "value": ""
+    }
+  }
+}

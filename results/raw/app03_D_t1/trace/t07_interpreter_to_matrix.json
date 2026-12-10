@@ -1,0 +1,51 @@
+{
+  "attempts": 1,
+  "updates": {
+    "platform": {
+      "status": "DEFINED",
+      "value": "Website plus touch-screen kiosk at library entrance"
+    }
+  },
+  "matrix_after": {
+    "target_persona": {
+      "status": "DEFINED",
+      "value": "Students"
+    },
+    "core_functionality": {
+      "status": "UNCLEAR",
+      "value": "Students book rooms."
+    },
+    "primary_constraints": {
+      "status": "DEFINED",
+      "value": "Three months, three developers, must run on university's own server"
+    },
+    "data_sources": {
+      "status": "UNCLEAR",
+      "value": "Undecided between library's existing spreadsheet or typed in again"
+    },
+    "platform": {
+      "status": "DEFINED",
+      "value": "Website plus touch-screen kiosk at library entrance"
+    },
+    "security_rules": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "integration_needs": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "theming_preferences": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "secondary_edge_cases": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "future_features": {
+      "status": "MISSING",
+      "value": ""
+    }
+  }
+}

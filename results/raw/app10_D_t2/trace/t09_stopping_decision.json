@@ -1,0 +1,8 @@
+{
+  "stop": false,
+  "reason": "",
+  "questions_asked": 9,
+  "critical_all_defined": false,
+  "completeness": 0.714,
+  "threshold": 0.8
+}

@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "data_sources": {
+      "status": "DEFINED",
+      "value": "Drivers and riders will type in their own trips and neighbourhoods."
+    }
+  }
+}

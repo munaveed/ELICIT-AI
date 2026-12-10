@@ -1,0 +1,51 @@
+{
+  "attempts": 1,
+  "updates": {
+    "primary_constraints": {
+      "status": "DEFINED",
+      "value": "Six weeks, one developer, must work offline"
+    }
+  },
+  "matrix_after": {
+    "target_persona": {
+      "status": "DEFINED",
+      "value": "Just me"
+    },
+    "core_functionality": {
+      "status": "DEFINED",
+      "value": "Log exercises, sets, reps and weight per session, plus a chart of heaviest weight per exercise over time"
+    },
+    "primary_constraints": {
+      "status": "DEFINED",
+      "value": "Six weeks, one developer, must work offline"
+    },
+    "data_sources": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "platform": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "security_rules": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "integration_needs": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "theming_preferences": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "secondary_edge_cases": {
+      "status": "MISSING",
+      "value": ""
+    },
+    "future_features": {
+      "status": "MISSING",
+      "value": ""
+    }
+  }
+}

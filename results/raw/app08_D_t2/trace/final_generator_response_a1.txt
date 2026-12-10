@@ -1,0 +1,14 @@
+## Target Users
+University students use the app to share rides.
+
+## Core Functionality
+Drivers post trips with a time and number of free seats. Riders search trips by neighbourhood and request a seat. Drivers accept or decline seat requests.
+
+## Primary Constraints
+The project has eleven weeks. Three developers build the app. The project has no budget for paid services.
+
+## Data Sources
+Drivers type in their own trips. Riders type in their own neighbourhoods.
+
+## Integrations
+The app shows pickup spots on a map. Riders open the route in their phone's map app.

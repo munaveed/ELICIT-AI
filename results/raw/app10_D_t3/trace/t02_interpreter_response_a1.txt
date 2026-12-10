@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "core_functionality": {
+      "status": "DEFINED",
+      "value": "List a tool with a photo, request a date range, owner approves, show who has it and return date."
+    }
+  }
+}

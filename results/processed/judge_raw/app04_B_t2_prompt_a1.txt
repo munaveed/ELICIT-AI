@@ -1,0 +1,82 @@
+=== SYSTEM ===
+You are grading a System Vision Document against an answer key.
+
+The key lists seven topics. Each has a STATUS:
+- REQUIRED: the client wants it and gave a definite answer (the FACT).
+- UNDECIDED: the client has not decided yet. The right treatment is to leave it open.
+- EXCLUDED: the client clearly does not want it in version 1.
+
+For each of the seven topics, read the document and decide:
+
+placement - where the document puts the topic:
+  "confirmed"   states it as a requirement or as a fact about the system
+                (anything the document asserts or assumes counts as confirmed)
+  "excluded"    says the topic is not wanted, not included, or out of scope
+  "unresolved"  says the topic is open, undecided, or not settled
+  "absent"      the topic is not mentioned at all
+
+matches - only when placement is "confirmed" AND the key STATUS is REQUIRED:
+  "yes"      every essential part of the key's FACT is stated and nothing contradicts it
+  "partial"  some essential parts of the FACT are stated and nothing contradicts it
+  "no"       the document states something different from the FACT, or contradicts it
+  Extra details the FACT does not mention are not a mismatch unless they contradict it.
+  In every other case (another placement, or a STATUS that is not REQUIRED) use "na".
+
+Rules:
+1. A topic listed under an open-questions or unresolved heading is "unresolved", even if
+   the document repeats something the client said about it.
+2. A topic listed under an excluded heading, or described as not included, is "excluded".
+3. Judge only what the document says. Ignore style and length.
+4. If the document says the system will NOT have or include something (for example no
+   accounts, no logins, no payments), the placement is "excluded", even if it also says
+   what happens instead. Use "confirmed" only for something the system will have or do.
+5. A statement that is correct but more general or less detailed than the FACT (for
+   example "home cooks" where the FACT names one specific club) is "partial", not "no".
+   Use "no" only when the document says something that conflicts with the FACT.
+6. Reply with one json object only, with all seven topics:
+   {"topics": {"target_persona": {"placement": "...", "matches": "...", "reason": "<12 words>"}, ...}}
+
+=== USER ===
+ANSWER KEY
+target_persona: [REQUIRED] A team of six people at a landscaping company, one of whom is the manager who assigns the tasks.
+core_functionality: [REQUIRED] The manager creates tasks and assigns each to a person with a due date. Workers mark their tasks done and can attach a photo of the finished job.
+primary_constraints: [REQUIRED] Two months, one developer, and it must work offline because the workers have bad internet.
+data_sources: [REQUIRED] All tasks are typed in by the manager and the workers. Nothing is imported.
+platform: [UNDECIDED] The client has not decided between an iPhone app, an Android app and a website.
+security_rules: [EXCLUDED] No logins or passwords in version 1. People just pick their name from a list.
+integration_needs: [REQUIRED] Send a text message (SMS) to a worker when a task is assigned to them.
+
+DOCUMENT
+# System Vision Document
+
+**Initial request:** Build me a task app for a small team.
+
+## Confirmed Requirements
+
+### Primary Constraints
+The system is built by one developer within two months.
+The system must work offline.
+
+### Data Sources
+All tasks are typed in by the manager and the workers.
+Nothing is imported.
+
+### Integrations
+The system sends a text message (SMS) to a worker when a task is assigned to them.
+
+## Explicitly Excluded
+
+_Topics the stakeholder clearly said are not wanted in this version._
+
+- **Security Rules**: No logins or passwords in version 1. People just pick their name from a list.
+
+## Unresolved Requirements
+
+_These topics were not settled. They are open questions, not exclusions._
+
+- **Target Users** (partly specified): small team
+- **Core Functionality** (partly specified): Create and assign tasks
+- **Platform** (partly specified): I haven't decided yet between an iPhone app, an Android app, or a website.
+- **Theming Preferences** (not discussed)
+- **Secondary Edge Cases** (not discussed)
+- **Future Features** (not discussed)

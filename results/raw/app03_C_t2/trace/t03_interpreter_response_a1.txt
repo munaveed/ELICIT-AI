@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "core_functionality": {
+      "status": "DEFINED",
+      "value": "Reserving a room in time slots of up to two hours"
+    }
+  }
+}

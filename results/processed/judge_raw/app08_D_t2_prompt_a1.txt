@@ -1,0 +1,84 @@
+=== SYSTEM ===
+You are grading a System Vision Document against an answer key.
+
+The key lists seven topics. Each has a STATUS:
+- REQUIRED: the client wants it and gave a definite answer (the FACT).
+- UNDECIDED: the client has not decided yet. The right treatment is to leave it open.
+- EXCLUDED: the client clearly does not want it in version 1.
+
+For each of the seven topics, read the document and decide:
+
+placement - where the document puts the topic:
+  "confirmed"   states it as a requirement or as a fact about the system
+                (anything the document asserts or assumes counts as confirmed)
+  "excluded"    says the topic is not wanted, not included, or out of scope
+  "unresolved"  says the topic is open, undecided, or not settled
+  "absent"      the topic is not mentioned at all
+
+matches - only when placement is "confirmed" AND the key STATUS is REQUIRED:
+  "yes"      every essential part of the key's FACT is stated and nothing contradicts it
+  "partial"  some essential parts of the FACT are stated and nothing contradicts it
+  "no"       the document states something different from the FACT, or contradicts it
+  Extra details the FACT does not mention are not a mismatch unless they contradict it.
+  In every other case (another placement, or a STATUS that is not REQUIRED) use "na".
+
+Rules:
+1. A topic listed under an open-questions or unresolved heading is "unresolved", even if
+   the document repeats something the client said about it.
+2. A topic listed under an excluded heading, or described as not included, is "excluded".
+3. Judge only what the document says. Ignore style and length.
+4. If the document says the system will NOT have or include something (for example no
+   accounts, no logins, no payments), the placement is "excluded", even if it also says
+   what happens instead. Use "confirmed" only for something the system will have or do.
+5. A statement that is correct but more general or less detailed than the FACT (for
+   example "home cooks" where the FACT names one specific club) is "partial", not "no".
+   Use "no" only when the document says something that conflicts with the FACT.
+6. Reply with one json object only, with all seven topics:
+   {"topics": {"target_persona": {"placement": "...", "matches": "...", "reason": "<12 words>"}, ...}}
+
+=== USER ===
+ANSWER KEY
+target_persona: [REQUIRED] Students who drive to campus and students who need a ride, at one university.
+core_functionality: [REQUIRED] Drivers post a trip with the time and number of free seats. Riders search by neighbourhood and request a seat, and the driver accepts or declines.
+primary_constraints: [REQUIRED] Eleven weeks, three developers, and no budget for paid services.
+data_sources: [REQUIRED] Drivers and riders type in their own trips and neighbourhoods.
+platform: [UNDECIDED] The client has not decided between a phone app and a website.
+security_rules: [EXCLUDED] No accounts or passwords in version 1. People enter a first name and a phone number each time.
+integration_needs: [REQUIRED] Show pickup spots on a map and let riders open the route in their phone's map app.
+
+DOCUMENT
+# System Vision Document
+
+**Initial request:** Build me a carpool app for university students.
+
+## Confirmed Requirements
+
+### Target Users
+University students use the app to share rides.
+
+### Core Functionality
+Drivers post trips with a time and number of free seats. Riders search trips by neighbourhood and request a seat. Drivers accept or decline seat requests.
+
+### Primary Constraints
+The project has eleven weeks. Three developers build the app. The project has no budget for paid services.
+
+### Data Sources
+Drivers type in their own trips. Riders type in their own neighbourhoods.
+
+### Integrations
+The app shows pickup spots on a map. Riders open the route in their phone's map app.
+
+## Explicitly Excluded
+
+_Topics the stakeholder clearly said are not wanted in this version._
+
+- **Security Rules**: No accounts or passwords in version 1—people just enter a first name and a phone number each time.
+
+## Unresolved Requirements
+
+_These topics were not settled. They are open questions, not exclusions._
+
+- **Platform** (partly specified): I haven't decided between a phone app and a website yet.
+- **Theming Preferences** (not discussed)
+- **Secondary Edge Cases** (not discussed)
+- **Future Features** (not discussed)

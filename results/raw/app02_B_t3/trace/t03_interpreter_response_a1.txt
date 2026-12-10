@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "primary_constraints": {
+      "status": "DEFINED",
+      "value": "Six weeks, one developer, must work offline"
+    }
+  }
+}

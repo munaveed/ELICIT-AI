@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "data_sources": {
+      "status": "DEFINED",
+      "value": "Residents type in their own tools. Nothing is imported."
+    }
+  }
+}

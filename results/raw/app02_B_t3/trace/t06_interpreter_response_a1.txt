@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "security_rules": {
+      "status": "EXCLUDED",
+      "value": "No accounts or login in version 1"
+    }
+  }
+}

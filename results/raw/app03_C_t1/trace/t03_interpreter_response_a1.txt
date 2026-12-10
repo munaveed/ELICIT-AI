@@ -1,0 +1,12 @@
+{
+  "updates": {
+    "target_persona": {
+      "status": "DEFINED",
+      "value": "Students and library staff"
+    },
+    "core_functionality": {
+      "status": "DEFINED",
+      "value": "Students book rooms; library staff cancel bookings and block rooms"
+    }
+  }
+}

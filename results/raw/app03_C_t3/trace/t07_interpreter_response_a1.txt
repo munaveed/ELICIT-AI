@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "platform": {
+      "status": "DEFINED",
+      "value": "A website, plus a touch-screen kiosk at the library entrance."
+    }
+  }
+}

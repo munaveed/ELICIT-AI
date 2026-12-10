@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "security_rules": {
+      "status": "DEFINED",
+      "value": "Members sign in with shared club password plus personal nickname; moderator has extra admin password."
+    }
+  }
+}

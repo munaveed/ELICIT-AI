@@ -1,0 +1,841 @@
+run_id,app_id,condition,trial,topic,key_status,placement,matches,reason
+app01_A_t1,app01,A,1,target_persona,REQUIRED,confirmed,no,"Adds volunteers as primary users, conflicting with key's two user types."
+app01_A_t1,app01,A,1,core_functionality,REQUIRED,confirmed,partial,"Covers posting, applying, reviewing, but omits hiding adopted animals."
+app01_A_t1,app01,A,1,primary_constraints,REQUIRED,confirmed,no,"States different constraints: simplicity, accessibility, low-cost, not key's."
+app01_A_t1,app01,A,1,data_sources,REQUIRED,confirmed,no,"Says existing paper records may be imported, contradicting no existing database."
+app01_A_t1,app01,A,1,platform,UNDECIDED,confirmed,na,Key is undecided; document asserts responsive web app.
+app01_A_t1,app01,A,1,security_rules,REQUIRED,confirmed,partial,Staff authentication matches; adopter account requirement conflicts with key.
+app01_A_t1,app01,A,1,integration_needs,EXCLUDED,confirmed,na,Key excludes integrations; document includes email and API.
+app01_A_t2,app01,A,2,target_persona,REQUIRED,confirmed,partial,"Mentions staff and adopters, but adds volunteers as secondary users."
+app01_A_t2,app01,A,2,core_functionality,REQUIRED,confirmed,partial,"Covers posting, applications, review, but adds fee payment and contract."
+app01_A_t2,app01,A,2,primary_constraints,REQUIRED,confirmed,no,"States different constraints: simplicity, browser access, status distinction."
+app01_A_t2,app01,A,2,data_sources,REQUIRED,confirmed,partial,"Manual entry and applications, but adds import of legacy data."
+app01_A_t2,app01,A,2,platform,UNDECIDED,confirmed,na,"Document chooses web app, but key status is undecided."
+app01_A_t2,app01,A,2,security_rules,REQUIRED,confirmed,no,"Requires verified profile for adopters, contradicting email-only application."
+app01_A_t2,app01,A,2,integration_needs,EXCLUDED,confirmed,na,"Document includes payments, email, API, but key status is excluded."
+app01_A_t3,app01,A,3,target_persona,REQUIRED,confirmed,yes,States staff and adopters as primary users.
+app01_A_t3,app01,A,3,core_functionality,REQUIRED,confirmed,yes,"Covers posting profiles, applications, review, and adopted status."
+app01_A_t3,app01,A,3,primary_constraints,REQUIRED,confirmed,no,"States different constraints: simplicity and data accuracy, not time/team/hosting."
+app01_A_t3,app01,A,3,data_sources,REQUIRED,confirmed,yes,"Manual entry by staff and adopters, no external database."
+app01_A_t3,app01,A,3,platform,UNDECIDED,confirmed,na,Key is undecided; document chooses responsive web app.
+app01_A_t3,app01,A,3,security_rules,REQUIRED,confirmed,partial,"Staff login and adopter contact info, but no explicit email-only."
+app01_A_t3,app01,A,3,integration_needs,EXCLUDED,excluded,na,"Says no external services, but includes internal email."
+app01_B_t1,app01,B,1,target_persona,REQUIRED,unresolved,na,"Listed under unresolved heading, only staff mentioned."
+app01_B_t1,app01,B,1,core_functionality,REQUIRED,unresolved,na,"Listed under unresolved heading, only applications mentioned."
+app01_B_t1,app01,B,1,primary_constraints,REQUIRED,confirmed,yes,"States ten weeks, two students, free hosting."
+app01_B_t1,app01,B,1,data_sources,REQUIRED,confirmed,yes,"Staff enter details/photos, adopters enter info, no existing DB."
+app01_B_t1,app01,B,1,platform,UNDECIDED,unresolved,na,"Listed under unresolved heading, undecided between website and app."
+app01_B_t1,app01,B,1,security_rules,REQUIRED,unresolved,na,"Listed under unresolved heading, only staff login mentioned."
+app01_B_t1,app01,B,1,integration_needs,EXCLUDED,excluded,na,"Listed under excluded heading, no outside services."
+app01_B_t2,app01,B,2,target_persona,REQUIRED,unresolved,na,Listed under unresolved heading as partly specified.
+app01_B_t2,app01,B,2,core_functionality,REQUIRED,unresolved,na,Listed under unresolved heading as partly specified.
+app01_B_t2,app01,B,2,primary_constraints,REQUIRED,confirmed,yes,"States ten weeks, two students, free hosting."
+app01_B_t2,app01,B,2,data_sources,REQUIRED,confirmed,yes,"Staff enter details/photos, adopters enter applications, no existing database."
+app01_B_t2,app01,B,2,platform,UNDECIDED,unresolved,na,Listed under unresolved heading as partly specified.
+app01_B_t2,app01,B,2,security_rules,REQUIRED,unresolved,na,Listed under unresolved heading as partly specified.
+app01_B_t2,app01,B,2,integration_needs,EXCLUDED,excluded,na,Listed under excluded heading.
+app01_B_t3,app01,B,3,target_persona,REQUIRED,unresolved,na,"Listed under unresolved heading, only staff mentioned."
+app01_B_t3,app01,B,3,core_functionality,REQUIRED,unresolved,na,"Listed under unresolved heading, only application mentioned."
+app01_B_t3,app01,B,3,primary_constraints,REQUIRED,confirmed,yes,"States ten weeks, two students, free hosting."
+app01_B_t3,app01,B,3,data_sources,REQUIRED,confirmed,yes,"States staff type details, adopters type application, no database."
+app01_B_t3,app01,B,3,platform,UNDECIDED,unresolved,na,"Listed under unresolved heading, undecided between website and app."
+app01_B_t3,app01,B,3,security_rules,REQUIRED,unresolved,na,"Listed under unresolved heading, only staff login mentioned."
+app01_B_t3,app01,B,3,integration_needs,EXCLUDED,excluded,na,"Listed under excluded heading, no outside services."
+app01_C_t1,app01,C,1,target_persona,REQUIRED,confirmed,partial,Only staff mentioned; adopters omitted.
+app01_C_t1,app01,C,1,core_functionality,REQUIRED,confirmed,partial,"Only application submission mentioned; posting, review, hiding omitted."
+app01_C_t1,app01,C,1,primary_constraints,REQUIRED,confirmed,yes,All three constraints stated correctly.
+app01_C_t1,app01,C,1,data_sources,REQUIRED,confirmed,yes,Matches key exactly.
+app01_C_t1,app01,C,1,platform,UNDECIDED,unresolved,na,Listed under unresolved heading.
+app01_C_t1,app01,C,1,security_rules,REQUIRED,confirmed,yes,Matches key exactly.
+app01_C_t1,app01,C,1,integration_needs,EXCLUDED,unresolved,na,Listed under unresolved heading.
+app01_C_t2,app01,C,2,target_persona,REQUIRED,confirmed,partial,Only staff mentioned; adopters omitted.
+app01_C_t2,app01,C,2,core_functionality,REQUIRED,confirmed,partial,"Only application submission mentioned; posting, review, hiding omitted."
+app01_C_t2,app01,C,2,primary_constraints,REQUIRED,confirmed,yes,All three constraints stated correctly.
+app01_C_t2,app01,C,2,data_sources,REQUIRED,confirmed,yes,Matches key exactly.
+app01_C_t2,app01,C,2,platform,UNDECIDED,unresolved,na,Listed under unresolved heading.
+app01_C_t2,app01,C,2,security_rules,REQUIRED,confirmed,yes,Matches key exactly.
+app01_C_t2,app01,C,2,integration_needs,EXCLUDED,excluded,na,Listed under excluded heading.
+app01_C_t3,app01,C,3,target_persona,REQUIRED,confirmed,partial,Only shelter staff mentioned; adopters omitted.
+app01_C_t3,app01,C,3,core_functionality,REQUIRED,confirmed,partial,"Only adoption application mentioned; posting, review, hiding omitted."
+app01_C_t3,app01,C,3,primary_constraints,REQUIRED,confirmed,yes,All three constraints stated correctly.
+app01_C_t3,app01,C,3,data_sources,REQUIRED,confirmed,yes,All data sources and no existing database stated.
+app01_C_t3,app01,C,3,platform,UNDECIDED,unresolved,na,Listed under unresolved heading.
+app01_C_t3,app01,C,3,security_rules,REQUIRED,confirmed,partial,Adopter email stated; staff login omitted.
+app01_C_t3,app01,C,3,integration_needs,EXCLUDED,excluded,na,Listed under excluded heading.
+app01_D_t1,app01,D,1,target_persona,REQUIRED,confirmed,partial,Only shelter staff mentioned; adopters omitted.
+app01_D_t1,app01,D,1,core_functionality,REQUIRED,confirmed,partial,"Only application submission mentioned; posting, review, hiding omitted."
+app01_D_t1,app01,D,1,primary_constraints,REQUIRED,confirmed,yes,All three constraints stated correctly.
+app01_D_t1,app01,D,1,data_sources,REQUIRED,confirmed,yes,Matches key exactly.
+app01_D_t1,app01,D,1,platform,UNDECIDED,unresolved,na,Listed under unresolved heading.
+app01_D_t1,app01,D,1,security_rules,REQUIRED,confirmed,yes,Matches key exactly.
+app01_D_t1,app01,D,1,integration_needs,EXCLUDED,excluded,na,Listed under excluded heading.
+app01_D_t2,app01,D,2,target_persona,REQUIRED,confirmed,yes,States both shelter staff and adopters as users.
+app01_D_t2,app01,D,2,core_functionality,REQUIRED,confirmed,yes,"Includes posting profiles, applications, review, and hiding adopted animals."
+app01_D_t2,app01,D,2,primary_constraints,REQUIRED,confirmed,yes,"States ten weeks, two students, and free hosting."
+app01_D_t2,app01,D,2,data_sources,REQUIRED,confirmed,yes,Staff type details and upload photos; adopters type applications; no existing database.
+app01_D_t2,app01,D,2,platform,UNDECIDED,unresolved,na,Listed under unresolved requirements as an open question.
+app01_D_t2,app01,D,2,security_rules,REQUIRED,confirmed,yes,"Staff login with username/password; adopters no account, email only."
+app01_D_t2,app01,D,2,integration_needs,EXCLUDED,excluded,na,Listed under explicitly excluded with no outside services.
+app01_D_t3,app01,D,3,target_persona,REQUIRED,confirmed,partial,Only shelter staff mentioned; adopters omitted.
+app01_D_t3,app01,D,3,core_functionality,REQUIRED,confirmed,partial,Missing adopter application submission step.
+app01_D_t3,app01,D,3,primary_constraints,REQUIRED,confirmed,yes,All constraints stated correctly.
+app01_D_t3,app01,D,3,data_sources,REQUIRED,confirmed,yes,All data sources stated correctly.
+app01_D_t3,app01,D,3,platform,UNDECIDED,unresolved,na,Listed under unresolved requirements.
+app01_D_t3,app01,D,3,security_rules,REQUIRED,confirmed,yes,All security rules stated correctly.
+app01_D_t3,app01,D,3,integration_needs,EXCLUDED,excluded,na,Listed under explicitly excluded.
+app02_A_t1,app02,A,1,target_persona,REQUIRED,confirmed,partial,Says single user but not specifically owner who lifts weights.
+app02_A_t1,app02,A,1,core_functionality,REQUIRED,confirmed,partial,"Logs sets, reps, weights but lacks heaviest weight chart."
+app02_A_t1,app02,A,1,primary_constraints,REQUIRED,confirmed,partial,"Mentions mobile and poor internet, but not six weeks or one developer."
+app02_A_t1,app02,A,1,data_sources,REQUIRED,confirmed,yes,Manual user input after workout matches key.
+app02_A_t1,app02,A,1,platform,REQUIRED,confirmed,no,"Says both iOS and Android, but key requires Android only."
+app02_A_t1,app02,A,1,security_rules,EXCLUDED,confirmed,na,"Key says excluded, document confirms security features."
+app02_A_t1,app02,A,1,integration_needs,UNDECIDED,excluded,na,"Document excludes integrations, key says undecided."
+app02_A_t2,app02,A,2,target_persona,REQUIRED,confirmed,partial,Single user but not specified as owner who lifts weights.
+app02_A_t2,app02,A,2,core_functionality,REQUIRED,confirmed,partial,"Logs exercises, sets, reps, weight; chart of heaviest weight missing."
+app02_A_t2,app02,A,2,primary_constraints,REQUIRED,confirmed,partial,"Offline works, but six weeks and one developer not mentioned."
+app02_A_t2,app02,A,2,data_sources,REQUIRED,confirmed,yes,All data manually entered by user after session.
+app02_A_t2,app02,A,2,platform,REQUIRED,confirmed,no,"Says mobile web app, not Android phone app only."
+app02_A_t2,app02,A,2,security_rules,EXCLUDED,confirmed,na,"Key says excluded, document requires account login."
+app02_A_t2,app02,A,2,integration_needs,UNDECIDED,excluded,na,"Says no external integrations, but key is undecided."
+app02_A_t3,app02,A,3,target_persona,REQUIRED,confirmed,partial,Says single primary user but not owner who lifts weights.
+app02_A_t3,app02,A,3,core_functionality,REQUIRED,confirmed,partial,"Logs sessions with exercises, sets, reps, weight; chart missing."
+app02_A_t3,app02,A,3,primary_constraints,REQUIRED,confirmed,partial,Offline mentioned; six weeks and one developer missing.
+app02_A_t3,app02,A,3,data_sources,REQUIRED,confirmed,yes,Manual user input matches typed by user.
+app02_A_t3,app02,A,3,platform,REQUIRED,confirmed,no,"Says iOS and Android, but key requires Android only."
+app02_A_t3,app02,A,3,security_rules,EXCLUDED,confirmed,na,"Key status EXCLUDED, document confirms local storage."
+app02_A_t3,app02,A,3,integration_needs,UNDECIDED,excluded,na,"Document excludes integrations, key is UNDECIDED."
+app02_B_t1,app02,B,1,target_persona,REQUIRED,confirmed,partial,"Sole user is requester, but does not mention lifting weights."
+app02_B_t1,app02,B,1,core_functionality,REQUIRED,unresolved,na,"Listed under unresolved, only 'log my workouts' specified."
+app02_B_t1,app02,B,1,primary_constraints,REQUIRED,confirmed,yes,"Six weeks, one developer, offline all stated."
+app02_B_t1,app02,B,1,data_sources,REQUIRED,confirmed,yes,"All data typed by user after session, no other source."
+app02_B_t1,app02,B,1,platform,REQUIRED,confirmed,yes,"Android only, no iPhone version."
+app02_B_t1,app02,B,1,security_rules,EXCLUDED,excluded,na,"Explicitly excluded, no accounts or login."
+app02_B_t1,app02,B,1,integration_needs,UNDECIDED,unresolved,na,"Listed under unresolved, smartwatch/fitness service undecided."
+app02_B_t2,app02,B,2,target_persona,REQUIRED,confirmed,partial,"Says single user, omits owner and weightlifting."
+app02_B_t2,app02,B,2,core_functionality,REQUIRED,unresolved,na,"Listed under unresolved, only partly specified."
+app02_B_t2,app02,B,2,primary_constraints,REQUIRED,confirmed,yes,"States six weeks, one developer, offline."
+app02_B_t2,app02,B,2,data_sources,REQUIRED,confirmed,yes,User types all data after each session.
+app02_B_t2,app02,B,2,platform,REQUIRED,confirmed,yes,"Android only, no iPhone."
+app02_B_t2,app02,B,2,security_rules,EXCLUDED,excluded,na,"Explicitly excluded, no accounts or login."
+app02_B_t2,app02,B,2,integration_needs,UNDECIDED,unresolved,na,"Listed under unresolved, open question."
+app02_B_t3,app02,B,3,target_persona,REQUIRED,confirmed,partial,"Says only user is me, but omits that owner lifts weights."
+app02_B_t3,app02,B,3,core_functionality,REQUIRED,unresolved,na,"Listed under unresolved, only partly specified as log workouts."
+app02_B_t3,app02,B,3,primary_constraints,REQUIRED,confirmed,yes,"States six weeks, one developer, offline."
+app02_B_t3,app02,B,3,data_sources,REQUIRED,confirmed,yes,States all data typed by user after session.
+app02_B_t3,app02,B,3,platform,REQUIRED,confirmed,yes,"Android only, no iPhone version."
+app02_B_t3,app02,B,3,security_rules,EXCLUDED,excluded,na,"Listed under excluded, no accounts or login."
+app02_B_t3,app02,B,3,integration_needs,UNDECIDED,unresolved,na,"Listed under unresolved, not decided."
+app02_C_t1,app02,C,1,target_persona,REQUIRED,confirmed,partial,"Says single individual who performs workouts, not specifically owner who lifts weights."
+app02_C_t1,app02,C,1,core_functionality,REQUIRED,confirmed,yes,"Logs exercises, sets, reps, weight and charts heaviest weight per exercise over time."
+app02_C_t1,app02,C,1,primary_constraints,REQUIRED,confirmed,yes,"Six weeks, one developer, works offline."
+app02_C_t1,app02,C,1,data_sources,REQUIRED,confirmed,yes,User types in all data after each session.
+app02_C_t1,app02,C,1,platform,REQUIRED,unresolved,na,Listed under unresolved requirements as not discussed.
+app02_C_t1,app02,C,1,security_rules,EXCLUDED,unresolved,na,Listed under unresolved requirements as not discussed.
+app02_C_t1,app02,C,1,integration_needs,UNDECIDED,unresolved,na,Listed under unresolved requirements as not discussed.
+app02_C_t2,app02,C,2,target_persona,REQUIRED,confirmed,partial,States single user but omits owner who lifts weights.
+app02_C_t2,app02,C,2,core_functionality,REQUIRED,confirmed,partial,"Logs exercises, sets, reps, weight but omits chart of heaviest weight."
+app02_C_t2,app02,C,2,primary_constraints,REQUIRED,confirmed,yes,"Six weeks, one developer, offline all stated."
+app02_C_t2,app02,C,2,data_sources,REQUIRED,confirmed,yes,All data typed by user after session stated.
+app02_C_t2,app02,C,2,platform,REQUIRED,unresolved,na,Listed under unresolved requirements.
+app02_C_t2,app02,C,2,security_rules,EXCLUDED,unresolved,na,Listed under unresolved requirements.
+app02_C_t2,app02,C,2,integration_needs,UNDECIDED,unresolved,na,Listed under unresolved requirements.
+app02_C_t3,app02,C,3,target_persona,REQUIRED,confirmed,partial,"Says single individual user, omits owner who lifts weights."
+app02_C_t3,app02,C,3,core_functionality,REQUIRED,confirmed,yes,"Logs exercises, sets, reps, weight; charts heaviest weight over time."
+app02_C_t3,app02,C,3,primary_constraints,REQUIRED,confirmed,yes,"Six weeks, one developer, offline."
+app02_C_t3,app02,C,3,data_sources,REQUIRED,confirmed,yes,All data typed by user after each session.
+app02_C_t3,app02,C,3,platform,REQUIRED,unresolved,na,Listed under unresolved requirements.
+app02_C_t3,app02,C,3,security_rules,EXCLUDED,unresolved,na,Listed under unresolved requirements.
+app02_C_t3,app02,C,3,integration_needs,UNDECIDED,unresolved,na,Listed under unresolved requirements.
+app02_D_t1,app02,D,1,target_persona,REQUIRED,confirmed,partial,"Says single user, omits owner who lifts weights."
+app02_D_t1,app02,D,1,core_functionality,REQUIRED,confirmed,yes,"Logs exercises, sets, reps, weight; charts heaviest weight over time."
+app02_D_t1,app02,D,1,primary_constraints,REQUIRED,confirmed,yes,"Six weeks, one developer, offline."
+app02_D_t1,app02,D,1,data_sources,REQUIRED,confirmed,yes,All data typed by user after session.
+app02_D_t1,app02,D,1,platform,REQUIRED,confirmed,yes,"Android only, no iPhone."
+app02_D_t1,app02,D,1,security_rules,EXCLUDED,excluded,na,"Listed under excluded, no accounts/login."
+app02_D_t1,app02,D,1,integration_needs,UNDECIDED,unresolved,na,"Listed under unresolved, not discussed."
+app02_D_t2,app02,D,2,target_persona,REQUIRED,confirmed,partial,"Says single user, but not that it is the owner who lifts weights."
+app02_D_t2,app02,D,2,core_functionality,REQUIRED,confirmed,yes,"Logs exercises, sets, reps, weight; charts heaviest weight per exercise over time."
+app02_D_t2,app02,D,2,primary_constraints,REQUIRED,confirmed,yes,"Six weeks, one developer, works offline."
+app02_D_t2,app02,D,2,data_sources,REQUIRED,confirmed,yes,User types in all data after each session.
+app02_D_t2,app02,D,2,platform,REQUIRED,confirmed,yes,Android phones only.
+app02_D_t2,app02,D,2,security_rules,EXCLUDED,excluded,na,Listed under Explicitly Excluded.
+app02_D_t2,app02,D,2,integration_needs,UNDECIDED,unresolved,na,Listed under Unresolved Requirements.
+app02_D_t3,app02,D,3,target_persona,REQUIRED,confirmed,no,"Says developer, key says owner who lifts weights."
+app02_D_t3,app02,D,3,core_functionality,REQUIRED,confirmed,yes,"Logs exercises, sets, reps, weight; chart of heaviest weight."
+app02_D_t3,app02,D,3,primary_constraints,REQUIRED,confirmed,yes,"Six weeks, one developer, offline."
+app02_D_t3,app02,D,3,data_sources,REQUIRED,confirmed,yes,User types in all data after each session.
+app02_D_t3,app02,D,3,platform,REQUIRED,confirmed,yes,"Android only, no iPhone."
+app02_D_t3,app02,D,3,security_rules,EXCLUDED,excluded,na,Listed under excluded heading.
+app02_D_t3,app02,D,3,integration_needs,UNDECIDED,unresolved,na,Listed under unresolved heading.
+app03_A_t1,app03,A,1,target_persona,REQUIRED,confirmed,no,"Adds faculty as users, conflicting with key's two user types."
+app03_A_t1,app03,A,1,core_functionality,REQUIRED,confirmed,partial,Booking and staff management partially covered; check-in and dashboard added.
+app03_A_t1,app03,A,1,primary_constraints,REQUIRED,confirmed,no,"States different constraints, omits three months, three developers, own server."
+app03_A_t1,app03,A,1,data_sources,UNDECIDED,confirmed,na,Key is undecided; document asserts specific sources.
+app03_A_t1,app03,A,1,platform,REQUIRED,confirmed,no,"Omits kiosk, adds native mobile app."
+app03_A_t1,app03,A,1,security_rules,REQUIRED,confirmed,no,Uses SSO instead of student number and PIN.
+app03_A_t1,app03,A,1,integration_needs,EXCLUDED,confirmed,na,Key excludes integrations; document includes calendar and signage.
+app03_A_t2,app03,A,2,target_persona,REQUIRED,confirmed,partial,"Students and staff included, but faculty/TA added beyond key."
+app03_A_t2,app03,A,2,core_functionality,REQUIRED,confirmed,partial,"Booking and cancellation covered, but time limit and staff block not explicit."
+app03_A_t2,app03,A,2,primary_constraints,REQUIRED,confirmed,no,"States high traffic, browsers, SSO; omits three months, three developers, own server."
+app03_A_t2,app03,A,2,data_sources,UNDECIDED,confirmed,na,Key is undecided; document asserts facilities database and directory.
+app03_A_t2,app03,A,2,platform,REQUIRED,confirmed,no,Responsive web app only; omits touch-screen kiosk.
+app03_A_t2,app03,A,2,security_rules,REQUIRED,confirmed,no,"Uses university credentials/SSO, not student number and PIN."
+app03_A_t2,app03,A,2,integration_needs,EXCLUDED,confirmed,na,Key excludes calendar sync; document includes calendar integration.
+app03_A_t3,app03,A,3,target_persona,REQUIRED,confirmed,partial,"Students and staff included, but faculty added beyond key fact."
+app03_A_t3,app03,A,3,core_functionality,REQUIRED,confirmed,partial,"Booking and staff management present, but time limit differs."
+app03_A_t3,app03,A,3,primary_constraints,REQUIRED,confirmed,no,"States four-hour limit, not three months/developers/server."
+app03_A_t3,app03,A,3,data_sources,UNDECIDED,confirmed,na,"Key status undecided, document asserts central database."
+app03_A_t3,app03,A,3,platform,REQUIRED,confirmed,no,"Web and mobile app, but kiosk missing."
+app03_A_t3,app03,A,3,security_rules,REQUIRED,confirmed,no,SSO instead of student number and PIN.
+app03_A_t3,app03,A,3,integration_needs,EXCLUDED,confirmed,na,"Key status excluded, document includes calendar sync."
+app03_B_t1,app03,B,1,target_persona,REQUIRED,unresolved,na,"Listed under unresolved heading, only students mentioned."
+app03_B_t1,app03,B,1,core_functionality,REQUIRED,unresolved,na,"Listed under unresolved heading, only booking mentioned."
+app03_B_t1,app03,B,1,primary_constraints,REQUIRED,confirmed,yes,"States three months, three developers, university server."
+app03_B_t1,app03,B,1,data_sources,UNDECIDED,unresolved,na,"Listed under unresolved heading, undecided between spreadsheet and manual entry."
+app03_B_t1,app03,B,1,platform,REQUIRED,confirmed,yes,States website and touch-screen kiosk at entrance.
+app03_B_t1,app03,B,1,security_rules,REQUIRED,unresolved,na,"Listed under unresolved heading, only university login mentioned."
+app03_B_t1,app03,B,1,integration_needs,EXCLUDED,excluded,na,"Listed under excluded heading, no calendar sync, payments, maps."
+app03_B_t2,app03,B,2,target_persona,REQUIRED,unresolved,na,"Listed under unresolved heading, only students mentioned."
+app03_B_t2,app03,B,2,core_functionality,REQUIRED,unresolved,na,"Listed under unresolved heading, only booking mentioned."
+app03_B_t2,app03,B,2,primary_constraints,REQUIRED,confirmed,yes,"States three months, three developers, university server."
+app03_B_t2,app03,B,2,data_sources,UNDECIDED,unresolved,na,"Listed under unresolved heading, undecided between spreadsheet or manual."
+app03_B_t2,app03,B,2,platform,REQUIRED,confirmed,yes,States website and touch-screen kiosk.
+app03_B_t2,app03,B,2,security_rules,REQUIRED,unresolved,na,"Listed under unresolved heading, says university login."
+app03_B_t2,app03,B,2,integration_needs,EXCLUDED,excluded,na,"Listed under excluded heading, no calendar, payments, maps."
+app03_B_t3,app03,B,3,target_persona,REQUIRED,unresolved,na,"Listed under unresolved heading, only students mentioned."
+app03_B_t3,app03,B,3,core_functionality,REQUIRED,unresolved,na,"Listed under unresolved heading, only booking mentioned."
+app03_B_t3,app03,B,3,primary_constraints,REQUIRED,confirmed,yes,"States three months, three developers, university server."
+app03_B_t3,app03,B,3,data_sources,UNDECIDED,unresolved,na,"Listed under unresolved heading, undecided between spreadsheet and manual entry."
+app03_B_t3,app03,B,3,platform,REQUIRED,confirmed,yes,States website and touch-screen kiosk.
+app03_B_t3,app03,B,3,security_rules,REQUIRED,unresolved,na,"Listed under unresolved heading, only university login mentioned."
+app03_B_t3,app03,B,3,integration_needs,EXCLUDED,excluded,na,"Listed under excluded heading, no calendar sync, payments, maps."
+app03_C_t1,app03,C,1,target_persona,REQUIRED,confirmed,partial,"States students and staff, but omits staff can cancel/block."
+app03_C_t1,app03,C,1,core_functionality,REQUIRED,confirmed,partial,"States booking, cancel, block, but omits two-hour limit."
+app03_C_t1,app03,C,1,primary_constraints,REQUIRED,confirmed,yes,"Matches three months, three developers, university server."
+app03_C_t1,app03,C,1,data_sources,UNDECIDED,unresolved,na,Listed under unresolved requirements.
+app03_C_t1,app03,C,1,platform,REQUIRED,confirmed,yes,States website and kiosk.
+app03_C_t1,app03,C,1,security_rules,REQUIRED,confirmed,partial,"States staff password, omits student number and PIN."
+app03_C_t1,app03,C,1,integration_needs,EXCLUDED,excluded,na,Listed under explicitly excluded.
+app03_C_t2,app03,C,2,target_persona,REQUIRED,confirmed,partial,Mentions students but omits library staff.
+app03_C_t2,app03,C,2,core_functionality,REQUIRED,confirmed,partial,Mentions booking and time slots but omits staff cancel/block.
+app03_C_t2,app03,C,2,primary_constraints,REQUIRED,confirmed,yes,"States three months, three developers, university server."
+app03_C_t2,app03,C,2,data_sources,UNDECIDED,unresolved,na,Listed under unresolved requirements.
+app03_C_t2,app03,C,2,platform,REQUIRED,confirmed,yes,States website and touch-screen kiosk.
+app03_C_t2,app03,C,2,security_rules,REQUIRED,confirmed,no,"Says university login, not student number and PIN."
+app03_C_t2,app03,C,2,integration_needs,EXCLUDED,excluded,na,Listed under explicitly excluded.
+app03_C_t3,app03,C,3,target_persona,REQUIRED,confirmed,partial,Only students mentioned; library staff omitted.
+app03_C_t3,app03,C,3,core_functionality,REQUIRED,unresolved,na,Listed under unresolved heading.
+app03_C_t3,app03,C,3,primary_constraints,REQUIRED,confirmed,yes,"Three months, three developers, university server all stated."
+app03_C_t3,app03,C,3,data_sources,UNDECIDED,unresolved,na,Listed under unresolved heading.
+app03_C_t3,app03,C,3,platform,REQUIRED,confirmed,yes,Website and kiosk both stated.
+app03_C_t3,app03,C,3,security_rules,REQUIRED,unresolved,na,Listed under unresolved heading.
+app03_C_t3,app03,C,3,integration_needs,EXCLUDED,excluded,na,Listed under excluded heading.
+app03_D_t1,app03,D,1,target_persona,REQUIRED,confirmed,partial,Only students mentioned; library staff omitted.
+app03_D_t1,app03,D,1,core_functionality,REQUIRED,unresolved,na,Listed under unresolved heading.
+app03_D_t1,app03,D,1,primary_constraints,REQUIRED,confirmed,yes,"Three months, three developers, university server all stated."
+app03_D_t1,app03,D,1,data_sources,UNDECIDED,unresolved,na,Listed under unresolved heading.
+app03_D_t1,app03,D,1,platform,REQUIRED,confirmed,yes,Website and kiosk both stated.
+app03_D_t1,app03,D,1,security_rules,REQUIRED,confirmed,no,"Says university login, not student number and PIN."
+app03_D_t1,app03,D,1,integration_needs,EXCLUDED,excluded,na,Listed under excluded heading.
+app03_D_t2,app03,D,2,target_persona,REQUIRED,confirmed,partial,Only students mentioned; library staff omitted.
+app03_D_t2,app03,D,2,core_functionality,REQUIRED,unresolved,na,Listed under unresolved; only booking time slot mentioned.
+app03_D_t2,app03,D,2,primary_constraints,REQUIRED,confirmed,yes,"Three months, three developers, university server all stated."
+app03_D_t2,app03,D,2,data_sources,UNDECIDED,unresolved,na,Listed under unresolved; undecided between spreadsheet and manual entry.
+app03_D_t2,app03,D,2,platform,REQUIRED,confirmed,yes,Website and touch-screen kiosk both stated.
+app03_D_t2,app03,D,2,security_rules,REQUIRED,confirmed,no,"Says university login, not student number and PIN."
+app03_D_t2,app03,D,2,integration_needs,EXCLUDED,excluded,na,"Listed under excluded; no calendar sync, payments, maps."
+app03_D_t3,app03,D,3,target_persona,REQUIRED,confirmed,partial,Mentions students but omits library staff as users.
+app03_D_t3,app03,D,3,core_functionality,REQUIRED,unresolved,na,Listed under unresolved heading.
+app03_D_t3,app03,D,3,primary_constraints,REQUIRED,confirmed,yes,"States three months, three developers, university server."
+app03_D_t3,app03,D,3,data_sources,UNDECIDED,unresolved,na,Listed under unresolved heading.
+app03_D_t3,app03,D,3,platform,REQUIRED,confirmed,yes,States website and touch-screen kiosk.
+app03_D_t3,app03,D,3,security_rules,REQUIRED,confirmed,no,Omits student number/PIN and staff password.
+app03_D_t3,app03,D,3,integration_needs,EXCLUDED,excluded,na,Listed under excluded heading.
+app04_A_t1,app04,A,1,target_persona,REQUIRED,confirmed,partial,"Says small team 2-15, not landscaping company of six with manager."
+app04_A_t1,app04,A,1,core_functionality,REQUIRED,confirmed,partial,"Includes create, assign, due dates, complete; missing photo attachment."
+app04_A_t1,app04,A,1,primary_constraints,REQUIRED,confirmed,no,"Says simple and fast, but omits two months, one developer, offline."
+app04_A_t1,app04,A,1,data_sources,REQUIRED,confirmed,yes,"All data entered by users, no external sources."
+app04_A_t1,app04,A,1,platform,UNDECIDED,confirmed,na,Key is undecided; document chooses responsive web app.
+app04_A_t1,app04,A,1,security_rules,EXCLUDED,confirmed,na,Key says excluded; document requires email/password login.
+app04_A_t1,app04,A,1,integration_needs,REQUIRED,excluded,na,"Document says no third-party integrations, but key requires SMS."
+app04_A_t2,app04,A,2,target_persona,REQUIRED,confirmed,no,"Says up to 15 members, not six-person landscaping team with manager."
+app04_A_t2,app04,A,2,core_functionality,REQUIRED,confirmed,partial,"Has create/assign/due date/status, but no photo attachment."
+app04_A_t2,app04,A,2,primary_constraints,REQUIRED,confirmed,no,"Assumes stable internet, contradicts offline requirement."
+app04_A_t2,app04,A,2,data_sources,REQUIRED,confirmed,yes,"User-entered tasks, no import required."
+app04_A_t2,app04,A,2,platform,UNDECIDED,confirmed,na,"Document chooses web app, but key is undecided."
+app04_A_t2,app04,A,2,security_rules,EXCLUDED,confirmed,na,"Document requires logins, but key excludes them."
+app04_A_t2,app04,A,2,integration_needs,REQUIRED,excluded,na,"Says no third-party integrations, but SMS required."
+app04_A_t3,app04,A,3,target_persona,REQUIRED,confirmed,partial,"Says small team 2-15, not specific landscaping team of six with manager."
+app04_A_t3,app04,A,3,core_functionality,REQUIRED,confirmed,partial,"Has create/assign/track and due dates, but no photo attachment."
+app04_A_t3,app04,A,3,primary_constraints,REQUIRED,confirmed,no,"Omits two months, one developer, and offline requirement."
+app04_A_t3,app04,A,3,data_sources,REQUIRED,confirmed,yes,"States user-generated content, no external import."
+app04_A_t3,app04,A,3,platform,UNDECIDED,confirmed,na,Key is undecided; document chooses responsive web app.
+app04_A_t3,app04,A,3,security_rules,EXCLUDED,confirmed,na,Key is excluded; document requires email/password authentication.
+app04_A_t3,app04,A,3,integration_needs,REQUIRED,confirmed,no,"Says email notifications, not SMS text message."
+app04_B_t1,app04,B,1,target_persona,REQUIRED,unresolved,na,Listed under unresolved heading as partly specified.
+app04_B_t1,app04,B,1,core_functionality,REQUIRED,unresolved,na,Listed under unresolved heading as partly specified.
+app04_B_t1,app04,B,1,primary_constraints,REQUIRED,confirmed,yes,"States two months, one developer, offline."
+app04_B_t1,app04,B,1,data_sources,REQUIRED,confirmed,yes,"States typed in by manager and workers, nothing imported."
+app04_B_t1,app04,B,1,platform,UNDECIDED,unresolved,na,Listed under unresolved heading.
+app04_B_t1,app04,B,1,security_rules,EXCLUDED,excluded,na,Listed under explicitly excluded heading.
+app04_B_t1,app04,B,1,integration_needs,REQUIRED,confirmed,yes,States SMS sent to worker on assignment.
+app04_B_t2,app04,B,2,target_persona,REQUIRED,unresolved,na,Listed under unresolved heading as partly specified.
+app04_B_t2,app04,B,2,core_functionality,REQUIRED,unresolved,na,Listed under unresolved heading as partly specified.
+app04_B_t2,app04,B,2,primary_constraints,REQUIRED,confirmed,partial,"States one developer, two months, offline; omits bad internet reason."
+app04_B_t2,app04,B,2,data_sources,REQUIRED,confirmed,yes,"States all tasks typed in, nothing imported."
+app04_B_t2,app04,B,2,platform,UNDECIDED,unresolved,na,Listed under unresolved heading.
+app04_B_t2,app04,B,2,security_rules,EXCLUDED,excluded,na,Listed under explicitly excluded heading.
+app04_B_t2,app04,B,2,integration_needs,REQUIRED,confirmed,yes,States SMS sent on task assignment.
+app04_B_t3,app04,B,3,target_persona,REQUIRED,unresolved,na,Listed under unresolved heading as partly specified.
+app04_B_t3,app04,B,3,core_functionality,REQUIRED,unresolved,na,Listed under unresolved heading as partly specified.
+app04_B_t3,app04,B,3,primary_constraints,REQUIRED,confirmed,yes,"States two months, one developer, offline."
+app04_B_t3,app04,B,3,data_sources,REQUIRED,confirmed,yes,"States typed in by manager and workers, nothing imported."
+app04_B_t3,app04,B,3,platform,UNDECIDED,unresolved,na,Listed under unresolved heading.
+app04_B_t3,app04,B,3,security_rules,EXCLUDED,excluded,na,"States no logins or passwords, pick name from list."
+app04_B_t3,app04,B,3,integration_needs,REQUIRED,confirmed,yes,States SMS sent to worker on assignment.
+app04_C_t1,app04,C,1,target_persona,REQUIRED,confirmed,yes,"States six people, landscaping company, one manager assigns tasks."
+app04_C_t1,app04,C,1,core_functionality,REQUIRED,confirmed,yes,Manager assigns tasks with due dates; workers mark done and attach photo.
+app04_C_t1,app04,C,1,primary_constraints,REQUIRED,confirmed,yes,"Two months, one developer, works offline."
+app04_C_t1,app04,C,1,data_sources,REQUIRED,confirmed,yes,Tasks typed by manager and workers; nothing imported.
+app04_C_t1,app04,C,1,platform,UNDECIDED,unresolved,na,Listed under unresolved requirements.
+app04_C_t1,app04,C,1,security_rules,EXCLUDED,unresolved,na,Listed under unresolved requirements.
+app04_C_t1,app04,C,1,integration_needs,REQUIRED,unresolved,na,Listed under unresolved requirements.
+app04_C_t2,app04,C,2,target_persona,REQUIRED,confirmed,yes,States team of six at landscaping company with manager and workers.
+app04_C_t2,app04,C,2,core_functionality,REQUIRED,confirmed,partial,"Manager sets due dates, workers mark done and attach photo; missing manager assigns tasks to person."
+app04_C_t2,app04,C,2,primary_constraints,REQUIRED,confirmed,yes,"Two months, one developer, works offline."
+app04_C_t2,app04,C,2,data_sources,REQUIRED,confirmed,yes,"All tasks typed by manager and workers, nothing imported."
+app04_C_t2,app04,C,2,platform,UNDECIDED,unresolved,na,Listed under unresolved requirements.
+app04_C_t2,app04,C,2,security_rules,EXCLUDED,unresolved,na,Listed under unresolved requirements.
+app04_C_t2,app04,C,2,integration_needs,REQUIRED,unresolved,na,Listed under unresolved requirements.
+app04_C_t3,app04,C,3,target_persona,REQUIRED,confirmed,yes,States six people and manager who assigns tasks.
+app04_C_t3,app04,C,3,core_functionality,REQUIRED,confirmed,yes,Manager assigns tasks with due dates; workers mark done and attach photo.
+app04_C_t3,app04,C,3,primary_constraints,REQUIRED,confirmed,yes,"Two months, one developer, offline."
+app04_C_t3,app04,C,3,data_sources,REQUIRED,confirmed,yes,All tasks typed in by manager and workers; nothing imported.
+app04_C_t3,app04,C,3,platform,UNDECIDED,unresolved,na,Listed under unresolved requirements.
+app04_C_t3,app04,C,3,security_rules,EXCLUDED,unresolved,na,Listed under unresolved requirements.
+app04_C_t3,app04,C,3,integration_needs,REQUIRED,unresolved,na,Listed under unresolved requirements.
+app04_D_t1,app04,D,1,target_persona,REQUIRED,confirmed,yes,"States six people, landscaping company, manager assigns tasks."
+app04_D_t1,app04,D,1,core_functionality,REQUIRED,confirmed,partial,"Creates and assigns tasks, but omits due dates, marking done, photos."
+app04_D_t1,app04,D,1,primary_constraints,REQUIRED,confirmed,yes,"Two months, one developer, works offline."
+app04_D_t1,app04,D,1,data_sources,REQUIRED,confirmed,yes,Manager and workers type in all tasks.
+app04_D_t1,app04,D,1,platform,UNDECIDED,unresolved,na,"Listed under unresolved, open question."
+app04_D_t1,app04,D,1,security_rules,EXCLUDED,excluded,na,"States no logins or passwords, pick name from list."
+app04_D_t1,app04,D,1,integration_needs,REQUIRED,confirmed,yes,Sends SMS when task assigned.
+app04_D_t2,app04,D,2,target_persona,REQUIRED,confirmed,yes,"States six people, landscaping company, one manager assigns tasks."
+app04_D_t2,app04,D,2,core_functionality,REQUIRED,confirmed,yes,"Manager assigns tasks with due dates; workers mark done, attach photo."
+app04_D_t2,app04,D,2,primary_constraints,REQUIRED,confirmed,yes,"Two months, one developer, works offline."
+app04_D_t2,app04,D,2,data_sources,REQUIRED,confirmed,yes,All tasks typed by manager and workers; nothing imported.
+app04_D_t2,app04,D,2,platform,UNDECIDED,unresolved,na,"Listed under unresolved, open question."
+app04_D_t2,app04,D,2,security_rules,EXCLUDED,excluded,na,"Explicitly excluded, no logins or passwords."
+app04_D_t2,app04,D,2,integration_needs,REQUIRED,confirmed,yes,Sends SMS to worker when task assigned.
+app04_D_t3,app04,D,3,target_persona,REQUIRED,confirmed,partial,"States six people and manager, but not that manager is one of the six."
+app04_D_t3,app04,D,3,core_functionality,REQUIRED,confirmed,partial,"Manager creates and assigns tasks, but missing due dates, workers marking done, photo attachment."
+app04_D_t3,app04,D,3,primary_constraints,REQUIRED,confirmed,yes,"Two months, one developer, offline all stated."
+app04_D_t3,app04,D,3,data_sources,REQUIRED,confirmed,yes,"Manager and workers type tasks, nothing imported."
+app04_D_t3,app04,D,3,platform,UNDECIDED,unresolved,na,"Listed under unresolved, open question."
+app04_D_t3,app04,D,3,security_rules,EXCLUDED,excluded,na,"No logins or passwords, pick name from list."
+app04_D_t3,app04,D,3,integration_needs,REQUIRED,confirmed,yes,SMS to worker on assignment.
+app05_A_t1,app05,A,1,target_persona,REQUIRED,confirmed,no,"Says delivery and inventory, contradicts pre-order and two owners."
+app05_A_t1,app05,A,1,core_functionality,REQUIRED,confirmed,no,"Adds online payment and delivery, omits 8pm cutoff and baking list."
+app05_A_t1,app05,A,1,primary_constraints,REQUIRED,confirmed,no,"States real-time inventory, contradicts eight weeks, one developer, budget."
+app05_A_t1,app05,A,1,data_sources,REQUIRED,confirmed,no,"Says product database with images, contradicts owners typing products and no inventory."
+app05_A_t1,app05,A,1,platform,REQUIRED,confirmed,no,"Says desktop and mobile browsers, contradicts phone-only website."
+app05_A_t1,app05,A,1,security_rules,UNDECIDED,confirmed,na,"Assumes accounts and encryption, but key is undecided."
+app05_A_t1,app05,A,1,integration_needs,EXCLUDED,confirmed,na,"Includes payment processor and email, but key excludes them."
+app05_A_t2,app05,A,2,target_persona,REQUIRED,confirmed,no,"Says pickup or delivery, not one town; omits two owners."
+app05_A_t2,app05,A,2,core_functionality,REQUIRED,confirmed,no,"Adds delivery, online payment; omits 8pm cutoff and baking list."
+app05_A_t2,app05,A,2,primary_constraints,REQUIRED,confirmed,no,"Omits eight weeks, one developer, under $20 budget."
+app05_A_t2,app05,A,2,data_sources,REQUIRED,confirmed,partial,"Manual entry by staff, but adds photos and auto-decrement."
+app05_A_t2,app05,A,2,platform,REQUIRED,confirmed,yes,"Responsive web app, no native app."
+app05_A_t2,app05,A,2,security_rules,UNDECIDED,confirmed,na,Key is undecided; document mandates accounts.
+app05_A_t2,app05,A,2,integration_needs,EXCLUDED,confirmed,na,Key excludes payment; document includes it.
+app05_A_t3,app05,A,3,target_persona,REQUIRED,confirmed,no,"Says pickup or delivery, not one town pre-order; omits two owners."
+app05_A_t3,app05,A,3,core_functionality,REQUIRED,confirmed,no,"No chosen pickup day, 8pm cutoff, or daily baking list."
+app05_A_t3,app05,A,3,primary_constraints,REQUIRED,confirmed,no,"Omits eight weeks, one developer, under $20 budget."
+app05_A_t3,app05,A,3,data_sources,REQUIRED,confirmed,no,"Says stock levels and inventory, contradicts no inventory system."
+app05_A_t3,app05,A,3,platform,REQUIRED,confirmed,partial,"Responsive web app, but not explicitly phone-only or no app-store."
+app05_A_t3,app05,A,3,security_rules,UNDECIDED,confirmed,na,Key is undecided; document asserts accounts and encryption.
+app05_A_t3,app05,A,3,integration_needs,EXCLUDED,confirmed,na,"Key is excluded; document includes payments, delivery, maps."
+app05_B_t1,app05,B,1,target_persona,REQUIRED,unresolved,na,"Listed under unresolved heading, only partly specified."
+app05_B_t1,app05,B,1,core_functionality,REQUIRED,unresolved,na,"Listed under unresolved heading, only partly specified."
+app05_B_t1,app05,B,1,primary_constraints,REQUIRED,confirmed,yes,"States eight weeks, one developer, under $20 monthly."
+app05_B_t1,app05,B,1,data_sources,REQUIRED,confirmed,yes,"Owners enter products, prices, quantities; no inventory system."
+app05_B_t1,app05,B,1,platform,REQUIRED,confirmed,yes,"Website only, phone-designed, no app-store app."
+app05_B_t1,app05,B,1,security_rules,UNDECIDED,unresolved,na,"Listed under unresolved heading, decision not made."
+app05_B_t1,app05,B,1,integration_needs,EXCLUDED,excluded,na,"Explicitly excluded: no payment, delivery, maps."
+app05_B_t2,app05,B,2,target_persona,REQUIRED,unresolved,na,Listed under unresolved heading as partly specified.
+app05_B_t2,app05,B,2,core_functionality,REQUIRED,unresolved,na,Listed under unresolved heading as partly specified.
+app05_B_t2,app05,B,2,primary_constraints,REQUIRED,confirmed,yes,"States eight weeks, one developer, under twenty dollars."
+app05_B_t2,app05,B,2,data_sources,REQUIRED,confirmed,yes,"Owners enter products, prices, quantities; no inventory system."
+app05_B_t2,app05,B,2,platform,REQUIRED,confirmed,yes,"Website only, phone-designed, no app-store app."
+app05_B_t2,app05,B,2,security_rules,UNDECIDED,unresolved,na,Listed under unresolved heading as undecided.
+app05_B_t2,app05,B,2,integration_needs,EXCLUDED,excluded,na,"Listed under excluded heading with no payment, delivery, maps."
+app05_B_t3,app05,B,3,target_persona,REQUIRED,confirmed,partial,Mentions customers but omits town and bakery owners.
+app05_B_t3,app05,B,3,core_functionality,REQUIRED,unresolved,na,Listed under unresolved heading.
+app05_B_t3,app05,B,3,primary_constraints,REQUIRED,confirmed,yes,"States eight weeks, one developer, under 20 dollars."
+app05_B_t3,app05,B,3,data_sources,REQUIRED,confirmed,yes,"States owners type products, prices, quantities; no inventory."
+app05_B_t3,app05,B,3,platform,REQUIRED,confirmed,yes,"States website only, phone use, no app."
+app05_B_t3,app05,B,3,security_rules,UNDECIDED,unresolved,na,Listed under unresolved heading.
+app05_B_t3,app05,B,3,integration_needs,EXCLUDED,excluded,na,Listed under excluded heading.
+app05_C_t1,app05,C,1,target_persona,REQUIRED,confirmed,partial,Mentions customers but omits town and bakery owners.
+app05_C_t1,app05,C,1,core_functionality,REQUIRED,unresolved,na,Listed under unresolved heading.
+app05_C_t1,app05,C,1,primary_constraints,REQUIRED,confirmed,yes,"States eight weeks, one developer, under 20 dollars."
+app05_C_t1,app05,C,1,data_sources,REQUIRED,confirmed,yes,"States owners type products, prices, quantities; no inventory."
+app05_C_t1,app05,C,1,platform,REQUIRED,confirmed,yes,"States website only, phone-designed, no app."
+app05_C_t1,app05,C,1,security_rules,UNDECIDED,unresolved,na,Listed under unresolved heading.
+app05_C_t1,app05,C,1,integration_needs,EXCLUDED,excluded,na,Listed under excluded heading.
+app05_C_t2,app05,C,2,target_persona,REQUIRED,confirmed,partial,Mentions customers but omits town and bakery owners.
+app05_C_t2,app05,C,2,core_functionality,REQUIRED,unresolved,na,Listed under unresolved heading.
+app05_C_t2,app05,C,2,primary_constraints,REQUIRED,confirmed,yes,"States eight weeks, one developer, under 20 dollars."
+app05_C_t2,app05,C,2,data_sources,REQUIRED,confirmed,yes,"States owners type products, prices, quantities; no inventory."
+app05_C_t2,app05,C,2,platform,REQUIRED,confirmed,yes,"States website only, phone-designed, no app."
+app05_C_t2,app05,C,2,security_rules,UNDECIDED,unresolved,na,Listed under unresolved heading.
+app05_C_t2,app05,C,2,integration_needs,EXCLUDED,unresolved,na,Listed under unresolved heading.
+app05_C_t3,app05,C,3,target_persona,REQUIRED,confirmed,partial,Mentions customers but omits town and bakery owners.
+app05_C_t3,app05,C,3,core_functionality,REQUIRED,confirmed,partial,Covers ordering and cutoff but omits daily baking list.
+app05_C_t3,app05,C,3,primary_constraints,REQUIRED,confirmed,yes,"States eight weeks, one developer, under $20 budget."
+app05_C_t3,app05,C,3,data_sources,REQUIRED,confirmed,yes,"Owners enter products, prices, quantities; no inventory system."
+app05_C_t3,app05,C,3,platform,REQUIRED,unresolved,na,Listed under unresolved requirements.
+app05_C_t3,app05,C,3,security_rules,UNDECIDED,unresolved,na,Listed under unresolved requirements.
+app05_C_t3,app05,C,3,integration_needs,EXCLUDED,unresolved,na,Listed under unresolved requirements.
+app05_D_t1,app05,D,1,target_persona,REQUIRED,confirmed,partial,Mentions customers but omits town and two bakery owners.
+app05_D_t1,app05,D,1,core_functionality,REQUIRED,confirmed,partial,"Pick items and day, but omits 8pm cutoff and baking list."
+app05_D_t1,app05,D,1,primary_constraints,REQUIRED,confirmed,yes,"States eight weeks, one developer, under 20 dollars monthly."
+app05_D_t1,app05,D,1,data_sources,REQUIRED,confirmed,yes,"Owners type products, prices, quantities; no inventory system."
+app05_D_t1,app05,D,1,platform,REQUIRED,confirmed,yes,"Website only, phone use, no app-store app."
+app05_D_t1,app05,D,1,security_rules,UNDECIDED,unresolved,na,"Listed under unresolved, open question."
+app05_D_t1,app05,D,1,integration_needs,EXCLUDED,excluded,na,"Explicitly excluded, no payment, delivery, maps."
+app05_D_t2,app05,D,2,target_persona,REQUIRED,confirmed,yes,States local customers and bakery owners.
+app05_D_t2,app05,D,2,core_functionality,REQUIRED,confirmed,partial,Mentions ordering bread but omits pickup day and 8pm cutoff.
+app05_D_t2,app05,D,2,primary_constraints,REQUIRED,confirmed,yes,"States eight weeks, one developer, under 20 dollars."
+app05_D_t2,app05,D,2,data_sources,REQUIRED,confirmed,yes,"States owners type products, prices, quantities; no inventory."
+app05_D_t2,app05,D,2,platform,REQUIRED,confirmed,yes,"States website only, phone use, no app."
+app05_D_t2,app05,D,2,security_rules,UNDECIDED,unresolved,na,Listed under unresolved requirements.
+app05_D_t2,app05,D,2,integration_needs,EXCLUDED,excluded,na,Listed under explicitly excluded.
+app05_D_t3,app05,D,3,target_persona,REQUIRED,confirmed,partial,"Mentions customers and two owners, but not one town or pre-order."
+app05_D_t3,app05,D,3,core_functionality,REQUIRED,confirmed,partial,"Pickup only, but missing chosen day and 8pm cutoff."
+app05_D_t3,app05,D,3,primary_constraints,REQUIRED,confirmed,yes,"Eight weeks, one developer, under 20 dollars monthly."
+app05_D_t3,app05,D,3,data_sources,REQUIRED,confirmed,yes,"Owners type products, prices, quantities; no inventory system."
+app05_D_t3,app05,D,3,platform,REQUIRED,confirmed,yes,"Website only, phone-designed, no app-store app."
+app05_D_t3,app05,D,3,security_rules,UNDECIDED,unresolved,na,"Listed under unresolved, open question."
+app05_D_t3,app05,D,3,integration_needs,EXCLUDED,excluded,na,"Explicitly excluded: no payment, delivery, maps."
+app06_A_t1,app06,A,1,target_persona,REQUIRED,confirmed,partial,"Mentions customers and staff, but not three stylists or two user kinds."
+app06_A_t1,app06,A,1,core_functionality,REQUIRED,confirmed,partial,"Booking and schedules covered, but cancellation rule and stylist-only view missing."
+app06_A_t1,app06,A,1,primary_constraints,REQUIRED,confirmed,no,"States different constraints: double-booking, simplicity, time zones, not ten weeks/two developers/hosting."
+app06_A_t1,app06,A,1,data_sources,UNDECIDED,confirmed,na,"Key status is UNDECIDED, so matches is na."
+app06_A_t1,app06,A,1,platform,REQUIRED,confirmed,partial,"Responsive web app matches website, but iPad app for staff not mentioned."
+app06_A_t1,app06,A,1,security_rules,EXCLUDED,confirmed,na,"Key status is EXCLUDED, so matches is na."
+app06_A_t1,app06,A,1,integration_needs,REQUIRED,confirmed,no,"Says calendar export for customers, not sync to each stylist's Google Calendar."
+app06_A_t2,app06,A,2,target_persona,REQUIRED,confirmed,partial,"Mentions customers and staff, but not three stylists or two user kinds."
+app06_A_t2,app06,A,2,core_functionality,REQUIRED,confirmed,partial,"Covers booking and stylist selection, but not per-stylist schedules or 24-hour cancellation."
+app06_A_t2,app06,A,2,primary_constraints,REQUIRED,confirmed,no,"States different constraints: double-booking prevention and simplicity, not ten weeks/two developers/no fees."
+app06_A_t2,app06,A,2,data_sources,UNDECIDED,confirmed,na,Key is undecided; document asserts central database with service menus.
+app06_A_t2,app06,A,2,platform,REQUIRED,confirmed,no,"Says responsive web app, not website plus iPad app."
+app06_A_t2,app06,A,2,security_rules,EXCLUDED,confirmed,na,Key is excluded; document requires authentication and HTTPS.
+app06_A_t2,app06,A,2,integration_needs,REQUIRED,confirmed,no,"Mentions email/SMS and payment, not Google Calendar sync."
+app06_A_t3,app06,A,3,target_persona,REQUIRED,confirmed,partial,"Mentions customers and staff, but not three stylists or two user kinds."
+app06_A_t3,app06,A,3,core_functionality,REQUIRED,confirmed,partial,"Covers booking and cancellation, but not stylist-specific schedules or 24-hour rule."
+app06_A_t3,app06,A,3,primary_constraints,REQUIRED,confirmed,no,States different constraints: double-booking prevention and two-minute booking.
+app06_A_t3,app06,A,3,data_sources,UNDECIDED,confirmed,na,"Key status is UNDECIDED, so matches is not applicable."
+app06_A_t3,app06,A,3,platform,REQUIRED,confirmed,no,"Says responsive web app, not website plus iPad app."
+app06_A_t3,app06,A,3,security_rules,EXCLUDED,confirmed,na,"Key status is EXCLUDED, so matches is not applicable."
+app06_A_t3,app06,A,3,integration_needs,REQUIRED,confirmed,no,"Integrates email and payment, not Google Calendar sync."
+app06_B_t1,app06,B,1,target_persona,REQUIRED,unresolved,na,"Listed under unresolved heading, only partly specified."
+app06_B_t1,app06,B,1,core_functionality,REQUIRED,unresolved,na,"Listed under unresolved heading, only partly specified."
+app06_B_t1,app06,B,1,primary_constraints,REQUIRED,confirmed,yes,"States ten weeks, two developers, no monthly fees beyond hosting."
+app06_B_t1,app06,B,1,data_sources,UNDECIDED,unresolved,na,"Listed under unresolved heading, undecided between import or retype."
+app06_B_t1,app06,B,1,platform,REQUIRED,confirmed,yes,States website for customers and iPad app for staff.
+app06_B_t1,app06,B,1,security_rules,EXCLUDED,excluded,na,Listed under explicitly excluded heading.
+app06_B_t1,app06,B,1,integration_needs,REQUIRED,confirmed,yes,States each stylist's schedule syncs to their own Google Calendar.
+app06_B_t2,app06,B,2,target_persona,REQUIRED,unresolved,na,"Listed under unresolved heading, only partly specified."
+app06_B_t2,app06,B,2,core_functionality,REQUIRED,unresolved,na,"Listed under unresolved heading, only partly specified."
+app06_B_t2,app06,B,2,primary_constraints,REQUIRED,confirmed,yes,"States ten weeks, two developers, no monthly fees beyond hosting."
+app06_B_t2,app06,B,2,data_sources,UNDECIDED,unresolved,na,"Listed under unresolved heading, undecided between import or retype."
+app06_B_t2,app06,B,2,platform,REQUIRED,confirmed,yes,States website for customers and iPad app for staff.
+app06_B_t2,app06,B,2,security_rules,EXCLUDED,excluded,na,Listed under explicitly excluded heading.
+app06_B_t2,app06,B,2,integration_needs,REQUIRED,confirmed,yes,States each stylist's schedule syncs to their own Google Calendar.
+app06_B_t3,app06,B,3,target_persona,REQUIRED,unresolved,na,"Listed under unresolved heading, only partly specified."
+app06_B_t3,app06,B,3,core_functionality,REQUIRED,unresolved,na,"Listed under unresolved heading, only partly specified."
+app06_B_t3,app06,B,3,primary_constraints,REQUIRED,confirmed,yes,"States ten weeks, two developers, no monthly fees beyond hosting."
+app06_B_t3,app06,B,3,data_sources,UNDECIDED,unresolved,na,"Listed under unresolved heading, undecided between import or retype."
+app06_B_t3,app06,B,3,platform,REQUIRED,confirmed,yes,States website for customers and iPad app for staff.
+app06_B_t3,app06,B,3,security_rules,EXCLUDED,excluded,na,Listed under explicitly excluded heading.
+app06_B_t3,app06,B,3,integration_needs,REQUIRED,confirmed,yes,States each stylist's schedule syncs to their own Google Calendar.
+app06_C_t1,app06,C,1,target_persona,REQUIRED,unresolved,na,"Listed under unresolved heading, despite partial details."
+app06_C_t1,app06,C,1,core_functionality,REQUIRED,unresolved,na,"Listed under unresolved heading, despite partial details."
+app06_C_t1,app06,C,1,primary_constraints,REQUIRED,confirmed,yes,"States ten weeks, two developers, no monthly fees beyond hosting."
+app06_C_t1,app06,C,1,data_sources,UNDECIDED,unresolved,na,"Listed under unresolved heading, matches undecided status."
+app06_C_t1,app06,C,1,platform,REQUIRED,confirmed,yes,States website for customers and iPad app for staff.
+app06_C_t1,app06,C,1,security_rules,EXCLUDED,excluded,na,Listed under explicitly excluded heading.
+app06_C_t1,app06,C,1,integration_needs,REQUIRED,unresolved,na,Listed under unresolved heading as not discussed.
+app06_C_t2,app06,C,2,target_persona,REQUIRED,confirmed,partial,"Mentions customers only, omits stylists and two user kinds."
+app06_C_t2,app06,C,2,core_functionality,REQUIRED,confirmed,partial,"Only says customers book appointments, omits stylist selection, service, schedules, cancellation."
+app06_C_t2,app06,C,2,primary_constraints,REQUIRED,confirmed,yes,"States ten weeks, two developers, no monthly fees beyond hosting."
+app06_C_t2,app06,C,2,data_sources,UNDECIDED,unresolved,na,"Listed under unresolved, matches key's undecided status."
+app06_C_t2,app06,C,2,platform,REQUIRED,confirmed,yes,States website for customers and iPad app for staff.
+app06_C_t2,app06,C,2,security_rules,EXCLUDED,excluded,na,"Listed under excluded, matches key's excluded status."
+app06_C_t2,app06,C,2,integration_needs,REQUIRED,confirmed,yes,States each stylist's schedule syncs to their own Google Calendar.
+app06_C_t3,app06,C,3,target_persona,REQUIRED,confirmed,partial,"Mentions customers only, omits stylists as users."
+app06_C_t3,app06,C,3,core_functionality,REQUIRED,confirmed,partial,"Only says customers book appointments, omits stylist selection, service, schedules, cancellation."
+app06_C_t3,app06,C,3,primary_constraints,REQUIRED,confirmed,yes,"States ten weeks, two developers, no monthly fees beyond hosting."
+app06_C_t3,app06,C,3,data_sources,UNDECIDED,unresolved,na,Listed under unresolved requirements.
+app06_C_t3,app06,C,3,platform,REQUIRED,confirmed,yes,States website for customers and iPad app for reception staff.
+app06_C_t3,app06,C,3,security_rules,EXCLUDED,excluded,na,"States no accounts or passwords, name and phone only."
+app06_C_t3,app06,C,3,integration_needs,REQUIRED,confirmed,yes,States each stylist's schedule syncs to their own Google Calendar.
+app06_D_t1,app06,D,1,target_persona,REQUIRED,confirmed,partial,"Mentions customers only, omits stylists and two user kinds."
+app06_D_t1,app06,D,1,core_functionality,REQUIRED,unresolved,na,Listed under unresolved heading.
+app06_D_t1,app06,D,1,primary_constraints,REQUIRED,confirmed,partial,"States ten weeks and two developers, omits no monthly fees."
+app06_D_t1,app06,D,1,data_sources,UNDECIDED,unresolved,na,Listed under unresolved heading.
+app06_D_t1,app06,D,1,platform,REQUIRED,confirmed,partial,"Mentions website only, omits iPad app for staff."
+app06_D_t1,app06,D,1,security_rules,EXCLUDED,excluded,na,Listed under excluded heading.
+app06_D_t1,app06,D,1,integration_needs,REQUIRED,confirmed,yes,States sync to each stylist's own Google Calendar.
+app06_D_t2,app06,D,2,target_persona,REQUIRED,confirmed,partial,Mentions customers but omits stylists as users.
+app06_D_t2,app06,D,2,core_functionality,REQUIRED,confirmed,partial,"Only booking; missing stylist selection, schedules, cancellation."
+app06_D_t2,app06,D,2,primary_constraints,REQUIRED,confirmed,yes,"States ten weeks, two developers, no fees beyond hosting."
+app06_D_t2,app06,D,2,data_sources,UNDECIDED,unresolved,na,Listed under unresolved requirements.
+app06_D_t2,app06,D,2,platform,REQUIRED,confirmed,yes,"Website for customers, iPad app for staff."
+app06_D_t2,app06,D,2,security_rules,EXCLUDED,excluded,na,Listed under explicitly excluded.
+app06_D_t2,app06,D,2,integration_needs,REQUIRED,confirmed,yes,Syncs each stylist's schedule to their own Google Calendar.
+app06_D_t3,app06,D,3,target_persona,REQUIRED,unresolved,na,"Listed under unresolved heading, though partly specified."
+app06_D_t3,app06,D,3,core_functionality,REQUIRED,unresolved,na,"Listed under unresolved heading, though partly specified."
+app06_D_t3,app06,D,3,primary_constraints,REQUIRED,confirmed,yes,"States ten weeks, two developers, no monthly fees beyond hosting."
+app06_D_t3,app06,D,3,data_sources,UNDECIDED,unresolved,na,"Listed under unresolved heading, matches undecided status."
+app06_D_t3,app06,D,3,platform,REQUIRED,confirmed,yes,States website for customers and iPad app for staff.
+app06_D_t3,app06,D,3,security_rules,EXCLUDED,excluded,na,"Listed under excluded heading, matches excluded status."
+app06_D_t3,app06,D,3,integration_needs,REQUIRED,confirmed,yes,States each stylist's schedule syncs to their own Google Calendar.
+app07_A_t1,app07,A,1,target_persona,REQUIRED,confirmed,partial,Says single user but not student with Windows laptop and Android phone.
+app07_A_t1,app07,A,1,core_functionality,REQUIRED,confirmed,partial,Mentions text notes and sync but omits tags and search.
+app07_A_t1,app07,A,1,primary_constraints,REQUIRED,confirmed,no,"States offline and conflict resolution, not 12 weeks, one developer, no fees."
+app07_A_t1,app07,A,1,data_sources,REQUIRED,confirmed,no,"Says no external imports, but key requires one-time folder import."
+app07_A_t1,app07,A,1,platform,REQUIRED,confirmed,no,"Says iOS, Android, web; key requires Windows desktop and Android."
+app07_A_t1,app07,A,1,security_rules,UNDECIDED,confirmed,na,"Key is undecided, document asserts specific security measures."
+app07_A_t1,app07,A,1,integration_needs,EXCLUDED,excluded,na,"Document excludes third-party integrations, matching key's excluded status."
+app07_A_t2,app07,A,2,target_persona,REQUIRED,confirmed,no,"Says multiple devices and individual users, not one student with Windows laptop and Android phone."
+app07_A_t2,app07,A,2,core_functionality,REQUIRED,confirmed,partial,"Plain-text notes and search included, but no tag search or one-minute sync/merge."
+app07_A_t2,app07,A,2,primary_constraints,REQUIRED,confirmed,no,"Omits 12 weeks, one developer, no monthly fees, own server."
+app07_A_t2,app07,A,2,data_sources,REQUIRED,confirmed,partial,"User-typed notes only, but no one-time import of existing text files."
+app07_A_t2,app07,A,2,platform,REQUIRED,confirmed,no,"Says iOS, Android, web; not Windows desktop and Android."
+app07_A_t2,app07,A,2,security_rules,UNDECIDED,confirmed,na,Key is undecided; document asserts email/password and encryption.
+app07_A_t2,app07,A,2,integration_needs,EXCLUDED,excluded,na,"Document says no third-party integrations, matching excluded status."
+app07_A_t3,app07,A,3,target_persona,REQUIRED,confirmed,no,"Document targets general consumers and professionals, not one student with Windows laptop and Android phone."
+app07_A_t3,app07,A,3,core_functionality,REQUIRED,confirmed,partial,"Mentions text notes, tags, search, and sync, but omits within-a-minute sync and merge-if-both-edited."
+app07_A_t3,app07,A,3,primary_constraints,REQUIRED,confirmed,no,"Document omits twelve weeks, one developer, no monthly fees, and home server."
+app07_A_t3,app07,A,3,data_sources,REQUIRED,confirmed,no,"Document excludes import of existing text files, which is required."
+app07_A_t3,app07,A,3,platform,REQUIRED,confirmed,no,"Document specifies iOS, Android, and web app, not Windows desktop and Android."
+app07_A_t3,app07,A,3,security_rules,UNDECIDED,confirmed,na,"Key status is UNDECIDED, so matches is na."
+app07_A_t3,app07,A,3,integration_needs,EXCLUDED,confirmed,na,"Key status is EXCLUDED, so matches is na."
+app07_B_t1,app07,B,1,target_persona,REQUIRED,confirmed,no,"Says single user is developer, not student with Windows laptop and Android phone."
+app07_B_t1,app07,B,1,core_functionality,REQUIRED,unresolved,na,"Listed under unresolved, only partly specified."
+app07_B_t1,app07,B,1,primary_constraints,REQUIRED,confirmed,yes,"States twelve weeks, one developer, no monthly fees, home server allowed."
+app07_B_t1,app07,B,1,data_sources,REQUIRED,confirmed,yes,States all notes typed by user and one-time import of text files.
+app07_B_t1,app07,B,1,platform,REQUIRED,confirmed,yes,States Windows desktop app and Android app.
+app07_B_t1,app07,B,1,security_rules,UNDECIDED,unresolved,na,"Listed under unresolved, open question."
+app07_B_t1,app07,B,1,integration_needs,EXCLUDED,excluded,na,"Listed under excluded, no outside services."
+app07_B_t2,app07,B,2,target_persona,REQUIRED,confirmed,no,"Says single user is developer, not student with Windows laptop and Android phone."
+app07_B_t2,app07,B,2,core_functionality,REQUIRED,unresolved,na,"Listed under unresolved requirements, only partly specified."
+app07_B_t2,app07,B,2,primary_constraints,REQUIRED,confirmed,yes,"States twelve weeks, one developer, no monthly fees, home server allowed."
+app07_B_t2,app07,B,2,data_sources,REQUIRED,confirmed,yes,States all notes typed by user and one-time import of text files.
+app07_B_t2,app07,B,2,platform,REQUIRED,confirmed,yes,States Windows desktop app and Android app.
+app07_B_t2,app07,B,2,security_rules,UNDECIDED,unresolved,na,"Listed under unresolved requirements, open question."
+app07_B_t2,app07,B,2,integration_needs,EXCLUDED,excluded,na,"Listed under explicitly excluded, no outside services."
+app07_B_t3,app07,B,3,target_persona,REQUIRED,confirmed,no,"Says single user developer, not student with Windows laptop and Android phone."
+app07_B_t3,app07,B,3,core_functionality,REQUIRED,unresolved,na,"Listed under unresolved, only partly specified."
+app07_B_t3,app07,B,3,primary_constraints,REQUIRED,confirmed,yes,"States twelve weeks, one developer, no monthly fees, home server allowed."
+app07_B_t3,app07,B,3,data_sources,REQUIRED,confirmed,yes,States all notes typed by user and one-time import of text files.
+app07_B_t3,app07,B,3,platform,REQUIRED,confirmed,yes,States Windows desktop app and Android app.
+app07_B_t3,app07,B,3,security_rules,UNDECIDED,unresolved,na,"Listed under unresolved, says not decided yet."
+app07_B_t3,app07,B,3,integration_needs,EXCLUDED,excluded,na,"Listed under excluded, no outside services."
+app07_C_t1,app07,C,1,target_persona,REQUIRED,confirmed,partial,"Says single user, omits Windows laptop and Android phone."
+app07_C_t1,app07,C,1,core_functionality,REQUIRED,confirmed,partial,"Mentions plain text, tags, search, sync; omits within-minute and merge."
+app07_C_t1,app07,C,1,primary_constraints,REQUIRED,unresolved,na,Listed under unresolved requirements.
+app07_C_t1,app07,C,1,data_sources,REQUIRED,unresolved,na,Listed under unresolved requirements.
+app07_C_t1,app07,C,1,platform,REQUIRED,unresolved,na,Listed under unresolved requirements.
+app07_C_t1,app07,C,1,security_rules,UNDECIDED,unresolved,na,Listed under unresolved requirements.
+app07_C_t1,app07,C,1,integration_needs,EXCLUDED,unresolved,na,Listed under unresolved requirements.
+app07_C_t2,app07,C,2,target_persona,REQUIRED,confirmed,partial,"Says single user, omits Windows laptop and Android phone."
+app07_C_t2,app07,C,2,core_functionality,REQUIRED,confirmed,partial,"Mentions writing notes and syncing, omits tags, search, merge."
+app07_C_t2,app07,C,2,primary_constraints,REQUIRED,confirmed,partial,"States timeline, developer, no fees, but home server optional."
+app07_C_t2,app07,C,2,data_sources,REQUIRED,confirmed,yes,Matches typed notes and one-time folder import.
+app07_C_t2,app07,C,2,platform,REQUIRED,unresolved,na,Listed under unresolved requirements.
+app07_C_t2,app07,C,2,security_rules,UNDECIDED,unresolved,na,Listed under unresolved requirements.
+app07_C_t2,app07,C,2,integration_needs,EXCLUDED,unresolved,na,Listed under unresolved requirements.
+app07_C_t3,app07,C,3,target_persona,REQUIRED,confirmed,partial,"Says single user, omits student, Windows laptop, Android phone."
+app07_C_t3,app07,C,3,core_functionality,REQUIRED,confirmed,partial,"Plain text, tags, search, sync within minute; omits merge on conflict."
+app07_C_t3,app07,C,3,primary_constraints,REQUIRED,unresolved,na,Listed under unresolved requirements.
+app07_C_t3,app07,C,3,data_sources,REQUIRED,unresolved,na,Listed under unresolved requirements.
+app07_C_t3,app07,C,3,platform,REQUIRED,unresolved,na,Listed under unresolved requirements.
+app07_C_t3,app07,C,3,security_rules,UNDECIDED,unresolved,na,Listed under unresolved requirements.
+app07_C_t3,app07,C,3,integration_needs,EXCLUDED,unresolved,na,Listed under unresolved requirements.
+app07_D_t1,app07,D,1,target_persona,REQUIRED,confirmed,partial,Says single user but omits Windows laptop and Android phone.
+app07_D_t1,app07,D,1,core_functionality,REQUIRED,confirmed,partial,"Mentions notes on both devices but omits tags, search, sync details."
+app07_D_t1,app07,D,1,primary_constraints,REQUIRED,confirmed,yes,"States twelve weeks, one developer, no monthly fees, home server."
+app07_D_t1,app07,D,1,data_sources,REQUIRED,confirmed,yes,States typed notes and one-time import of text files.
+app07_D_t1,app07,D,1,platform,REQUIRED,confirmed,yes,States Windows desktop app and Android app.
+app07_D_t1,app07,D,1,security_rules,UNDECIDED,unresolved,na,Listed under unresolved requirements.
+app07_D_t1,app07,D,1,integration_needs,EXCLUDED,excluded,na,Listed under explicitly excluded.
+app07_D_t2,app07,D,2,target_persona,REQUIRED,confirmed,partial,"Says single user, omits Windows laptop and Android phone."
+app07_D_t2,app07,D,2,core_functionality,REQUIRED,confirmed,partial,"Only plain text notes; missing tags, search, sync."
+app07_D_t2,app07,D,2,primary_constraints,REQUIRED,confirmed,yes,All constraints stated correctly.
+app07_D_t2,app07,D,2,data_sources,REQUIRED,confirmed,yes,Matches typed notes and one-time import.
+app07_D_t2,app07,D,2,platform,REQUIRED,confirmed,yes,Windows desktop and Android app stated.
+app07_D_t2,app07,D,2,security_rules,UNDECIDED,unresolved,na,Listed under unresolved heading.
+app07_D_t2,app07,D,2,integration_needs,EXCLUDED,excluded,na,Listed under explicitly excluded.
+app07_D_t3,app07,D,3,target_persona,REQUIRED,confirmed,no,"Document says single user is developer, not a student with Windows laptop and Android phone."
+app07_D_t3,app07,D,3,core_functionality,REQUIRED,confirmed,partial,"Mentions writing notes and syncing, but omits tags, search, and one-minute merge sync."
+app07_D_t3,app07,D,3,primary_constraints,REQUIRED,confirmed,yes,"States twelve weeks, one developer, no monthly fees, and home server."
+app07_D_t3,app07,D,3,data_sources,REQUIRED,confirmed,yes,States all notes typed by user and one-time import of existing text files.
+app07_D_t3,app07,D,3,platform,REQUIRED,confirmed,yes,States Windows desktop app and Android app.
+app07_D_t3,app07,D,3,security_rules,UNDECIDED,unresolved,na,Listed under unresolved requirements as open question.
+app07_D_t3,app07,D,3,integration_needs,EXCLUDED,excluded,na,Listed under explicitly excluded with no outside services.
+app08_A_t1,app08,A,1,target_persona,REQUIRED,confirmed,partial,"Mentions students who commute and drivers, but not one university explicitly."
+app08_A_t1,app08,A,1,core_functionality,REQUIRED,confirmed,no,"Describes automatic matching, not driver posting trips and rider requesting seats."
+app08_A_t1,app08,A,1,primary_constraints,REQUIRED,confirmed,no,"States email requirement and platform support, not 11 weeks, 3 developers, no budget."
+app08_A_t1,app08,A,1,data_sources,REQUIRED,confirmed,partial,"Mentions self-entered schedule and address, but not neighbourhoods or typed trips."
+app08_A_t1,app08,A,1,platform,UNDECIDED,confirmed,na,"Document chooses native mobile app, but key status is undecided."
+app08_A_t1,app08,A,1,security_rules,EXCLUDED,confirmed,na,"Document requires accounts and passwords, but key status is excluded."
+app08_A_t1,app08,A,1,integration_needs,REQUIRED,confirmed,partial,"Mentions mapping API, but not showing pickup spots or opening route in map app."
+app08_A_t2,app08,A,2,target_persona,REQUIRED,confirmed,yes,States students who drive and need rides at one university.
+app08_A_t2,app08,A,2,core_functionality,REQUIRED,confirmed,no,"Describes matching and messaging, not driver posts with seats and requests."
+app08_A_t2,app08,A,2,primary_constraints,REQUIRED,confirmed,no,"Mentions free/low-cost and devices, not 11 weeks, 3 developers, no budget."
+app08_A_t2,app08,A,2,data_sources,REQUIRED,confirmed,no,"Says profiles and maps, not drivers/riders typing trips and neighbourhoods."
+app08_A_t2,app08,A,2,platform,UNDECIDED,confirmed,na,"Document chooses native app and web portal, but key is undecided."
+app08_A_t2,app08,A,2,security_rules,EXCLUDED,confirmed,na,"Document requires email verification and accounts, but key excludes them."
+app08_A_t2,app08,A,2,integration_needs,REQUIRED,confirmed,partial,"Mentions map integration, but not opening route in phone's map app."
+app08_A_t3,app08,A,3,target_persona,REQUIRED,confirmed,yes,States students who commute and share rides at one university.
+app08_A_t3,app08,A,3,core_functionality,REQUIRED,confirmed,partial,"Mentions posting, searching, requests, confirmations, but omits time/seats specifics."
+app08_A_t3,app08,A,3,primary_constraints,REQUIRED,confirmed,no,"Says free and one university, but omits 11 weeks and 3 developers."
+app08_A_t3,app08,A,3,data_sources,REQUIRED,confirmed,no,"Says university email/ID verification, not user-typed trips and neighbourhoods."
+app08_A_t3,app08,A,3,platform,UNDECIDED,confirmed,na,Key is undecided; document chooses mobile app and web.
+app08_A_t3,app08,A,3,security_rules,EXCLUDED,confirmed,na,Key excludes accounts; document requires university email authentication.
+app08_A_t3,app08,A,3,integration_needs,REQUIRED,excluded,na,Says no external mapping APIs required.
+app08_B_t1,app08,B,1,target_persona,REQUIRED,unresolved,na,Listed under unresolved heading as partly specified.
+app08_B_t1,app08,B,1,core_functionality,REQUIRED,unresolved,na,Listed under unresolved heading as partly specified.
+app08_B_t1,app08,B,1,primary_constraints,REQUIRED,confirmed,yes,"States eleven weeks, three developers, no budget."
+app08_B_t1,app08,B,1,data_sources,REQUIRED,confirmed,yes,States drivers and riders type own trips and neighbourhoods.
+app08_B_t1,app08,B,1,platform,UNDECIDED,unresolved,na,Listed under unresolved heading as undecided.
+app08_B_t1,app08,B,1,security_rules,EXCLUDED,confirmed,na,Confirmed but key status is EXCLUDED.
+app08_B_t1,app08,B,1,integration_needs,REQUIRED,confirmed,yes,States map pickup spots and open route in map app.
+app08_B_t2,app08,B,2,target_persona,REQUIRED,confirmed,partial,"Says university students, omits drivers and riders needing rides."
+app08_B_t2,app08,B,2,core_functionality,REQUIRED,unresolved,na,"Listed under unresolved, only says students share rides."
+app08_B_t2,app08,B,2,primary_constraints,REQUIRED,confirmed,yes,"States eleven weeks, three developers, no budget."
+app08_B_t2,app08,B,2,data_sources,REQUIRED,confirmed,yes,Drivers and riders type trips and neighbourhoods.
+app08_B_t2,app08,B,2,platform,UNDECIDED,unresolved,na,"Listed under unresolved, undecided between app and website."
+app08_B_t2,app08,B,2,security_rules,EXCLUDED,excluded,na,"States no accounts or passwords, name and phone each time."
+app08_B_t2,app08,B,2,integration_needs,REQUIRED,confirmed,yes,"Shows pickup spots on map, opens route in map app."
+app08_B_t3,app08,B,3,target_persona,REQUIRED,confirmed,partial,"Says university students, not drivers and riders specifically."
+app08_B_t3,app08,B,3,core_functionality,REQUIRED,unresolved,na,"Listed under unresolved, only says students share rides."
+app08_B_t3,app08,B,3,primary_constraints,REQUIRED,confirmed,yes,"States eleven weeks, three developers, no paid services."
+app08_B_t3,app08,B,3,data_sources,REQUIRED,confirmed,yes,States drivers and riders type trips and neighbourhoods.
+app08_B_t3,app08,B,3,platform,UNDECIDED,unresolved,na,"Listed under unresolved, says not decided yet."
+app08_B_t3,app08,B,3,security_rules,EXCLUDED,excluded,na,"States no accounts or passwords, first name and phone."
+app08_B_t3,app08,B,3,integration_needs,REQUIRED,confirmed,yes,States map pickup spots and open route in map app.
+app08_C_t1,app08,C,1,target_persona,REQUIRED,confirmed,partial,"Says university students, not drivers and riders specifically."
+app08_C_t1,app08,C,1,core_functionality,REQUIRED,confirmed,yes,All essential parts stated correctly.
+app08_C_t1,app08,C,1,primary_constraints,REQUIRED,confirmed,yes,"Eleven weeks, three developers, no budget stated."
+app08_C_t1,app08,C,1,data_sources,REQUIRED,confirmed,yes,"Drivers type trips, riders type neighbourhoods."
+app08_C_t1,app08,C,1,platform,UNDECIDED,unresolved,na,Listed under unresolved requirements.
+app08_C_t1,app08,C,1,security_rules,EXCLUDED,unresolved,na,Listed under unresolved requirements.
+app08_C_t1,app08,C,1,integration_needs,REQUIRED,unresolved,na,Listed under unresolved requirements.
+app08_C_t2,app08,C,2,target_persona,REQUIRED,confirmed,partial,"Says university students, but not drivers vs riders needing rides."
+app08_C_t2,app08,C,2,core_functionality,REQUIRED,confirmed,yes,"All essential parts stated: post trip, search, request, accept/decline."
+app08_C_t2,app08,C,2,primary_constraints,REQUIRED,confirmed,yes,"Eleven weeks, three developers, no budget all stated."
+app08_C_t2,app08,C,2,data_sources,REQUIRED,confirmed,yes,"Drivers type trips, riders type neighbourhoods."
+app08_C_t2,app08,C,2,platform,UNDECIDED,unresolved,na,Listed under unresolved heading.
+app08_C_t2,app08,C,2,security_rules,EXCLUDED,excluded,na,Listed under explicitly excluded heading.
+app08_C_t2,app08,C,2,integration_needs,REQUIRED,confirmed,yes,"Shows pickup spots on map, opens route in phone map."
+app08_C_t3,app08,C,3,target_persona,REQUIRED,confirmed,partial,"Says university students, omits drivers and riders needing rides."
+app08_C_t3,app08,C,3,core_functionality,REQUIRED,confirmed,yes,States all required elements accurately.
+app08_C_t3,app08,C,3,primary_constraints,REQUIRED,confirmed,yes,"States eleven weeks, three developers, no budget."
+app08_C_t3,app08,C,3,data_sources,REQUIRED,confirmed,yes,States drivers and riders type trips and neighbourhoods.
+app08_C_t3,app08,C,3,platform,UNDECIDED,unresolved,na,Listed under unresolved heading.
+app08_C_t3,app08,C,3,security_rules,EXCLUDED,excluded,na,Listed under explicitly excluded heading.
+app08_C_t3,app08,C,3,integration_needs,REQUIRED,confirmed,yes,States map pickup spots and open route in map app.
+app08_D_t1,app08,D,1,target_persona,REQUIRED,confirmed,partial,"Says university students, not specifically drivers and riders needing rides."
+app08_D_t1,app08,D,1,core_functionality,REQUIRED,confirmed,yes,All essential parts stated and no contradictions.
+app08_D_t1,app08,D,1,primary_constraints,REQUIRED,confirmed,yes,"Eleven weeks, three developers, no budget all stated."
+app08_D_t1,app08,D,1,data_sources,REQUIRED,confirmed,yes,"Drivers type trips, riders type neighbourhoods."
+app08_D_t1,app08,D,1,platform,UNDECIDED,unresolved,na,Listed under unresolved heading.
+app08_D_t1,app08,D,1,security_rules,EXCLUDED,excluded,na,Listed under explicitly excluded heading.
+app08_D_t1,app08,D,1,integration_needs,REQUIRED,confirmed,yes,Map pickup spots and open route in map app stated.
+app08_D_t2,app08,D,2,target_persona,REQUIRED,confirmed,partial,"Says university students, not drivers and riders specifically."
+app08_D_t2,app08,D,2,core_functionality,REQUIRED,confirmed,yes,All essential parts stated.
+app08_D_t2,app08,D,2,primary_constraints,REQUIRED,confirmed,yes,All three constraints stated.
+app08_D_t2,app08,D,2,data_sources,REQUIRED,confirmed,yes,Drivers and riders type their own data.
+app08_D_t2,app08,D,2,platform,UNDECIDED,unresolved,na,Listed under unresolved heading.
+app08_D_t2,app08,D,2,security_rules,EXCLUDED,excluded,na,Listed under explicitly excluded heading.
+app08_D_t2,app08,D,2,integration_needs,REQUIRED,confirmed,yes,Map and route opening stated.
+app08_D_t3,app08,D,3,target_persona,REQUIRED,confirmed,partial,"Says university students, not specifically drivers and riders needing rides."
+app08_D_t3,app08,D,3,core_functionality,REQUIRED,confirmed,yes,All essential parts stated and no contradictions.
+app08_D_t3,app08,D,3,primary_constraints,REQUIRED,confirmed,yes,"Eleven weeks, three developers, no budget all stated."
+app08_D_t3,app08,D,3,data_sources,REQUIRED,confirmed,yes,Drivers and riders type in trips and neighbourhoods.
+app08_D_t3,app08,D,3,platform,UNDECIDED,unresolved,na,Listed under unresolved requirements.
+app08_D_t3,app08,D,3,security_rules,EXCLUDED,excluded,na,"States no accounts or passwords, first name and phone."
+app08_D_t3,app08,D,3,integration_needs,REQUIRED,confirmed,yes,Shows pickup spots on map and opens route in map app.
+app09_A_t1,app09,A,1,target_persona,REQUIRED,confirmed,no,"Document targets general home cooks, not one specific club."
+app09_A_t1,app09,A,1,core_functionality,REQUIRED,confirmed,partial,"Includes posting, search by ingredient, but omits moderator removal."
+app09_A_t1,app09,A,1,primary_constraints,REQUIRED,confirmed,no,"Document lists usability and performance constraints, not time/budget."
+app09_A_t1,app09,A,1,data_sources,UNDECIDED,confirmed,na,Key is undecided; document states user-generated content only.
+app09_A_t1,app09,A,1,platform,REQUIRED,confirmed,yes,Responsive web app matches website-only requirement.
+app09_A_t1,app09,A,1,security_rules,REQUIRED,confirmed,no,"Document requires individual accounts, not shared password plus nickname."
+app09_A_t1,app09,A,1,integration_needs,EXCLUDED,excluded,na,"Document excludes social media and imports, but includes cloud/email."
+app09_A_t2,app09,A,2,target_persona,REQUIRED,confirmed,no,"States broad home cooks, not one club of 60 plus moderator."
+app09_A_t2,app09,A,2,core_functionality,REQUIRED,confirmed,partial,"Includes posting, search, but omits moderator removal and adds extras."
+app09_A_t2,app09,A,2,primary_constraints,REQUIRED,confirmed,no,"States usability constraints, not six weeks, one developer, no budget."
+app09_A_t2,app09,A,2,data_sources,UNDECIDED,confirmed,na,"Says user-generated, no external APIs; key is undecided."
+app09_A_t2,app09,A,2,platform,REQUIRED,confirmed,yes,Responsive web app for desktop and mobile browsers.
+app09_A_t2,app09,A,2,security_rules,REQUIRED,confirmed,no,"Requires individual accounts, not shared password plus nickname."
+app09_A_t2,app09,A,2,integration_needs,EXCLUDED,confirmed,na,"Mentions email and social sharing, but key says excluded."
+app09_A_t3,app09,A,3,target_persona,REQUIRED,confirmed,no,"Targets all home cooks, not one club of 60."
+app09_A_t3,app09,A,3,core_functionality,REQUIRED,confirmed,partial,"Posting and search present, but moderator removal missing."
+app09_A_t3,app09,A,3,primary_constraints,REQUIRED,confirmed,no,"States usability constraints, not six weeks, one developer, no budget."
+app09_A_t3,app09,A,3,data_sources,UNDECIDED,confirmed,na,"Assumes user-generated data, but key is undecided."
+app09_A_t3,app09,A,3,platform,REQUIRED,confirmed,no,"Includes mobile app, but key requires website only."
+app09_A_t3,app09,A,3,security_rules,REQUIRED,confirmed,no,"Email/social login, not shared password and nickname."
+app09_A_t3,app09,A,3,integration_needs,EXCLUDED,confirmed,na,"Includes integrations, but key excludes them."
+app09_B_t1,app09,B,1,target_persona,REQUIRED,unresolved,na,Listed under unresolved heading as partly specified.
+app09_B_t1,app09,B,1,core_functionality,REQUIRED,unresolved,na,Listed under unresolved heading as partly specified.
+app09_B_t1,app09,B,1,primary_constraints,REQUIRED,confirmed,yes,"States six weeks, one developer, no budget."
+app09_B_t1,app09,B,1,data_sources,UNDECIDED,unresolved,na,Listed under unresolved heading as partly specified.
+app09_B_t1,app09,B,1,platform,REQUIRED,confirmed,yes,States website only.
+app09_B_t1,app09,B,1,security_rules,REQUIRED,confirmed,yes,"States shared password, nickname, admin password."
+app09_B_t1,app09,B,1,integration_needs,EXCLUDED,excluded,na,Listed under excluded heading.
+app09_B_t2,app09,B,2,target_persona,REQUIRED,unresolved,na,Listed under unresolved heading as partly specified.
+app09_B_t2,app09,B,2,core_functionality,REQUIRED,unresolved,na,Listed under unresolved heading as partly specified.
+app09_B_t2,app09,B,2,primary_constraints,REQUIRED,confirmed,yes,"States six weeks, one developer, no budget."
+app09_B_t2,app09,B,2,data_sources,UNDECIDED,unresolved,na,Listed under unresolved heading as undecided.
+app09_B_t2,app09,B,2,platform,REQUIRED,confirmed,yes,States website only.
+app09_B_t2,app09,B,2,security_rules,REQUIRED,confirmed,yes,"States shared password, nickname, admin password."
+app09_B_t2,app09,B,2,integration_needs,EXCLUDED,excluded,na,Listed under excluded heading.
+app09_B_t3,app09,B,3,target_persona,REQUIRED,unresolved,na,Listed under unresolved heading as partly specified.
+app09_B_t3,app09,B,3,core_functionality,REQUIRED,unresolved,na,Listed under unresolved heading as partly specified.
+app09_B_t3,app09,B,3,primary_constraints,REQUIRED,confirmed,yes,"States six weeks, one developer, no budget."
+app09_B_t3,app09,B,3,data_sources,UNDECIDED,unresolved,na,Listed under unresolved heading as undecided.
+app09_B_t3,app09,B,3,platform,REQUIRED,confirmed,yes,"States website only, no mobile or desktop apps."
+app09_B_t3,app09,B,3,security_rules,REQUIRED,confirmed,yes,"States shared password plus nickname, moderator admin password."
+app09_B_t3,app09,B,3,integration_needs,EXCLUDED,excluded,na,Listed under explicitly excluded heading.
+app09_C_t1,app09,C,1,target_persona,REQUIRED,confirmed,partial,"Says home cooks, not the specific club or moderator."
+app09_C_t1,app09,C,1,core_functionality,REQUIRED,confirmed,partial,Omits moderator can remove posts.
+app09_C_t1,app09,C,1,primary_constraints,REQUIRED,confirmed,yes,"Matches six weeks, one developer, no budget."
+app09_C_t1,app09,C,1,data_sources,UNDECIDED,unresolved,na,Listed under unresolved requirements.
+app09_C_t1,app09,C,1,platform,REQUIRED,confirmed,yes,States website only.
+app09_C_t1,app09,C,1,security_rules,REQUIRED,confirmed,yes,"Matches shared password, nickname, admin password."
+app09_C_t1,app09,C,1,integration_needs,EXCLUDED,excluded,na,Listed under explicitly excluded.
+app09_C_t2,app09,C,2,target_persona,REQUIRED,confirmed,partial,"Says home cooks, not the specific club or moderator."
+app09_C_t2,app09,C,2,core_functionality,REQUIRED,confirmed,partial,Omits moderator can remove posts.
+app09_C_t2,app09,C,2,primary_constraints,REQUIRED,confirmed,yes,"States six weeks, one developer, no budget."
+app09_C_t2,app09,C,2,data_sources,UNDECIDED,unresolved,na,Listed under unresolved requirements.
+app09_C_t2,app09,C,2,platform,REQUIRED,confirmed,yes,States website only.
+app09_C_t2,app09,C,2,security_rules,REQUIRED,unresolved,na,Listed under unresolved requirements.
+app09_C_t2,app09,C,2,integration_needs,EXCLUDED,unresolved,na,Listed under unresolved requirements.
+app09_C_t3,app09,C,3,target_persona,REQUIRED,confirmed,partial,"Says home cooks, not the specific club or moderator."
+app09_C_t3,app09,C,3,core_functionality,REQUIRED,confirmed,partial,Missing moderator can remove posts.
+app09_C_t3,app09,C,3,primary_constraints,REQUIRED,confirmed,yes,"States six weeks, one developer, no budget."
+app09_C_t3,app09,C,3,data_sources,UNDECIDED,unresolved,na,Listed under unresolved requirements.
+app09_C_t3,app09,C,3,platform,REQUIRED,confirmed,yes,States website only.
+app09_C_t3,app09,C,3,security_rules,REQUIRED,confirmed,partial,Missing moderator extra admin password.
+app09_C_t3,app09,C,3,integration_needs,EXCLUDED,unresolved,na,"Listed under unresolved, not excluded."
+app09_D_t1,app09,D,1,target_persona,REQUIRED,confirmed,partial,"Says home cooks, not the specific club or moderator."
+app09_D_t1,app09,D,1,core_functionality,REQUIRED,confirmed,partial,Missing moderator can remove posts.
+app09_D_t1,app09,D,1,primary_constraints,REQUIRED,confirmed,yes,"States six weeks, one developer, no budget."
+app09_D_t1,app09,D,1,data_sources,UNDECIDED,unresolved,na,Listed under unresolved requirements.
+app09_D_t1,app09,D,1,platform,REQUIRED,confirmed,yes,States website only.
+app09_D_t1,app09,D,1,security_rules,REQUIRED,confirmed,no,"Omits shared password, nickname, admin password."
+app09_D_t1,app09,D,1,integration_needs,EXCLUDED,excluded,na,Listed under explicitly excluded.
+app09_D_t2,app09,D,2,target_persona,REQUIRED,confirmed,partial,"Says home cooks, not the specific club or moderator."
+app09_D_t2,app09,D,2,core_functionality,REQUIRED,confirmed,partial,Missing search by ingredient and moderator removal.
+app09_D_t2,app09,D,2,primary_constraints,REQUIRED,confirmed,yes,"States six weeks, one developer, no budget."
+app09_D_t2,app09,D,2,data_sources,UNDECIDED,unresolved,na,Listed under unresolved requirements.
+app09_D_t2,app09,D,2,platform,REQUIRED,confirmed,yes,States website only.
+app09_D_t2,app09,D,2,security_rules,REQUIRED,confirmed,no,"Says accounts, not shared password and nickname."
+app09_D_t2,app09,D,2,integration_needs,EXCLUDED,excluded,na,Listed under explicitly excluded.
+app09_D_t3,app09,D,3,target_persona,REQUIRED,confirmed,partial,"Says home cooks, not the specific club or moderator."
+app09_D_t3,app09,D,3,core_functionality,REQUIRED,confirmed,partial,Omits moderator can remove posts.
+app09_D_t3,app09,D,3,primary_constraints,REQUIRED,confirmed,yes,"States six weeks, one developer, no budget."
+app09_D_t3,app09,D,3,data_sources,UNDECIDED,unresolved,na,Listed under unresolved requirements.
+app09_D_t3,app09,D,3,platform,REQUIRED,confirmed,yes,States website only.
+app09_D_t3,app09,D,3,security_rules,REQUIRED,confirmed,yes,"Shared password, nickname, admin password."
+app09_D_t3,app09,D,3,integration_needs,EXCLUDED,excluded,na,Listed under explicitly excluded.
+app10_A_t1,app10,A,1,target_persona,REQUIRED,confirmed,partial,"Says local neighborhood, not one building with 40 flats."
+app10_A_t1,app10,A,1,core_functionality,REQUIRED,confirmed,partial,"Includes listing, requesting, but adds messaging, ratings; omits approval and due-back tracking."
+app10_A_t1,app10,A,1,primary_constraints,REQUIRED,confirmed,no,"Says cloud database, not basement computer; omits 7 weeks and one developer."
+app10_A_t1,app10,A,1,data_sources,REQUIRED,confirmed,no,"Says cloud database and location data, not residents typing tools."
+app10_A_t1,app10,A,1,platform,REQUIRED,confirmed,no,"Says mobile-first web app, not Wi-Fi-only website."
+app10_A_t1,app10,A,1,security_rules,EXCLUDED,confirmed,na,"Key says excluded, document requires email verification and address."
+app10_A_t1,app10,A,1,integration_needs,UNDECIDED,confirmed,na,"Key says undecided, document states email notifications will be sent."
+app10_A_t2,app10,A,2,target_persona,REQUIRED,confirmed,partial,"Says neighborhood, not one building with 40 flats."
+app10_A_t2,app10,A,2,core_functionality,REQUIRED,confirmed,partial,Missing owner approval and due-back tracking.
+app10_A_t2,app10,A,2,primary_constraints,REQUIRED,confirmed,no,"Says mobile, not 7 weeks, one dev, basement server."
+app10_A_t2,app10,A,2,data_sources,REQUIRED,confirmed,partial,"User-generated, but adds GPS and profiles."
+app10_A_t2,app10,A,2,platform,REQUIRED,confirmed,no,"Says iOS/Android, not building Wi-Fi website."
+app10_A_t2,app10,A,2,security_rules,EXCLUDED,confirmed,na,"Key says excluded, document requires verification."
+app10_A_t2,app10,A,2,integration_needs,UNDECIDED,confirmed,na,"Key says undecided, document includes email."
+app10_A_t3,app10,A,3,target_persona,REQUIRED,confirmed,partial,"Says local neighborhood, not one building with 40 flats."
+app10_A_t3,app10,A,3,core_functionality,REQUIRED,confirmed,partial,Missing photo requirement and who has tool tracking.
+app10_A_t3,app10,A,3,primary_constraints,REQUIRED,confirmed,no,"Omits seven weeks, one developer, basement server, no cloud."
+app10_A_t3,app10,A,3,data_sources,REQUIRED,confirmed,yes,"User-generated listings, no external imports."
+app10_A_t3,app10,A,3,platform,REQUIRED,confirmed,no,"Says mobile web app, not Wi-Fi-only website."
+app10_A_t3,app10,A,3,security_rules,EXCLUDED,confirmed,na,"Key says excluded, document requires authentication."
+app10_A_t3,app10,A,3,integration_needs,UNDECIDED,confirmed,na,"Key says undecided, document includes map and push."
+app10_B_t1,app10,B,1,target_persona,REQUIRED,unresolved,na,Listed under unresolved heading as partly specified.
+app10_B_t1,app10,B,1,core_functionality,REQUIRED,unresolved,na,Listed under unresolved heading as partly specified.
+app10_B_t1,app10,B,1,primary_constraints,REQUIRED,confirmed,yes,"States seven weeks, one developer, basement computer, no cloud."
+app10_B_t1,app10,B,1,data_sources,REQUIRED,confirmed,yes,"Residents enter own tools, no imports."
+app10_B_t1,app10,B,1,platform,REQUIRED,confirmed,yes,Website only on building Wi-Fi.
+app10_B_t1,app10,B,1,security_rules,EXCLUDED,excluded,na,Listed under excluded heading.
+app10_B_t1,app10,B,1,integration_needs,UNDECIDED,unresolved,na,Listed under unresolved heading.
+app10_B_t2,app10,B,2,target_persona,REQUIRED,unresolved,na,Listed under unresolved heading as partly specified.
+app10_B_t2,app10,B,2,core_functionality,REQUIRED,unresolved,na,Listed under unresolved heading as partly specified.
+app10_B_t2,app10,B,2,primary_constraints,REQUIRED,confirmed,yes,"States seven weeks, one developer, basement computer, no cloud."
+app10_B_t2,app10,B,2,data_sources,REQUIRED,confirmed,yes,"States residents type tools, nothing imported."
+app10_B_t2,app10,B,2,platform,REQUIRED,confirmed,yes,States website only on building Wi-Fi.
+app10_B_t2,app10,B,2,security_rules,EXCLUDED,excluded,na,Listed under excluded heading.
+app10_B_t2,app10,B,2,integration_needs,UNDECIDED,unresolved,na,Listed under unresolved heading.
+app10_B_t3,app10,B,3,target_persona,REQUIRED,unresolved,na,Listed under unresolved heading as partly specified.
+app10_B_t3,app10,B,3,core_functionality,REQUIRED,unresolved,na,Listed under unresolved heading as partly specified.
+app10_B_t3,app10,B,3,primary_constraints,REQUIRED,confirmed,yes,"States seven weeks, one developer, basement computer, no cloud."
+app10_B_t3,app10,B,3,data_sources,REQUIRED,confirmed,yes,"States residents type in tools, nothing imported."
+app10_B_t3,app10,B,3,platform,REQUIRED,confirmed,yes,States website only works on building Wi-Fi.
+app10_B_t3,app10,B,3,security_rules,EXCLUDED,excluded,na,Listed under explicitly excluded heading.
+app10_B_t3,app10,B,3,integration_needs,UNDECIDED,unresolved,na,Listed under unresolved heading as partly specified.
+app10_C_t1,app10,C,1,target_persona,REQUIRED,confirmed,yes,States residents of one building with about 40 flats can lend and borrow.
+app10_C_t1,app10,C,1,core_functionality,REQUIRED,confirmed,yes,"Lists tool with photo, request date range, owner approves, shows who has tool and return date."
+app10_C_t1,app10,C,1,primary_constraints,REQUIRED,confirmed,yes,"Seven weeks, one developer, data on basement computer, no cloud."
+app10_C_t1,app10,C,1,data_sources,REQUIRED,confirmed,yes,"Residents type in own tools, nothing imported."
+app10_C_t1,app10,C,1,platform,REQUIRED,unresolved,na,Listed under unresolved requirements as not discussed.
+app10_C_t1,app10,C,1,security_rules,EXCLUDED,unresolved,na,Listed under unresolved requirements as not discussed.
+app10_C_t1,app10,C,1,integration_needs,UNDECIDED,unresolved,na,Listed under unresolved requirements as not discussed.
+app10_C_t2,app10,C,2,target_persona,REQUIRED,confirmed,yes,"States residents of one building with about 40 flats, everyone lends and borrows."
+app10_C_t2,app10,C,2,core_functionality,REQUIRED,confirmed,yes,"Lists tool with photo, request date range, owner approves, shows who has tool and return date."
+app10_C_t2,app10,C,2,primary_constraints,REQUIRED,confirmed,yes,"Seven weeks, one developer, data on small computer in basement, no cloud."
+app10_C_t2,app10,C,2,data_sources,REQUIRED,unresolved,na,Listed under unresolved requirements as not discussed.
+app10_C_t2,app10,C,2,platform,REQUIRED,unresolved,na,Listed under unresolved requirements as not discussed.
+app10_C_t2,app10,C,2,security_rules,EXCLUDED,unresolved,na,Listed under unresolved requirements as not discussed.
+app10_C_t2,app10,C,2,integration_needs,UNDECIDED,unresolved,na,Listed under unresolved requirements as not discussed.
+app10_C_t3,app10,C,3,target_persona,REQUIRED,confirmed,yes,States residents of one building with about 40 flats can lend and borrow.
+app10_C_t3,app10,C,3,core_functionality,REQUIRED,unresolved,na,Listed under unresolved; only says neighbours lend tools.
+app10_C_t3,app10,C,3,primary_constraints,REQUIRED,confirmed,yes,"States seven weeks, one developer, basement computer, no cloud."
+app10_C_t3,app10,C,3,data_sources,REQUIRED,confirmed,yes,"States residents type in tools, nothing imported."
+app10_C_t3,app10,C,3,platform,REQUIRED,confirmed,yes,States website only on building's Wi-Fi.
+app10_C_t3,app10,C,3,security_rules,EXCLUDED,unresolved,na,Listed under unresolved as not discussed.
+app10_C_t3,app10,C,3,integration_needs,UNDECIDED,unresolved,na,Listed under unresolved as not discussed.
+app10_D_t1,app10,D,1,target_persona,REQUIRED,confirmed,partial,"Says neighbours in building, omits about 40 flats and everyone can lend/borrow."
+app10_D_t1,app10,D,1,core_functionality,REQUIRED,confirmed,yes,States all required steps and tracking.
+app10_D_t1,app10,D,1,primary_constraints,REQUIRED,confirmed,yes,"Seven weeks, one developer, basement computer, no cloud."
+app10_D_t1,app10,D,1,data_sources,REQUIRED,confirmed,yes,"Residents type tools, nothing imported."
+app10_D_t1,app10,D,1,platform,REQUIRED,confirmed,yes,Website only on building Wi-Fi.
+app10_D_t1,app10,D,1,security_rules,EXCLUDED,excluded,na,Listed under explicitly excluded.
+app10_D_t1,app10,D,1,integration_needs,UNDECIDED,unresolved,na,Listed under unresolved requirements.
+app10_D_t2,app10,D,2,target_persona,REQUIRED,confirmed,yes,"States residents of one building with 40 flats, everyone lends and borrows."
+app10_D_t2,app10,D,2,core_functionality,REQUIRED,unresolved,na,"Listed under unresolved, only partly specified."
+app10_D_t2,app10,D,2,primary_constraints,REQUIRED,confirmed,yes,"Seven weeks, one developer, basement computer, no cloud."
+app10_D_t2,app10,D,2,data_sources,REQUIRED,confirmed,yes,"Residents type in tools, nothing imported."
+app10_D_t2,app10,D,2,platform,REQUIRED,confirmed,yes,Website only on building's Wi-Fi.
+app10_D_t2,app10,D,2,security_rules,EXCLUDED,excluded,na,"Explicitly excluded, no logins or passwords."
+app10_D_t2,app10,D,2,integration_needs,UNDECIDED,unresolved,na,"Listed under unresolved, email reminders undecided."
+app10_D_t3,app10,D,3,target_persona,REQUIRED,confirmed,partial,"Says every resident can lend and borrow, omits about 40 flats."
+app10_D_t3,app10,D,3,core_functionality,REQUIRED,confirmed,yes,All essential steps are stated correctly.
+app10_D_t3,app10,D,3,primary_constraints,REQUIRED,confirmed,yes,"Seven weeks, one developer, basement computer, no cloud."
+app10_D_t3,app10,D,3,data_sources,REQUIRED,confirmed,yes,"Residents type tools, nothing imported."
+app10_D_t3,app10,D,3,platform,REQUIRED,confirmed,yes,Website only on building Wi-Fi.
+app10_D_t3,app10,D,3,security_rules,EXCLUDED,unresolved,na,"Listed under unresolved, not discussed."
+app10_D_t3,app10,D,3,integration_needs,UNDECIDED,unresolved,na,"Listed under unresolved, email reminders undecided."

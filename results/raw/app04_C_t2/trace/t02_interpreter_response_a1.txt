@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "target_persona": {
+      "status": "DEFINED",
+      "value": "landscaping company team of six, one manager"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "data_sources": {
+      "status": "UNCLEAR",
+      "value": "Haven't decided whether service list and prices are imported from paper price list or typed in again"
+    }
+  }
+}

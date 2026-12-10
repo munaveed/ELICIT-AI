@@ -1,0 +1,7 @@
+{
+  "stop": false,
+  "reason": "",
+  "questions_asked": 8,
+  "confidence": 75,
+  "threshold_percent": 80
+}

@@ -1,0 +1,8 @@
+## Platform
+The app runs on a free hosting plan.
+
+## Primary Constraints
+The project has a ten-week timeline and a team of two students.
+
+## Data Sources
+Staff enter animal details and upload photos, and adopters enter their own applications.

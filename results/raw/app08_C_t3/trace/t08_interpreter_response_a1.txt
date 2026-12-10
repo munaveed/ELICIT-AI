@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "integration_needs": {
+      "status": "DEFINED",
+      "value": "Show pickup spots on a map and let riders open the route in their phone’s map app."
+    }
+  }
+}

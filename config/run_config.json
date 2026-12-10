@@ -1,0 +1,9 @@
+{
+  "threshold": 0.8,
+  "max_questions": 12,
+  "max_asks_per_slot": 2,
+  "max_retries": 2,
+  "max_api_failures_in_row": 3,
+  "document_retries": 1,
+  "ask_nice_to_have": false
+}

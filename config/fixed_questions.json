@@ -1,0 +1,9 @@
+{
+  "target_persona": "Who will use this app? Please describe every kind of user.",
+  "core_functionality": "What must the first version of the app do? Please list all of the features it needs.",
+  "primary_constraints": "Are there any hard limits on time, budget, team size or technology?",
+  "data_sources": "Where does the data the app needs come from, and who provides it?",
+  "platform": "Where should the app run: on the web, on phones, on computers, or somewhere else?",
+  "security_rules": "How should people sign in, and who is allowed to do what?",
+  "integration_needs": "Does the app need to connect to any outside services, such as payments, maps or email?"
+}

@@ -1,0 +1,8 @@
+{
+  "updates": {
+    "integration_needs": {
+      "status": "UNCLEAR",
+      "value": "I haven't decided yet whether the app should send email reminders about return dates."
+    }
+  }
+}

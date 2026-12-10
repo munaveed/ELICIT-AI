@@ -1,0 +1,1 @@
+Where should the room list and booking data come from — the library's existing spreadsheet, manual entry, or another source?

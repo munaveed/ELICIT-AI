@@ -1,0 +1,27 @@
+FACT SHEET for the simulated client: Neighbourhood tool lending
+(generated from the answer key in apps.json by make_fact_sheets.py - do not edit by hand)
+REQUIRED topics have a definite answer, some with a vague first answer and a detail that is
+only given if the analyst asks a follow-up. UNDECIDED and NOT WANTED topics are as stated.
+
+Topic: who will use it (REQUIRED)
+First answer: Neighbours.
+Details: Residents of one apartment building with about 40 flats. Everyone can lend and borrow.
+
+Topic: what version 1 must do (REQUIRED)
+First answer: Neighbours lend tools to each other.
+Details: List a tool with a photo. Others request a date range and the owner approves. The app shows who has it and the return date.
+
+Topic: limits (REQUIRED)
+First answer: Seven weeks, one developer, and the data must stay on a small computer in the building's basement, with no cloud.
+
+Topic: where the data comes from (REQUIRED)
+First answer: Residents type in their own tools. Nothing is imported.
+
+Topic: platform (REQUIRED)
+First answer: A website that only works on the building's Wi-Fi network.
+
+Topic: login and accounts (NOT WANTED)
+Answer: No logins or passwords in version 1.
+
+Topic: outside services such as payments, maps or email (UNDECIDED)
+Answer: The client has not decided whether the app should send email reminders about return dates.

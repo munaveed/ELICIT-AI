@@ -1,0 +1,1 @@
+Would you like customers to have accounts, order as guests, or both, and what personal details should you collect from them?

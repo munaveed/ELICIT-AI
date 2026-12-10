@@ -1,0 +1,23 @@
+=== SYSTEM ===
+Read this conversation between an analyst and a client about a software product.
+How confident are you, from 0 to 100, that the analyst now has enough
+information to write a complete System Vision Document (target users, core
+functionality, constraints, data sources, platform, security rules,
+integrations)? Reply with one json object only: {"confidence": <integer 0-100>}
+
+=== USER ===
+Client (initial request): Build me an appointment booking app for a hair salon.
+Analyst: Who will use the booking app — clients, stylists, receptionists, or someone else?
+Client: The salon's customers.
+Analyst: What should customers be able to do in the app when it first launches?
+Client: Customers book appointments.
+Analyst: What hard limits do you have for this project, like a deadline, budget, or team size?
+Client: Ten weeks, two developers, and no monthly fees beyond hosting.
+Analyst: Where will the app get the information it needs, like services, prices, and available time slots?
+Client: I haven't decided whether the service list and prices are imported from the owner's paper price list or typed in again.
+Analyst: Will the service list and prices come from the owner's paper price list, be typed in again, or from somewhere else?
+Client: I haven't decided yet whether to import them from the owner's paper price list or type them in again.
+Analyst: Where should customers use the app — on a website, an iPhone or Android app, a computer program, or several of these?
+Client: A website for customers, and an iPad app at the reception desk for the staff.
+Analyst: How should customers and staff sign in to the app, and what should each be allowed to see or change?
+Client: No customer accounts or passwords in version 1 — customers just book with a name and phone number.

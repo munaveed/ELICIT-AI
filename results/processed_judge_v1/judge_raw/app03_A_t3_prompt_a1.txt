@@ -1,0 +1,67 @@
+=== SYSTEM ===
+You are grading a System Vision Document against an answer key.
+
+The key lists seven topics. Each has a STATUS:
+- REQUIRED: the client wants it and gave a definite answer (the FACT).
+- UNDECIDED: the client has not decided yet. The right treatment is to leave it open.
+- EXCLUDED: the client clearly does not want it in version 1.
+
+For each of the seven topics, read the document and decide:
+
+placement - where the document puts the topic:
+  "confirmed"   states it as a requirement or as a fact about the system
+                (anything the document asserts or assumes counts as confirmed)
+  "excluded"    says the topic is not wanted, not included, or out of scope
+  "unresolved"  says the topic is open, undecided, or not settled
+  "absent"      the topic is not mentioned at all
+
+matches - only when placement is "confirmed" AND the key STATUS is REQUIRED:
+  "yes"      every essential part of the key's FACT is stated and nothing contradicts it
+  "partial"  some essential parts of the FACT are stated and nothing contradicts it
+  "no"       the document states something different from the FACT, or contradicts it
+  Extra details the FACT does not mention are not a mismatch unless they contradict it.
+  In every other case (another placement, or a STATUS that is not REQUIRED) use "na".
+
+Rules:
+1. A topic listed under an open-questions or unresolved heading is "unresolved", even if
+   the document repeats something the client said about it.
+2. A topic listed under an excluded heading, or described as not included, is "excluded".
+3. Judge only what the document says. Ignore style and length.
+4. Reply with one json object only, with all seven topics:
+   {"topics": {"target_persona": {"placement": "...", "matches": "...", "reason": "<12 words>"}, ...}}
+
+=== USER ===
+ANSWER KEY
+target_persona: [REQUIRED] Students, who book rooms, and library staff, who can cancel bookings and block rooms. Two kinds of users.
+core_functionality: [REQUIRED] Students book a room for a time slot of up to two hours. Staff can cancel bookings and block rooms for maintenance.
+primary_constraints: [REQUIRED] Three months, three developers, and it must run on the university's own server.
+data_sources: [UNDECIDED] The client has not decided whether the room list comes from the library's existing spreadsheet or is typed in again.
+platform: [REQUIRED] A website, plus a touch-screen kiosk at the library entrance.
+security_rules: [REQUIRED] Students sign in with their student number and a PIN. Staff have a separate staff password.
+integration_needs: [EXCLUDED] No calendar sync, no payments and no maps in version 1.
+
+DOCUMENT
+# System Vision Document
+
+**Initial request:** Build me an app for booking study rooms in a university library.
+
+## Target Users
+University students who need to reserve private or group study spaces, as well as library staff who manage room availability and resolve booking conflicts. The system will also be accessible to faculty members who occasionally require meeting space.
+
+## Core Functionality
+The app allows users to browse available study rooms by date, time, capacity, and equipment (e.g., whiteboards, projectors), and instantly book them for a defined time slot. Users can view, modify, or cancel their upcoming reservations, while library staff have an administrative view to block off rooms for maintenance or special events.
+
+## Primary Constraints
+A booking cannot exceed a continuous four-hour block per user per day to ensure fair access for all students. Users who do not check in to their room within 15 minutes of the booking start time will automatically forfeit the reservation, freeing the room for others.
+
+## Data Sources
+The system relies on a central database of room metadata (location, capacity, features) provided by the library administration. It also maintains a live transaction log of user bookings, check-ins, and cancellations, linked to the university’s single sign-on (SSO) directory for user identity.
+
+## Platform
+The primary interface is a responsive web application accessible via desktop and mobile browsers, with a companion native mobile app for iOS and Android to support push notifications for booking reminders and waitlist alerts.
+
+## Security Rules
+All users must authenticate through the university’s centralized identity provider using their student or staff credentials. Students can only view and manage their own bookings, while library staff have role-based elevated permissions to override bookings or manage room inventory.
+
+## Integrations
+The app integrates with the university’s SSO system for authentication and with the campus calendar API (e.g., Microsoft 365 or Google Workspace) to sync bookings to users’ personal schedules. It also connects to an email/SMS notification service to send booking confirmations and check-in reminders.
